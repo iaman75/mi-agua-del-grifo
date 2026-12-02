@@ -3,6 +3,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path((?!google6c12a220aa5ca6a0).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mi-agua-del-grifo.vercel.app"
+        }
+      ],
+      "destination": "https://miaguadelgrifo.es/:path",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true

@@ -4,7 +4,7 @@ import re, sys, pathlib, datetime
 SRC = pathlib.Path(sys.argv[1])
 OUT = pathlib.Path(sys.argv[2])
 SITIO = "Mi Agua del Grifo"
-DOMINIO = "https://mi-agua-del-grifo.vercel.app"  # cámbialo cuando tengas dominio propio
+DOMINIO = "https://miaguadelgrifo.es"
 
 LOGO = '''<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z" fill="#2aa5c9"/><path d="M11.5 21a4.5 4.5 0 0 0 4.5 4.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'''
 
