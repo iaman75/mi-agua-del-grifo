@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:'DejaVu Sans',Arial,sans-serif;background:#073b5a}
+.sc{position:absolute;inset:0;opacity:0}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,59,90,.55),rgba(7,59,90,.9))}
+.hook{position:absolute;left:80px;right:80px;top:560px;color:#fff;font-size:104px;font-weight:800;line-height:1.08}
+.tag{display:inline-block;background:#2aa5c9;color:#fff;font-size:40px;font-weight:700;padding:14px 28px;border-radius:999px;margin-bottom:40px;letter-spacing:1px}
+#s2{background:linear-gradient(170deg,#e8f3fa,#fff 60%,#e8f3fa)}
+.city{position:absolute;top:300px;width:100%;text-align:center;font-size:76px;color:#073b5a;font-weight:800}
+.num{position:absolute;top:620px;width:100%;text-align:center;font-size:330px;font-weight:800;line-height:1}
+.lab{position:absolute;top:1040px;width:100%;text-align:center}
+.lab span{display:inline-block;color:#fff;font-size:70px;font-weight:800;padding:22px 60px;border-radius:999px}
+.sub{position:absolute;top:1280px;left:90px;right:90px;text-align:center;font-size:52px;color:#1d2730;line-height:1.3}
+.src{position:absolute;bottom:160px;width:100%;text-align:center;font-size:34px;color:#5b6b78}
+#s3{background:#073b5a}
+.cap{position:absolute;top:140px;left:70px;right:70px;text-align:center;color:#fff;font-size:68px;font-weight:800;line-height:1.15}
+.phone{position:absolute;left:150px;top:420px;width:780px;height:1400px;border-radius:60px;border:18px solid #0f1b24;overflow:hidden;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.phone iframe{width:390px;height:682px;border:0;transform:scale(1.9077);transform-origin:0 0}
+#s4{background:linear-gradient(165deg,#073b5a,#0b5d8c 55%,#2aa5c9)}
+.cta1{position:absolute;top:520px;left:80px;right:80px;text-align:center;color:#fff;font-size:86px;font-weight:800;line-height:1.12}
+.url{position:absolute;top:960px;left:110px;right:110px;text-align:center;background:#fff;color:#0b5d8c;font-size:70px;font-weight:800;padding:40px 20px;border-radius:40px}
+.cta2{position:absolute;top:1220px;width:100%;text-align:center;color:#e8f3fa;font-size:56px;font-weight:700}
+.arrow{position:absolute;top:1330px;width:100%;text-align:center;color:#fff;font-size:120px;font-weight:800}
+</style></head><body>
+<div class="sc" id="s1"><div class="bg" style="background-image:url(/img/cal-grifo.webp)"></div><div class="shade"></div>
+ <div class="hook"><div class="tag" id="t1tag"></div><div id="t1"></div></div></div>
+<div class="sc" id="s2"><div class="city" id="t2city"></div><div class="num" id="t2num"></div><div class="lab"><span id="t2lab"></span></div><div class="sub" id="t2sub"></div><div class="src">Datos oficiales SINAC 2026</div></div>
+<div class="sc" id="s3"><div class="cap">Toda la info y qué hacer en casa</div><div class="phone"><iframe id="fr"></iframe></div></div>
+<div class="sc" id="s4"><div class="cta1">¿Y en tu ciudad?<br>Compruébalo gratis</div><div class="url">miaguadelgrifo.es</div><div class="cta2">Enlace en el perfil</div><div class="arrow">↑</div></div>
+<script>
+const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+t1tag.textContent=D.tag; t1.textContent=D.hook; t2city.textContent=D.city; t2lab.textContent=D.label; t2lab.style.background=D.color; t2num.style.color=D.color; t2sub.textContent=D.sub;
+fr.src='/'+D.slug+'.html';
+const T=[[0,3.2],[3.2,7.6],[7.6,13.2],[13.2,16.5]];
+const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+window.render=(t)=>{
+ ['s1','s2','s3','s4'].forEach((id,i)=>{const [a,b]=T[i];const el=document.getElementById(id);
+  let o=0; if(t>=a&&t<b){o=Math.min(1,(t-a)/0.25); if(i<3) o=Math.min(o,(b-t)/0.25+ (t<b-0.25?1:0)); } el.style.opacity=Math.max(0,Math.min(1,o));});
+ // s1: text slide
+ const p1=ease((t-0.1)/0.6); t1.style.transform=`translateY(${(1-p1)*80}px)`; t1.style.opacity=p1;
+ document.querySelector('#s1 .bg').style.transform=`scale(${1.05+0.06*Math.min(1,t/3.2)})`;
+ // s2: counter
+ const p2=ease((t-3.4)/1.6); const v=D.num*p2;
+ t2num.textContent=(D.dec? v.toFixed(1).replace('.',','):Math.round(v))+' ºf';
+ const p2b=ease((t-5.0)/0.5); document.querySelector('.lab').style.transform=`scale(${0.6+0.4*p2b})`; document.querySelector('.lab').style.opacity=p2b;
+ t2sub.style.opacity=ease((t-5.4)/0.5);
+ // s3: scroll iframe
+ try{const w=fr.contentWindow; const H=w.document.documentElement.scrollHeight-682; w.scrollTo(0, Math.max(0,(t-8.2)/4.8)*Math.min(H,1900));}catch(e){}
+ // s4
+ const p4=ease((t-13.4)/0.6); document.querySelector('.url').style.transform=`scale(${0.8+0.2*p4})`;
+ document.querySelector('.arrow').style.transform=`translateY(${Math.sin(t*6)*18}px)`;
+};
+</script></body></html>
