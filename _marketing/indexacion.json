@@ -1,0 +1,338 @@
+[
+ {
+  "url": "/dureza-agua-palma-de-mallorca",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-las-palmas-de-gran-canaria",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-bilbao",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-valladolid",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-cordoba",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-vigo",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-gijon",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-hospitalet-de-llobregat",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-a-coruna",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-granada",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-oviedo",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-cartagena",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-santa-cruz-de-tenerife",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-pamplona",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-almeria",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-san-sebastian",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-santander",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-castellon",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-burgos",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-albacete",
+  "nueva": true,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/calculadora-dureza-agua",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-por-ciudad",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-valencia",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-madrid",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": "2026-12-02"
+ },
+ {
+  "url": "/dureza-agua-barcelona",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-alicante",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-sevilla",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-malaga",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": "2026-12-02"
+ },
+ {
+  "url": "/dureza-agua-zaragoza",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-murcia",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": "2026-12-06"
+ },
+ {
+  "url": "/dureza-agua-elche",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-benidorm",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-agua-alcoy",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/que-es-la-dureza-del-agua",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-03",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/es-malo-beber-agua-dura",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/descalcificador-merece-la-pena",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/como-saber-la-dureza-del-agua-de-mi-casa",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/como-quitar-la-cal-de-grifos-y-mamparas",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/osmosis-inversa-merece-la-pena",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/nitratos-agua-del-grifo",
+  "nueva": false,
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/agua-del-grifo-para-bebes",
+  "nueva": false,
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-06",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/sabor-a-cloro-agua-del-grifo",
+  "nueva": false,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/jarras-filtrantes-funcionan",
+  "nueva": false,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/agua-del-grifo-o-embotellada",
+  "nueva": false,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/cal-en-el-termo-y-la-caldera",
+  "nueva": false,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/articulos",
+  "nueva": false,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/sobre-nosotros",
+  "nueva": false,
+  "estado": "no comprobada",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ }
+]
