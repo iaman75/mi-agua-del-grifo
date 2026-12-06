@@ -246,6 +246,48 @@ CITIES.append(dict(slug="castellon",nombre="Castellón de la Plana",prov="Castel
  desc_txt="<strong>Suele merecer la pena</strong>, sobre todo si tienes termo eléctrico o caldera: con 53 ºf la cal se acumula muy rápido. Lee también <a href=\"cal-en-el-termo-y-la-caldera.html\">cal en el termo y la caldera</a>.",
  extra=""))
 
+CITIES.append(dict(slug="burgos",nombre="Burgos",prov="Burgos",
+ titulo="Dureza del agua en Burgos: 4,6 ºf, muy blanda (2026)",
+ desc="¿El agua de Burgos es dura? No: es muy blanda, 4,6 ºf según el último análisis oficial del SINAC (noviembre de 2026). De dónde viene, lavavajillas y por qué no necesitas descalcificador.",
+ resumen=["El agua de Burgos es <strong>muy blanda</strong>: <strong>4,6 ºf</strong> (46 mg/L) en el último análisis de la red de la ciudad (19 de noviembre de 2026).","Esa red abastece al <strong>99 %</strong> de la población; la de Monte Abadesa da prácticamente lo mismo (4,8 ºf).","Viene de los <strong>embalses del Arlanzón</strong>, en la Sierra de la Demanda, con muy poca cal."],
+ gestor="Aguas de Burgos (Sociedad Municipal Aguas de Burgos)",
+ filas=[("Red Burgos (ciudad)",46,"19/11/2026","170.653 hab. (99 %)"),("Red Monte Abadesa",48,"20/11/2025","1.724 hab. (1 %)")],
+ nota_tabla="Redes que lista el SINAC para el municipio de Burgos. La pequeña red de Cortes tiene un análisis antiguo (2017) con un valor similar.",
+ porque="""<p>Burgos bebe agua de los <strong>embalses de Arlanzón y Úzquiza</strong>, en el río Arlanzón, que nace en la <strong>Sierra de la Demanda</strong>. Según el SINAC, la red de la ciudad recibe agua de embalse, de pozos y de manantiales.</p>
+<p>La Demanda está formada sobre todo por cuarcitas, pizarras y areniscas, rocas que casi no se disuelven, y el agua es de lluvia y nieve. Por eso llega a Burgos con muy poco calcio y magnesio: de las aguas más blandas de Castilla y León.</p>""",
+ beber="Sí, cumple la normativa y es un agua muy ligera.",
+ lavav="El nivel <strong>más bajo</strong> de tu lavavajillas (unos 3 ºdH).",
+ desc_txt="<strong>No tiene sentido.</strong> Con 4–5 ºf no hay cal que quitar.",
+ extra="<h3>Un detalle con agua tan blanda</h3><p>Hace mucha espuma y cuesta aclarar el jabón: usa menos detergente del que indica el envase.</p>"))
+
+CITIES.append(dict(slug="hospitalet-de-llobregat",nombre="L'Hospitalet de Llobregat",prov="Barcelona",
+ titulo="Dureza del agua en L'Hospitalet de Llobregat: 40 ºf",
+ desc="¿El agua de L'Hospitalet es dura? Sí: 40 ºf en la zona que abastece al 94 % de la ciudad, según el SINAC (2026). Qué poner en el lavavajillas y si compensa un descalcificador.",
+ resumen=["El agua de L'Hospitalet de Llobregat es <strong>dura, casi muy dura</strong>: <strong>40 ºf</strong> (400 mg/L) en la zona B, que abastece al <strong>94 %</strong> de la población (abril de 2026).","Es parecida a la de la zona más dura de Barcelona, porque recibe mucha agua del <strong>río Llobregat</strong>.","En el lavavajillas, unos <strong>22 ºdH</strong>. Un descalcificador <strong>suele merecer la pena</strong>."],
+ gestor="Aigües de Barcelona",
+ filas=[("L'Hospitalet de Llobregat – zona B",400,"07/04/2026","274.631 hab. (94 %)")],
+ nota_tabla="El SINAC lista tres zonas para L'Hospitalet (A, B y D), pero solo publica análisis de dureza recientes para la zona B, la que abastece a casi toda la ciudad. El calcio (99 mg/L) y el magnesio (37 mg/L) del mismo análisis equivalen también a unos 400 mg/L.",
+ porque="""<p>L'Hospitalet recibe agua de la red metropolitana de Aigües de Barcelona, que mezcla agua del <strong>Llobregat</strong> (potabilizada en Sant Joan Despí, muy cerca de la ciudad), del <strong>Ter</strong> y, en épocas de sequía, agua desalada y regenerada.</p>
+<p>El Llobregat atraviesa terrenos calizos y con sales en su cuenca, así que aporta un agua bastante dura. Las zonas de la metrópoli que reciben sobre todo agua del Llobregat, como L'Hospitalet, tienen más cal que las que reciben más agua del Ter. Lo explicamos también en la página de <a href="dureza-agua-barcelona.html">Barcelona</a>.</p>""",
+ beber="Sí, cumple la normativa. Su sabor mineral y a cloro es lo que hace que mucha gente prefiera filtrarla; una jarra con filtro de carbón activado mejora mucho el sabor.",
+ lavav="Unos <strong>22 ºdH</strong>. Mantén siempre lleno el depósito de sal.",
+ desc_txt="<strong>Suele merecer la pena</strong>, sobre todo si tienes termo eléctrico o caldera. Lee también <a href=\"cal-en-el-termo-y-la-caldera.html\">cal en el termo y la caldera</a>.",
+ extra=""))
+
+CITIES.append(dict(slug="albacete",nombre="Albacete",prov="Albacete",
+ titulo="Dureza del agua en Albacete: 28 ºf, casi dura (2026)",
+ desc="¿El agua de Albacete es dura? Medianamente dura, casi dura: 27,8 ºf según el último análisis oficial del SINAC (noviembre de 2026). Pedanías, lavavajillas y descalcificador.",
+ resumen=["El agua de Albacete es <strong>medianamente dura, casi dura</strong>: <strong>27,8 ºf</strong> (278 mg/L) en la red de la ciudad (9 de noviembre de 2026), que abastece al 100 % de la población.","En pedanías como <strong>Santa Ana, El Salobral, Aguas Nuevas o Argamasón</strong> está entre 29 y 32 ºf.","Las pequeñas redes que solo tienen pozo (Abuzaderas, Campillo de las Doblas) llegan a <strong>47–56 ºf</strong>."],
+ gestor="Aguas de Albacete",
+ filas=[("Red Albacete (ciudad)",278,"09/11/2026","167.350 hab. (100 %)"),("Santa Ana",319,"26/01/2026","945 hab."),("El Salobral",312,"25/05/2026","952 hab."),("Aguas Nuevas",309,"13/01/2026","1.935 hab."),("Argamasón",319,"11/05/2026","186 hab."),("Los Anguijes",307,"13/01/2026","86 hab."),("Casa de las Monjas (pozo)",378,"07/10/2026","20 hab."),("Campillo de las Doblas (pozo)",472,"24/11/2026","26 hab."),("Abuzaderas (pozo)",555,"10/11/2026","15 hab.")],
+ nota_tabla="Redes de Aguas de Albacete que lista el SINAC para el municipio.",
+ porque="""<p>Albacete combina agua <strong>superficial</strong>, que llega por conducción desde el sistema del Júcar, con agua de <strong>pozos</strong> del gran acuífero de la Mancha Oriental. Según el SINAC, la red de la ciudad recibe agua de río o canal, embalse y pozo, y una parte se trata con ósmosis inversa.</p>
+<p>Tanto el acuífero como los ríos de la zona discurren por terrenos calizos, así que el agua lleva bastante calcio y magnesio. Las pedanías que dependen solo de un pozo, sin mezcla con agua superficial ni tratamiento, son las que más cal tienen.</p>""",
+ beber="Sí, cumple la normativa. Si te molesta el sabor mineral o el cloro, una jarra con filtro de carbón ayuda.",
+ lavav="Ciudad: <strong>16 ºdH</strong>. Santa Ana, El Salobral, Aguas Nuevas: <strong>17–18 ºdH</strong>. Pedanías con pozo: el <strong>máximo</strong> de tu aparato.",
+ desc_txt="En la ciudad es <strong>opcional</strong>, pero con casi 28 ºf <strong>suele compensar si tienes termo eléctrico o caldera</strong>. En las pedanías con más de 40 ºf, <strong>sí merece la pena</strong>.",
+ extra=""))
+
 # Corrección: en estas fichas los valores de "filas" se escribieron en décimas de ºf; se pasan a mg/L.
 for _c in CITIES:
     if _c["slug"] in ("las-palmas-de-gran-canaria","bilbao","cordoba","a-coruna","granada","gijon"):
