@@ -1,5 +1,6 @@
 import pathlib
-OUT=pathlib.Path("/home/claude/agua/contenido")
+OUT=pathlib.Path(__file__).resolve().parent/"contenido"
+FECHA_ISO="2026-11-26"; FECHA_TXT="26 de noviembre de 2026"; FECHA_DMY="26/11/2026"
 def cls(f):
     return "Blanda" if f<12 else "Medianamente dura" if f<30 else "Dura" if f<=40 else "Muy dura"
 def ff(mg): return f"{mg/10:.1f}".replace(".",",")
@@ -89,15 +90,15 @@ for c in CITIES:
     grafica+='</div><div class="leyenda"><span><i class="c1"></i>Blanda</span><span><i class="c2"></i>Medianamente dura</span><span><i class="c3"></i>Dura</span><span><i class="c4"></i>Muy dura</span></div><figcaption>Dureza del último análisis de cada red, en grados franceses (ºf).</figcaption></figure>'
 
     html=f'''<!--path: dureza-agua-{s}.html-->
-<!--title: Dureza del agua en {n}: datos oficiales 2026 | Mi Agua del Grifo-->
+<!--title: {c.get("titulo", f"Dureza del agua en {n}: datos oficiales 2026")}-->
 <!--desc: {c["desc"]}-->
 <!--tipo: articulo-->
-<!--fecha: 2026-11-26-->
+<!--fecha: {FECHA_ISO}-->
 
 <article class="articulo">
 <div class="migas"><a href="index.html">Inicio</a> › <a href="dureza-agua-por-ciudad.html">Dureza por ciudad</a> › {n}</div>
 <h1>Dureza del agua en {n}: datos oficiales 2026</h1>
-<p class="meta">Actualizado el 26 de noviembre de 2026 · Por Ismael · Datos: {c.get("datos","SINAC, Ministerio de Sanidad")}</p>
+<p class="meta">Actualizado el {FECHA_TXT} · Por Ismael · Datos: {c.get("datos","SINAC, Ministerio de Sanidad")}</p>
 
 <div class="resumen"><strong>En resumen</strong>
 <ul>{res}</ul></div>
@@ -108,7 +109,7 @@ for c in CITIES:
 <thead>{head}</thead>
 <tbody>
 {rows}</tbody></table></div>
-<p style="font-size:.9rem;color:var(--suave)">{c["nota_tabla"]} Consulta del 26/11/2026. 1 ºf = 10 mg/L de CaCO₃. Clasificación según la escala de la OCU.</p>
+<p style="font-size:.9rem;color:var(--suave)">{c["nota_tabla"]} Consulta del {FECHA_DMY}. 1 ºf = 10 mg/L de CaCO₃. Clasificación según la escala de la OCU.</p>
 
 {grafica}
 <!--INC:unidades-->
@@ -129,7 +130,7 @@ for c in CITIES:
 <h2>Cómo saber a qué red pertenece tu casa</h2>
 <p>El agua de {n} la gestiona {c["gestor"]}. En el teléfono de tu factura o en su web pueden decirte qué red te abastece y darte los análisis más recientes. También puedes consultarlos tú en el SINAC: entra en "Acceso ciudadano", elige la provincia de {c["prov"]} y el municipio. Más opciones en <a href="como-saber-la-dureza-del-agua-de-mi-casa.html">cómo saber la dureza del agua de tu casa</a>.</p>
 
-<div class="fuentes"><strong>Fuentes:</strong> {c.get("fuentes_extra","")}Ministerio de Sanidad, <a href="https://sinacv2.sanidad.gob.es/SinacV2/Index.do" rel="nofollow noopener">SINAC, redes de distribución de {n}</a> (consulta del 26/11/2026); Real Decreto 3/2023 (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" rel="nofollow noopener">BOE</a>); OCU, <a href="https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/dureza-del-agua" rel="nofollow noopener">Dureza del agua</a>.</div>
+<div class="fuentes"><strong>Fuentes:</strong> {c.get("fuentes_extra","")}Ministerio de Sanidad, <a href="https://sinacv2.sanidad.gob.es/SinacV2/Index.do" rel="nofollow noopener">SINAC, redes de distribución de {n}</a> (consulta del {FECHA_DMY}); Real Decreto 3/2023 (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" rel="nofollow noopener">BOE</a>); OCU, <a href="https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/dureza-del-agua" rel="nofollow noopener">Dureza del agua</a>.</div>
 </article>
 <aside class="relacionados"><h2>Otras ciudades</h2><ul>
 <li><a href="dureza-agua-por-ciudad.html">Dureza del agua por ciudades</a></li>
