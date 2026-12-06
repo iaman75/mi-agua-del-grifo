@@ -1,6 +1,6 @@
 // uso: node render.js <ciudad>  -> tiktok-<ciudad>.mp4 (necesita servidor en :8765 sirviendo la raíz del repo)
 const { chromium } = require('playwright'); const {spawn}=require('child_process'); const fs=require('fs');
-const C=JSON.parse(fs.readFileSync(__dirname+'/ciudades.json'))[process.argv[2]];
+const C=JSON.parse(fs.readFileSync(__dirname+'/'+(process.env.DATOS||'ciudades.json')))[process.argv[2]];
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 await p.goto('http://localhost:8765/_marketing/video/'+(process.env.ESCENA||'escena2')+'.html#'+encodeURIComponent(JSON.stringify(C)),{waitUntil:'load',timeout:30000});
 await p.waitForTimeout(3000);
