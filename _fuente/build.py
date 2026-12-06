@@ -1,5 +1,5 @@
 """Monta la web estática a partir de fragmentos en contenido/."""
-import re, sys, pathlib, datetime
+import re, sys, json, pathlib, datetime, unicodedata
 
 SRC = pathlib.Path(sys.argv[1])
 OUT = pathlib.Path(sys.argv[2])
@@ -7,6 +7,12 @@ SITIO = "Mi Agua del Grifo"
 DOMINIO = "https://miaguadelgrifo.es"
 
 LOGO = '''<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z" fill="#2aa5c9"/><path d="M11.5 21a4.5 4.5 0 0 0 4.5 4.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'''
+
+# Verifica la web en Pinterest: no quitar nunca.
+PINTEREST = '<meta name="p:domain_verify" content="40ab6fc828cea467e1d29232ef87cec8"/>\n'
+
+# Páginas legales: se publican pero no aportan nada en el sitemap.
+NO_SITEMAP = {"aviso-legal.html", "politica-privacidad.html", "politica-cookies.html"}
 
 MENU = [("index.html","Inicio"),("calculadora-dureza-agua.html","Calculadora"),("articulos.html","Artículos"),("dureza-agua-por-ciudad.html","Ciudades"),("sobre-nosotros.html","Sobre nosotros")]
 
@@ -20,7 +26,7 @@ def pagina(meta, cuerpo):
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+{PINTEREST if ruta=="index.html" else ""}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{meta["title"]}</title>
 <meta name="description" content="{meta["desc"]}">
 <link rel="canonical" href="{canon}">
@@ -29,7 +35,11 @@ def pagina(meta, cuerpo):
 <meta property="og:type" content="{"article" if meta.get("tipo")=="articulo" else "website"}">
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="{DOMINIO}/img/vaso-cocina-mediterranea.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z' fill='%232aa5c9'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="css/estilo.css">
 <meta name="google-adsense-account" content="ca-pub-3880195370765258">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3880195370765258" crossorigin="anonymous"></script>
@@ -55,22 +65,81 @@ document.querySelectorAll('.tabla-scroll table').forEach(function(t){{var h=[].m
 </html>
 '''
 
+def url_de(p):
+    return DOMINIO + "/" + ("" if p == "index.html" else p[:-5])
+
+def enlaces_limpios(html):
+    """Enlaces internos sin .html (Vercel usa cleanUrls y si no redirige con 308)."""
+    def rep(m):
+        nombre, frag = m.group(1), m.group(2) or ""
+        if nombre.startswith("google"):
+            return m.group(0)
+        return f'href="{"/" if nombre == "index" else nombre}{frag}"'
+    return re.sub(r'href="([a-z0-9-]+)\.html(#[^"]*)?"', rep, html)
+
+def migas_schema(cuerpo):
+    m = re.search(r'<div class="migas">(.*?)</div>', cuerpo, flags=re.S)
+    if not m:
+        return ""
+    items = []
+    for i, (href, nombre) in enumerate(re.findall(r'<a href="([^"]+)">([^<]+)</a>', m.group(1)), 1):
+        items.append({"@type": "ListItem", "position": i, "name": nombre, "item": url_de(href)})
+    final = re.sub(r"<[^>]+>", "", m.group(1).split("›")[-1]).strip()
+    return items, final
+
+def json_ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>"
+
+# Ciudades: se enlazan entre sí al final de cada página de ciudad.
+ciudades = []
+for f in sorted(SRC.glob("c-*.html")):
+    m = dict(re.findall(r"<!--(\w+):\s*(.*?)-->", f.read_text(encoding="utf-8").split("\n\n",1)[0]))
+    if m["path"].startswith("dureza-agua-") and m["path"] != "dureza-agua-por-ciudad.html":
+        nombre = re.search(r"Dureza del agua en (.+?)(?: por | y |:)", m["title"]).group(1)
+        ciudades.append((m["path"], nombre))
+ciudades.sort(key=lambda c: unicodedata.normalize("NFD", c[1]).encode("ascii", "ignore").lower())
+
+def bloque_ciudades(ruta):
+    lis = "".join(f'<li><a href="{p}">{n}</a></li>' for p, n in ciudades if p != ruta)
+    return (f'<aside class="relacionados"><h2>Dureza del agua en otras ciudades</h2><ul>{lis}'
+            '<li><a href="dureza-agua-por-ciudad.html">Todas las ciudades</a></li></ul></aside>\n')
+
 paginas = []
 for f in sorted(SRC.glob("*.html")):
     txt = f.read_text(encoding="utf-8")
     meta = dict(re.findall(r"<!--(\w+):\s*(.*?)-->", txt.split("\n\n",1)[0]))
     cuerpo = re.sub(r"^(<!--\w+:.*?-->\s*)+", "", txt, flags=re.S)
     cuerpo = re.sub(r"<!--INC:(\w+)-->", lambda m: (SRC/"inc"/(m.group(1)+".html")).read_text(encoding="utf-8"), cuerpo)
+    if any(meta["path"] == p for p, _ in ciudades):
+        cuerpo = cuerpo.rstrip("\n") + "\n" + bloque_ciudades(meta["path"])
+    schemas = []
     if meta.get("tipo") == "articulo":
-        meta["schema"] = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article",'
-            f'"headline":"{meta["title"].split(" | ")[0]}","description":"{meta["desc"]}",'
-            f'"dateModified":"{meta.get("fecha","")}","author":{{"@type":"Person","name":"Ismael"}},'
-            f'"publisher":{{"@type":"Organization","name":"{SITIO}"}},"inLanguage":"es-ES"}}</script>')
-    (OUT / meta["path"]).write_text(pagina(meta, cuerpo), encoding="utf-8")
-    paginas.append(meta["path"])
+        schemas.append({"@context": "https://schema.org", "@type": "Article",
+            "headline": meta["title"].split(" | ")[0], "description": meta["desc"],
+            "datePublished": meta.get("fecha", ""), "dateModified": meta.get("mod", meta.get("fecha", "")),
+            "image": DOMINIO + "/img/vaso-cocina-mediterranea.webp",
+            "mainEntityOfPage": url_de(meta["path"]),
+            "author": {"@type": "Person", "name": "Ismael", "url": DOMINIO + "/sobre-nosotros"},
+            "publisher": {"@type": "Organization", "name": SITIO, "url": DOMINIO + "/",
+                          "logo": {"@type": "ImageObject", "url": DOMINIO + "/favicon-192x192.png"}},
+            "inLanguage": "es-ES"})
+    migas = migas_schema(cuerpo)
+    if migas:
+        items, final = migas
+        items.append({"@type": "ListItem", "position": len(items) + 1, "name": final})
+        schemas.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
+    if meta["path"] == "index.html":
+        schemas.append({"@context": "https://schema.org", "@type": "WebSite", "name": SITIO,
+                        "url": DOMINIO + "/", "inLanguage": "es-ES"})
+        schemas.append({"@context": "https://schema.org", "@type": "Organization", "name": SITIO,
+                        "url": DOMINIO + "/", "logo": DOMINIO + "/favicon-192x192.png"})
+    meta["schema"] = "\n".join(json_ld(s) for s in schemas)
+    html = enlaces_limpios(pagina(meta, cuerpo))
+    (OUT / meta["path"]).write_text(html, encoding="utf-8")
+    paginas.append((meta["path"], meta.get("mod", meta.get("fecha", ""))))
 
 hoy = datetime.date.today().isoformat()
-urls = "".join(f"<url><loc>{DOMINIO}/{'' if p=='index.html' else p[:-5]}</loc><lastmod>{hoy}</lastmod></url>" for p in paginas)
+urls = "".join(f"<url><loc>{url_de(p)}</loc><lastmod>{(m or hoy)}</lastmod></url>" for p, m in paginas if p not in NO_SITEMAP)
 (OUT/"sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding="utf-8")
 (OUT/"robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
-print("\n".join(paginas))
+print("\n".join(p for p, _ in paginas))
