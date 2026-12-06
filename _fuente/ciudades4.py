@@ -131,6 +131,121 @@ CITIES.append(dict(slug="gijon",nombre="Gijón",prov="Asturias",
  desc_txt="<strong>No compensa.</strong> Con 8–12 ºf la cal apenas se nota.",
  extra=""))
 
+CITIES.append(dict(slug="oviedo",nombre="Oviedo",prov="Asturias",
+ titulo="Dureza del agua en Oviedo por zonas: 12–23 ºf (2026)",
+ desc="¿El agua de Oviedo es dura? Medianamente dura: 18–23 ºf en las redes de la ciudad y unos 12 ºf en La Corredoria y Colloto, según el SINAC (2026). Lavavajillas y descalcificador.",
+ resumen=["En el casco urbano de Oviedo el agua es <strong>medianamente dura</strong>: <strong>17,8–18,7 ºf</strong> en las redes Oviedo 1A y 1B y <strong>22,7 ºf</strong> en la red Oviedo 2.","En <strong>La Corredoria</strong> y <strong>Colloto</strong>, que reciben agua del Consorcio de Aguas de Asturias, baja a unos <strong>12 ºf</strong>.","Algunos pueblos del concejo con agua de pozo o manantial (Las Caldas, Manzaneda) llegan a 33–35 ºf."],
+ gestor="el servicio municipal de aguas del Ayuntamiento de Oviedo",
+ filas=[("Red Oviedo 1A",187,"04/08/2026"),("Red Oviedo 1B",178,"01/07/2026"),("Red Oviedo 2",227,"21/01/2026"),("La Corredoria (agua de CADASA)",126,"05/11/2025","14.293 hab."),("Colloto (agua de CADASA)",116,"12/11/2025","3.410 hab."),("Olloniego",211,"01/10/2025","Olloniego"),("Las Caldas y otras",353,"04/08/2026","Las Caldas, Casielles…"),("Manzaneda",331,"01/10/2025","Manzaneda")],
+ nota_tabla="Selección de las más de 40 redes que lista el SINAC para el concejo de Oviedo (muchas son de pueblos pequeños).",
+ porque="""<p>La ciudad de Oviedo se abastece sobre todo del <strong>embalse de Los Alfilorios</strong>, en Morcín, y de captaciones propias, mientras que barrios como La Corredoria o Colloto reciben agua del <strong>Consorcio de Aguas de Asturias</strong> (CADASA), procedente de otros embalses de la región. Según el SINAC, las redes principales combinan agua de embalse, laguna y pozo.</p>
+<p>El centro de Asturias tiene muchas rocas <strong>calizas</strong>, que sí se disuelven. Por eso el agua de Oviedo es algo más dura que la de Gijón o la del resto del norte, aunque sigue lejos de los valores del Mediterráneo. Los pueblos que dependen de pozos o manantiales propios en zonas calizas son los que más cal tienen.</p>""",
+ beber="Sí, cumple la normativa y tiene buena fama de sabor.",
+ lavav="Oviedo 1A y 1B: <strong>10 ºdH</strong>. Oviedo 2: <strong>13 ºdH</strong>. La Corredoria y Colloto: <strong>7 ºdH</strong>.",
+ desc_txt="En la ciudad <strong>normalmente no compensa</strong> (18–23 ºf): basta con ajustar el lavavajillas y limpiar la cal de vez en cuando. En pueblos con más de 30 ºf, como Las Caldas, puede tener sentido.",
+ extra=""))
+
+CITIES.append(dict(slug="cartagena",nombre="Cartagena",prov="Murcia",
+ titulo="Dureza del agua en Cartagena por zonas: 12–21 ºf (2026)",
+ desc="¿El agua de Cartagena es dura? Medianamente dura: 12–14 ºf en la ciudad y 15–21 ºf en La Manga, Los Nietos o El Algar, según el SINAC (2026). Lavavajillas y descalcificador.",
+ resumen=["En la ciudad de Cartagena el agua es <strong>medianamente dura, tirando a blanda</strong>: <strong>12,5 ºf</strong> en la red Cabezo Beaza y <strong>13,7 ºf</strong> en la de Tentegorra (Santa Lucía, Barriada Hispanoamérica…).","En la costa y el campo sube algo: <strong>15–18 ºf</strong> en La Manga, unos <strong>19–21 ºf</strong> en Los Nietos, El Algar, Isla Plana o Mar de Cristal.","Es bastante menos dura que la de Murcia capital porque buena parte del agua es <strong>desalada</strong>."],
+ gestor="Hidrogea (agua de la Mancomunidad de los Canales del Taibilla)",
+ filas=[("Red Cabezo Beaza (parte de la ciudad, La Aparecida, La Puebla…)",125,"07/07/2026","11.210 hab. de Cartagena (27 %)"),("Red Tentegorra (Santa Lucía, Barriada Hispanoamérica, Los Dolores…)",137,"06/08/2026","Barrios del oeste y norte"),("Red principal La Manga",153,"21/10/2026","La Manga del Mar Menor"),("Cabo de Palos",118,"13/08/2026","Cabo de Palos, Cala Flores"),("La Aljorra – Albujón",132,"04/06/2026","La Aljorra, Albujón"),("El Algar",188,"19/11/2026","El Algar, Las Lomas"),("Los Nietos",195,"19/11/2026","Los Nietos, Islas Menores"),("Isla Plana",205,"13/08/2026","Isla Plana"),("Mar de Cristal",212,"10/09/2026","Mar de Cristal")],
+ nota_tabla="Selección de las más de 30 redes que lista el SINAC para el municipio de Cartagena (gestionadas por Hidrogea).",
+ porque="""<p>Cartagena recibe el agua de la <strong>Mancomunidad de los Canales del Taibilla</strong>, que mezcla agua del río Taibilla, del trasvase Tajo-Segura y de varias <strong>desaladoras</strong> de la costa murciana y alicantina. Según el SINAC, todas las redes del municipio reciben esa mezcla de río, embalse y agua de mar desalada.</p>
+<p>El agua de río del sureste es dura, porque atraviesa terrenos calizos y con yesos; la desalada, en cambio, sale casi sin minerales. La proporción de cada una cambia según el año y la época, así que la dureza puede variar varios grados de un análisis a otro. Las redes más alejadas, con depósitos y tramos largos, suelen dar algo más.</p>""",
+ beber="Sí, cumple la normativa. Si te molesta el sabor, una jarra con filtro de carbón quita el cloro.",
+ lavav="Ciudad (Cabezo Beaza, Tentegorra): <strong>7–8 ºdH</strong>. La Manga y Cabo de Palos: <strong>7–9 ºdH</strong>. Los Nietos, El Algar, Isla Plana, Mar de Cristal: <strong>11–12 ºdH</strong>.",
+ desc_txt="En la ciudad <strong>no compensa</strong> (12–14 ºf). En las zonas de 19–21 ºf es <strong>opcional</strong>: puede ayudar si tienes termo eléctrico, pero no es imprescindible.",
+ extra=""))
+
+CITIES.append(dict(slug="santa-cruz-de-tenerife",nombre="Santa Cruz de Tenerife",prov="Santa Cruz de Tenerife",
+ titulo="Dureza del agua en Santa Cruz de Tenerife: 6–23 ºf",
+ desc="¿El agua de Santa Cruz de Tenerife es dura? Depende del barrio: de 6 ºf en Salamanca o Chamberí a 22 ºf en La Salud, según los análisis de EMMASA en el SINAC (2026).",
+ resumen=["En Santa Cruz la dureza <strong>cambia mucho según el barrio</strong>, porque se mezcla agua desalada con agua de galerías.","Muy blanda en <strong>Salamanca, Chamberí, Barrio Nuevo o la Alegría</strong> (6–7 ºf) y en Anaga Bajo (8 ºf); medianamente dura en <strong>Cueva Roja</strong> (14 ºf), Añaza (16 ºf) y <strong>La Salud</strong> (22,5 ºf).","Las zonas altas con agua solo de galería o pozo, como <strong>La Gallega</strong> o Llano del Moro, llegan a 20–34 ºf."],
+ gestor="EMMASA (Empresa Mixta de Aguas de Santa Cruz de Tenerife)",
+ filas=[("Red Cueva Roja",141,"20/05/2026","22.322 hab. (15 %)"),("Red Residencial Anaga Bajo",82,"17/11/2026","19.346 hab. (13 %)"),("Red Salamanca",61,"17/11/2026","16.369 hab. (11 %)"),("Red La Salud",225,"19/05/2026","16.369 hab. (11 %)"),("Red Delicias",100,"17/11/2026","8.929 hab. (6 %)"),("Red Chamberí",67,"17/11/2026","7.441 hab. (5 %)"),("Red Añaza",160,"17/11/2026","Añaza, Acorán"),("Red Barrio Nuevo",66,"17/11/2026","2.976 hab. (2 %)"),("Red María Jiménez",140,"17/11/2026","María Jiménez"),("Red San Andrés",120,"17/11/2026","San Andrés"),("Red La Gallega (galería y pozos)",320,"28/04/2026","La Gallega")],
+ nota_tabla="Selección de las redes de EMMASA con más población que lista el SINAC para el municipio (hay más de 40).",
+ porque="""<p>En Tenerife casi no hay ríos: el agua se saca de <strong>galerías</strong> (túneles excavados en la montaña) y pozos en terreno volcánico, y se completa con <strong>agua de mar desalada</strong>. Según el SINAC, las redes de la ciudad mezclan agua desalada, de galería y de pozo.</p>
+<p>El agua de galería atraviesa rocas volcánicas y se carga de sales (sobre todo bicarbonatos, sodio y magnesio); la desalada sale casi sin minerales. Por eso los barrios que reciben más agua desalada, como Salamanca o Chamberí, tienen 6–7 ºf, y los que dependen más de galerías o pozos, como La Salud o La Gallega, tienen bastante más.</p>""",
+ beber="Sí, cumple la normativa. Mucha gente en Tenerife bebe embotellada por costumbre y por el sabor del agua de galería; si te molesta, una jarra con filtro de carbón ayuda con el cloro.",
+ lavav="Salamanca, Chamberí, Barrio Nuevo, Anaga Bajo: <strong>3–5 ºdH</strong>. Cueva Roja, Delicias, María Jiménez: <strong>6–8 ºdH</strong>. Añaza: <strong>9 ºdH</strong>. La Salud: <strong>13 ºdH</strong>. La Gallega: <strong>18 ºdH</strong>.",
+ desc_txt="En casi toda la ciudad <strong>no compensa</strong>. En La Salud es opcional, y en zonas altas con más de 30 ºf, como La Gallega, puede merecer la pena.",
+ extra=""))
+
+CITIES.append(dict(slug="pamplona",nombre="Pamplona (Iruña)",prov="Navarra",
+ titulo="Dureza del agua en Pamplona (Iruña): 12,7 ºf (2026)",
+ desc="¿El agua de Pamplona es dura? No mucho: 12,7 ºf según el último análisis del SINAC (octubre de 2026), en la red que abastece a toda la ciudad. Lavavajillas y descalcificador.",
+ resumen=["El agua de Pamplona es <strong>medianamente dura, casi blanda</strong>: <strong>12,7 ºf</strong> (127 mg/L) en el último análisis (5 de octubre de 2026).","Una sola red, la de la <strong>Mancomunidad de la Comarca de Pamplona</strong>, abastece al 100 % de la ciudad.","En el lavavajillas, unos <strong>7 ºdH</strong>. Un descalcificador <strong>no compensa</strong>."],
+ gestor="la Mancomunidad de la Comarca de Pamplona (SCPSA)",
+ filas=[("Red Pamplona-Iruña",127,"05/10/2026","209.676 hab. (100 %)")],
+ nota_tabla="Red que lista el SINAC para el municipio de Pamplona. El calcio y el magnesio del mismo análisis equivalen a unos 129 mg/L, coherente con el dato de dureza.",
+ porque="""<p>La comarca de Pamplona se abastece sobre todo del <strong>embalse de Eugui</strong>, en el río Arga, y del <strong>manantial de Arteta</strong>, además del agua del Canal de Navarra. Según el SINAC, la red de la ciudad recibe agua de embalse o canal y de manantial.</p>
+<p>El agua del Pirineo navarro llega con poca mineralización, mientras que la de Arteta, un manantial kárstico, aporta algo más de calcio. La mezcla queda en torno a 12–13 ºf: poca cal para lo que es habitual en el valle del Ebro.</p>""",
+ beber="Sí, cumple la normativa y tiene buena fama de sabor.",
+ lavav="Unos <strong>7 ºdH</strong>.",
+ desc_txt="<strong>No compensa.</strong> Con 12,7 ºf la cal es poca y se controla con limpiezas de vez en cuando.",
+ extra=""))
+
+CITIES.append(dict(slug="almeria",nombre="Almería",prov="Almería",
+ titulo="Dureza del agua en Almería por barrios: 14–54 ºf (2026)",
+ desc="¿El agua de Almería es dura? En la red principal, 14 ºf (medianamente dura), pero hay barrios como La Joya con 54 ºf. Dureza por redes según el SINAC (2026), lavavajillas y descalcificador.",
+ resumen=["En la <strong>red principal de Almería</strong> el agua es <strong>medianamente dura</strong>: <strong>14,3 ºf</strong> (julio de 2026).","En barrios y núcleos del este sube: <strong>16–19 ºf</strong> en La Cañada, El Alquián o Loma Cabrera y <strong>22,5 ºf</strong> en Retamar.","La red de <strong>La Joya</strong> (unos 8.600 vecinos) es <strong>muy dura</strong>: <strong>53,6 ºf</strong>. Allí un descalcificador sí suele merecer la pena."],
+ gestor="Aqualia (Aguas de Almería)",
+ filas=[("Red Almería (principal)",143,"20/07/2026","85.698 hab. (50 %)"),("Red La Joya",536,"27/10/2026","8.570 hab. (5 %)"),("Red Retamar",225,"07/07/2026","Retamar"),("Red La Cañada de San Urbano",162,"14/07/2026","La Cañada de San Urbano"),("Red El Alquián",190,"14/07/2026","El Alquián"),("Red Loma Cabrera",177,"14/07/2026","Loma Cabrera"),("Red Costacabana",153,"14/07/2026","Costacabana"),("Red Cabo de Gata",168,"20/07/2026","Cabo de Gata"),("Red Castell del Rey",555,"06/10/2026","Castell del Rey")],
+ nota_tabla="Redes de Aqualia que lista el SINAC para el municipio de Almería.",
+ porque="""<p>Almería es de las zonas más secas de Europa y se abastece de dos fuentes: <strong>agua de mar desalada</strong> y <strong>pozos</strong>. Según el SINAC, todas las redes del municipio mezclan ambas, y el agua pasa por plantas de ósmosis inversa.</p>
+<p>El agua de los acuíferos de la zona atraviesa calizas, dolomías y yesos y sale muy cargada de calcio, magnesio y sulfatos; la desalada, en cambio, sale casi sin minerales. La red principal recibe sobre todo agua desalada y por eso se queda en 14 ºf, mientras que las redes que dependen más de pozos, como La Joya o Castell del Rey, superan los 50 ºf.</p>""",
+ beber="Sí, cumple la normativa. En las redes con mucha agua de pozo el sabor es más mineral; una jarra con filtro de carbón quita el cloro y la ósmosis inversa casera da un agua mucho más ligera.",
+ lavav="Red principal: <strong>8 ºdH</strong>. La Cañada, El Alquián, Loma Cabrera, Costacabana, Cabo de Gata: <strong>9–11 ºdH</strong>. Retamar: <strong>13 ºdH</strong>. La Joya y Castell del Rey: <strong>30 ºdH</strong> o el máximo de tu aparato.",
+ desc_txt="En la red principal <strong>no suele compensar</strong>. En La Joya y Castell del Rey (más de 50 ºf) <strong>sí merece la pena</strong>, sobre todo con termo eléctrico.",
+ extra=""))
+
+CITIES.append(dict(slug="san-sebastian",nombre="San Sebastián (Donostia)",prov="Gipuzkoa",
+ titulo="Dureza del agua en San Sebastián (Donostia): 5–6 ºf",
+ desc="¿El agua de San Sebastián es dura? No: es muy blanda, unos 5–6 ºf en todos los barrios según los análisis oficiales (SINAC / EKUIS). Lavavajillas y por qué no necesitas descalcificador.",
+ datos="SINAC (datos de EKUIS, Gobierno Vasco)",
+ resumen=["El agua de San Sebastián es <strong>muy blanda</strong>: entre <strong>5 y 6 ºf</strong> en todas las redes de la ciudad.","Viene del <strong>embalse de Añarbe</strong>, con muy poca cal.","En el lavavajillas, el nivel más bajo; un descalcificador <strong>no tiene sentido</strong>."],
+ gestor="Aguas del Añarbe y el servicio municipal de aguas de Donostia",
+ intro_tabla="En el País Vasco, el SINAC recoge los datos del sistema EKUIS del Gobierno Vasco. Estos son los últimos análisis de dureza publicados para las redes de Donostia (2024–2025):",
+ filas=[("Red de Amara",55,"21/10/2024"),("Red de Martutene",61,"26/12/2025"),("Red de Oriabenta",62,"28/11/2025"),("Red de Ulía",54,"30/10/2024"),("Red de Urgull",52,"07/06/2024"),("Red de Matia",54,"24/10/2024"),("Red de Putzueta",59,"16/10/2024"),("Red de Arriola",52,"21/08/2024"),("Red La Paz",57,"30/10/2024"),("Red Mons",57,"23/10/2024"),("Red Igeldo",51,"24/10/2024"),("Red Txalin",55,"05/09/2024")],
+ nota_tabla="Redes de distribución de Donostia que lista el SINAC, con la fecha del último análisis de dureza publicado. Como toda la ciudad recibe agua del mismo origen, la dureza apenas cambia entre barrios ni de un año a otro.",
+ porque="""<p>San Sebastián y buena parte de Gipuzkoa beben agua del <strong>embalse de Añarbe</strong>, en una cuenca muy lluviosa de montaña. El agua se potabiliza en la planta de Petritegi y se reparte a los depósitos de los barrios.</p>
+<p>Esa agua es de lluvia que pasa poco tiempo en contacto con el terreno, así que lleva muy poco calcio y magnesio: de las más blandas de España.</p>""",
+ beber="Sí, y es un agua muy ligera. Si notas sabor a cloro, deja una jarra abierta en la nevera unas horas.",
+ lavav="El nivel <strong>más bajo</strong> de tu lavavajillas (unos 3 ºdH).",
+ desc_txt="<strong>No tiene sentido.</strong> Con 5–6 ºf no hay cal que quitar.",
+ extra="<h3>Un detalle con agua tan blanda</h3><p>Hace mucha espuma y cuesta aclarar el jabón: usa menos detergente del que indica el envase.</p>"))
+
+CITIES.append(dict(slug="santander",nombre="Santander",prov="Cantabria",
+ titulo="Dureza del agua en Santander: 20 ºf (2026)",
+ desc="¿El agua de Santander es dura? Medianamente dura: 20,4 ºf según el último análisis oficial del SINAC (junio de 2026), en la red que abastece a toda la ciudad. Lavavajillas y descalcificador.",
+ resumen=["El agua de Santander es <strong>medianamente dura</strong>: <strong>20,4 ºf</strong> (204 mg/L) en el último análisis (2 de junio de 2026).","Una sola red, gestionada por <strong>Aqualia</strong>, abastece al 100 % de la ciudad.","En el lavavajillas, unos <strong>11 ºdH</strong>. Un descalcificador es <strong>opcional</strong>."],
+ gestor="Aqualia (concesionaria del Ayuntamiento de Santander)",
+ filas=[("Red de Santander",204,"02/06/2026","127.392 hab. (100 %)")],
+ nota_tabla="Red que lista el SINAC para el municipio de Santander. El calcio y el magnesio del mismo análisis equivalen a unos 203 mg/L, coherente con el dato de dureza.",
+ porque="""<p>Santander se abastece sobre todo de agua de <strong>río</strong> (el Pas es su principal fuente) y, cuando hace falta, de pozos, manantiales y aportes de otros sistemas de Cantabria. Según el SINAC, la red de la ciudad combina agua de río o embalse, pozos y manantiales.</p>
+<p>Buena parte del agua atraviesa terrenos calizos antes de llegar a la potabilizadora, así que lleva algo más de cal que la de Bilbao o San Sebastián: unos 20 ºf, un valor intermedio.</p>""",
+ beber="Sí, cumple la normativa.",
+ lavav="Unos <strong>11 ºdH</strong>.",
+ desc_txt="<strong>Opcional.</strong> Con 20 ºf la cal se nota algo en grifos y mamparas, pero se controla con limpiezas regulares. Si tienes termo eléctrico, un equipo pequeño puede alargar su vida.",
+ extra=""))
+
+CITIES.append(dict(slug="castellon",nombre="Castellón de la Plana",prov="Castellón",
+ titulo="Dureza del agua en Castellón de la Plana: 53 ºf, muy dura",
+ desc="¿El agua de Castellón es dura? Sí, muy dura: 52,8 ºf según el último análisis oficial del SINAC (noviembre de 2026). Por qué, qué poner en el lavavajillas y si compensa un descalcificador.",
+ resumen=["El agua de Castellón de la Plana es <strong>muy dura</strong>: <strong>52,8 ºf</strong> (528 mg/L) en el último análisis de la red general (16 de noviembre de 2026).","Es de las más duras de las capitales españolas, más incluso que la de Valencia.","Viene de <strong>pozos</strong> del acuífero de La Plana. Un descalcificador <strong>suele merecer la pena</strong>."],
+ gestor="FACSA (Sociedad de Fomento Agrícola Castellonense)",
+ capitales=True,
+ filas=[("Red Castelló de la Plana – general",528,"16/11/2026","Toda la ciudad")],
+ nota_tabla="Red que lista el SINAC para el municipio de Castellón de la Plana. El calcio y el magnesio del mismo análisis equivalen también a unos 528 mg/L.",
+ porque="""<p>Castellón se abastece de <strong>pozos</strong> que extraen agua del acuífero de La Plana y de las sierras calizas que la rodean. Según el SINAC, toda el agua de la red general procede de pozos.</p>
+<p>Esa agua pasa mucho tiempo en contacto con rocas calizas y dolomías, que se disuelven poco a poco, y se carga de calcio y magnesio. Por eso Castellón tiene un agua muy dura, con mucha más cal que las ciudades que beben agua de embalse.</p>""",
+ beber="Sí, cumple la normativa. Su sabor mineral es lo que más se nota; una jarra con filtro de carbón quita el cloro, y la ósmosis inversa (con descalcificador previo) da un agua mucho más ligera.",
+ lavav="Pon el <strong>máximo</strong> de tu lavavajillas (unos 30 ºdH o más) y mantén siempre lleno el depósito de sal.",
+ desc_txt="<strong>Suele merecer la pena</strong>, sobre todo si tienes termo eléctrico o caldera: con 53 ºf la cal se acumula muy rápido. Lee también <a href=\"cal-en-el-termo-y-la-caldera.html\">cal en el termo y la caldera</a>.",
+ extra=""))
+
 # Corrección: en estas fichas los valores de "filas" se escribieron en décimas de ºf; se pasan a mg/L.
 for _c in CITIES:
     if _c["slug"] in ("las-palmas-de-gran-canaria","bilbao","cordoba","a-coruna","granada","gijon"):
