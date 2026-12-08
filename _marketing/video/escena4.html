@@ -76,7 +76,7 @@ if(D.tipo==='mito'){
 }else{
  ttag.textContent=D.etiqueta; h1.innerHTML=D.titulo; rt.innerHTML=D.titulo_corto; src.textContent=D.fuente;
  const L=D.lista; const max=Math.max(...L.map(x=>x[1]));
- rk.innerHTML=L.map(([n,v],i)=>`<div class="row" id="r${i}"><div class="p">${i+1}</div><div class="n"${n.length>10?' style="font-size:46px"':''}>${n}</div><div class="b" data-v="${v}" style="width:0;background:${D.color}">${String(v).replace('.',',')} ºf</div></div>`).join('');
+ rk.innerHTML=L.map(([n,v],i)=>`<div class="row" id="r${i}"><div class="p">${i+1}</div><div class="n"${n.length>12?' style="font-size:40px"':n.length>8?' style="font-size:46px"':''}>${n}</div><div class="b" data-v="${v}" style="width:0;background:${D.color}">${String(v).replace('.',',')} ºf</div></div>`).join('');
  T={t1:[0,2.6],t2:[2.6,10.2],s6:[10.2,13.5]};
  ct.textContent='¿Y tu ciudad?';
  window.render=(t)=>{
