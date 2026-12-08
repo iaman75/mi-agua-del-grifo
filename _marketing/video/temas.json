@@ -36,7 +36,8 @@
   "tiktok_publicado": "2026-12-07",
   "pin_video_publicado": "2026-12-07",
   "reel_publicado": "2026-12-07",
-  "fb_video_publicado": "2026-12-07"
+  "fb_video_publicado": "2026-12-07",
+  "tiktok_comentado": "2026-12-08"
  },
  "mito-rinon": {
   "tipo": "mito",
@@ -52,7 +53,9 @@
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
   "fb_video_publicado": "2026-12-08",
-  "pin_video_publicado": "2026-12-08"
+  "pin_video_publicado": "2026-12-08",
+  "tiktok_comentado": "2026-12-08",
+  "fb_comentado": "2026-12-08"
  },
  "mito-hervir": {
   "tipo": "mito",
@@ -68,7 +71,8 @@
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
   "fb_video_publicado": "2026-12-08",
-  "pin_video_publicado": "2026-12-08"
+  "pin_video_publicado": "2026-12-08",
+  "fb_comentado": "2026-12-08"
  },
  "top-mas-blandas": {
   "tipo": "top",
@@ -106,7 +110,8 @@
   "pin_desc": "Vigo (1,5 ºf), A Coruña, Burgos, Las Palmas y San Sebastián: las ciudades con menos cal en el agua del grifo según los análisis oficiales del SINAC. Mira la de tu ciudad en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
-  "pin_video_publicado": "2026-12-08"
+  "pin_video_publicado": "2026-12-08",
+  "tiktok_comentado": "2026-12-08"
  },
  "mito-embotellada": {
   "tipo": "mito",
