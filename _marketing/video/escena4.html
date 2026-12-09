@@ -22,6 +22,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;font-family:'DejaVu Sans',A
 .exp2{position:absolute;top:1250px;left:70px;right:150px;font-size:48px;line-height:1.3;color:#0b5d8c;font-weight:700}
 .h1{top:390px;font-size:96px}
 .h1 span{color:#ffd23f}
+#t1 .h1{font-size:96px;top:400px}#t1 .h1 span{color:#b83c3c}#t1 .tag{background:#073b5a;color:#ffd23f}#t1 .h2{top:1300px;color:#073b5a;font-size:84px}
 .h2{position:absolute;top:900px;left:70px;right:150px;font-size:70px;font-weight:800;opacity:.95}
 .rk{position:absolute;left:70px;right:150px;top:520px}
 .row{display:flex;align-items:center;height:190px;gap:26px}
@@ -33,8 +34,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;font-family:'DejaVu Sans',A
 #s6{background:linear-gradient(165deg,#073b5a,#0b5d8c 55%,#2aa5c9)}
 .url{position:absolute;top:900px;left:70px;right:150px;text-align:center;background:#fff;color:#0b5d8c;font-size:68px;font-weight:800;padding:40px 10px;border-radius:40px}
 .c2{position:absolute;top:1130px;left:70px;right:150px;text-align:center;font-size:54px;font-weight:700;line-height:1.3}
+#h0{background:radial-gradient(circle at 50% 40%,#ffe066,#ffd23f 55%,#f5b700);color:#073b5a;z-index:7}
+#h0 .k1{position:absolute;top:470px;left:60px;right:60px;text-align:center;font-size:84px;font-weight:800;letter-spacing:2px}
+#h0 .k2{position:absolute;top:600px;left:30px;right:30px;text-align:center;font-weight:800;line-height:1;white-space:nowrap}
+#h0 .k3{position:absolute;top:960px;left:90px;right:90px;text-align:center;font-size:66px;font-weight:800;line-height:1.2;background:#073b5a;color:#fff;padding:34px 30px;border-radius:40px}
+#h0 .k3 b{color:#ffd23f}
+#h0 .kq{position:absolute;top:650px;left:80px;right:80px;text-align:center;font-size:104px;font-weight:800;line-height:1.1}
+#h0 .kq span{color:#b83c3c}
 </style></head><body>
 <div id="bar"></div><div class="brand">Mi Agua <b>del Grifo</b></div>
+<div class="sc" id="h0"><div class="k1">¿VERDAD O MITO?</div><div class="kq" id="kq"></div><div class="k3" style="top:1250px">¿Tú qué crees? <b>Responde antes del final</b> 👇</div></div>
 <!-- MITO: pregunta (visible desde el fotograma 0) -->
 <div class="sc" id="m1"><div class="bg" style="background-image:url(/img/cal-grifo.webp)"></div>
  <div class="tag">¿VERDAD O MITO?</div>
@@ -45,7 +54,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;font-family:'DejaVu Sans',A
  <div class="timer"><div id="tm"></div></div><div class="tt">Responde antes de que acabe</div></div>
 <div class="sc" id="m2"><div class="verd"><span id="verd"></span></div><div class="exp" id="exp"></div><div class="exp2" id="exp2"></div></div>
 <!-- TOP 5 -->
-<div class="sc" id="t1"><div class="bg" style="background-image:url(/img/cal-grifo.webp)"></div>
+<div class="sc" id="t1" style="background:radial-gradient(circle at 50% 40%,#ffe066,#ffd23f 55%,#f5b700);color:#073b5a">
  <div class="tag" id="ttag"></div><div class="big h1" id="h1"></div><div class="h2">¿Está la tuya? 👀</div></div>
 <div class="sc" id="t2"><div class="big rt" id="rt"></div><div class="rk" id="rk"></div><div class="src" id="src"></div></div>
 <!-- cierre -->
@@ -53,7 +62,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;font-family:'DejaVu Sans',A
 <script>
 const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
 const cl=x=>Math.min(1,Math.max(0,x)), ease=x=>1-Math.pow(1-cl(x),3), back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
-const DUR=D.tipo==='top'?13:12;
+const DUR=13; const HK=1.5, SH=1.0;
 let T;
 if(D.tipo==='mito'){
  claim.innerHTML=`«${D.frase}»`; if(D.frase.length>60) claim.style.fontSize='72px';
@@ -62,13 +71,18 @@ if(D.tipo==='mito'){
  exp.textContent=D.explica; exp2.textContent=D.extra||'';
  T={m1:[0,4.0],m2:[4.0,9.6],s6:[9.6,12.5]};
  ct.textContent='¿Lo sabías?';
- window.render=(t)=>{
-  bar.style.width=(t/DUR*100)+'%';
+ kq.innerHTML=`«${D.frase}»`; if(D.frase.length>34) kq.style.fontSize='88px'; if(D.frase.length>50) kq.style.fontSize='76px';
+ window.render=(T0)=>{
+  bar.style.width=(T0/DUR*100)+'%';
+  h0.style.opacity=T0<HK?1:0;
+  kq.style.transform=`scale(${1+0.14*(1-Math.min(1,T0/0.25))**2+0.02*Math.sin(T0*9)})`;
+  document.querySelector('#h0 .k3').style.transform=`scale(${0.9+0.1*back(T0/0.35)})`;
+  const t=Math.max(0.5,T0-SH);
   for(const id of ['m1','m2','t1','t2','s6']){const r=T[id];document.getElementById(id).style.opacity=(r&&t>=r[0]&&t<r[1])?1:0;}
   claim.style.transform=`scale(${1+0.025*Math.sin(t*6)})`; claim.style.transformOrigin='left center';
   tm.style.width=(100-cl(t/3.4)*100)+'%';
   ['A','B','C'].forEach(k=>{const e=document.getElementById('o'+k);const ok=k===D.respuesta;if(t>3.4){e.style.background=ok?col:'rgba(255,255,255,.06)';e.style.borderColor=ok?'#fff':'rgba(255,255,255,.15)';e.style.opacity=ok?1:.45;e.style.transform=ok?`scale(${back((t-3.4)/0.3)*0.06+1})`:'';}else{e.style.background='';e.style.borderColor='';e.style.opacity=1;e.style.transform='';}});
-  document.querySelector('.brand').style.color=(t>=4.0&&t<9.6)?'#073b5a':'#fff';
+  document.querySelector('.brand').style.color=(T0<HK||(t>=4.0&&t<9.6))?'#073b5a':'#fff';
   document.querySelector('.verd').style.transform=`scale(${back((t-4.0)/0.4)})`;
   exp.style.opacity=cl((t-4.6)/0.4); exp2.style.opacity=cl((t-6.4)/0.4);
   document.querySelector('.url').style.transform=`scale(${0.92+0.08*Math.abs(Math.sin(t*4))})`;
@@ -82,9 +96,10 @@ if(D.tipo==='mito'){
  window.render=(t)=>{
   bar.style.width=(t/DUR*100)+'%';
   for(const id of ['m1','m2','t1','t2','s6']){const r=T[id];document.getElementById(id).style.opacity=(r&&t>=r[0]&&t<r[1])?1:0;}
-  h1.style.transform=`scale(${1+0.025*Math.sin(t*6)})`; h1.style.transformOrigin='left center';
+  h1.style.transform=`scale(${1+0.14*(1-Math.min(1,t/0.25))**2+0.025*Math.sin(t*6)})`; h1.style.transformOrigin='left center';
   // las filas aparecen de abajo (5º) a arriba (1º), una cada 1,2 s
   L.forEach((x,i)=>{const k=L.length-1-i;const t0=2.9+k*1.25;const row=document.getElementById('r'+i);row.style.opacity=cl((t-t0)/0.25);row.style.transform=`translateX(${(1-ease((t-t0)/0.4))*-60}px)`;const b=row.querySelector('.b');b.style.width=(ease((t-t0-0.1)/0.5)*(+b.dataset.v/max)*330+150)+'px';});
+  document.querySelector('.brand').style.color=t<2.6?'#073b5a':'#fff';
   document.querySelector('.url').style.transform=`scale(${0.92+0.08*Math.abs(Math.sin(t*4))})`;
  };
 }
