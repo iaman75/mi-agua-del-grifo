@@ -72,7 +72,8 @@
   "reel_publicado": "2026-12-08",
   "fb_video_publicado": "2026-12-08",
   "pin_video_publicado": "2026-12-08",
-  "fb_comentado": "2026-12-08"
+  "fb_comentado": "2026-12-08",
+  "tiktok_comentado": "2026-12-09"
  },
  "top-mas-blandas": {
   "tipo": "top",
@@ -126,7 +127,8 @@
   "pin_desc": "¿Verdad o mito? «El agua embotellada es más sana que la del grifo». El agua del grifo cumple una ley sanitaria muy estricta y se analiza continuamente. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
-  "pin_video_publicado": "2026-12-08"
+  "pin_video_publicado": "2026-12-08",
+  "tiktok_comentado": "2026-12-09"
  },
  "mito-vinagre": {
   "tipo": "mito",
@@ -138,7 +140,11 @@
   "caption": "¿Verdad o mito? 🤔 «El vinagre quita la cal del grifo» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "caption_reel": "¿Verdad o mito? 🤔 «El vinagre quita la cal del grifo»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿El vinagre quita la cal del grifo? Verdad o mito",
-  "pin_desc": "¿Verdad o mito? «El vinagre quita la cal del grifo». La cal es carbonato cálcico y se disuelve con ácidos suaves como el vinagre. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+  "pin_desc": "¿Verdad o mito? «El vinagre quita la cal del grifo». La cal es carbonato cálcico y se disuelve con ácidos suaves como el vinagre. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
+  "tiktok_publicado": "2026-12-09",
+  "fb_video_publicado": "2026-12-09",
+  "fb_comentado": "2026-12-09",
+  "pin_video_publicado": "2026-12-09"
  },
  "mito-jarras": {
   "tipo": "mito",
@@ -150,7 +156,11 @@
   "caption": "¿Verdad o mito? 🤔 «Las jarras con filtro quitan toda la cal» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "caption_reel": "¿Verdad o mito? 🤔 «Las jarras con filtro quitan toda la cal»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿Las jarras con filtro quitan toda la cal? Verdad o mito",
-  "pin_desc": "¿Verdad o mito? «Las jarras con filtro quitan toda la cal». Quitan el cloro y reducen algo de cal, pero no toda. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+  "pin_desc": "¿Verdad o mito? «Las jarras con filtro quitan toda la cal». Quitan el cloro y reducen algo de cal, pero no toda. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
+  "tiktok_publicado": "2026-12-09",
+  "fb_video_publicado": "2026-12-09",
+  "fb_comentado": "2026-12-09",
+  "pin_video_publicado": "2026-12-09"
  },
  "mito-cloro": {
   "tipo": "mito",
