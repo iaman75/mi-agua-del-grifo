@@ -1,0 +1,159 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fuentes/anton-latin-400-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(fuentes/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Pop;font-weight:800;src:url(fuentes/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Pop;font-weight:900;src:url(fuentes/poppins-latin-900-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#d9ebf2;color:#1b1f24;font-family:Pop,'DejaVu Sans',sans-serif}
+#esc{position:absolute;inset:0;transform-origin:50% 45%}
+#mar{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#e7f3f7,#cfe4ec 70%,#bcd8e3)}
+#olas{position:absolute;inset:0;opacity:.25;background-image:repeating-linear-gradient(-12deg,transparent 0 38px,#9cc6d6 38px 40px)}
+svg.m{position:absolute;inset:0}
+#grano{position:absolute;inset:-50px;opacity:.06;mix-blend-mode:multiply}
+.marca{position:absolute;top:64px;left:64px;font:800 34px Pop}.marca b{color:#d7263d}
+#tit{position:absolute;left:60px;right:60px;top:170px;font:900 84px Pop;line-height:1.08;letter-spacing:-1px}
+#tit .x{color:#d7263d}#tit .m{background:#1b1f24;color:#fff;padding:0 16px;border-radius:12px}#tit .w{display:inline-block}
+#panel{position:absolute;left:44px;right:44px;top:1920px;background:#fffdf8;border-radius:44px;box-shadow:0 -10px 60px rgba(27,31,36,.25);padding:30px 40px 26px}
+#panel h3{font:900 30px Pop;letter-spacing:2px;color:#8a8f96;margin-bottom:10px}
+.fila{display:flex;align-items:center;height:96px;gap:20px;opacity:0;border-radius:22px;padding:0 10px}
+.fila .n{width:300px;font:900 42px Pop;white-space:nowrap;overflow:hidden}.fila .n small{font-size:26px;color:#8a8f96}
+.fila .pista{flex:1;height:28px;border-radius:14px;background:#ece6dc;overflow:hidden}.fila .pista i{display:block;height:100%;border-radius:14px;width:0}
+.fila .v{width:180px;text-align:right;font-family:Anton;font-size:64px}
+#fc{position:absolute;left:0;right:0;top:150px;height:120px;background:#1b1f24;color:#ffd23f;font:900 52px Pop;letter-spacing:6px;display:flex;align-items:center;justify-content:center;gap:24px}
+#claim{position:absolute;left:70px;right:70px;top:330px;font:900 92px Pop;line-height:1.08;letter-spacing:-1px}
+#claim .q{color:#d7263d;font-family:Anton;font-size:1.4em;line-height:.5}
+#sello{position:absolute;left:0;right:0;top:820px;text-align:center;opacity:0}
+#sello span{display:inline-block;font-family:Anton;font-size:180px;padding:0 50px;border:14px solid;border-radius:30px;transform:rotate(-10deg);background:rgba(255,253,248,.85)}
+#ilu{position:absolute;left:290px;top:1120px;width:500px;height:500px}
+#exp{position:absolute;left:60px;right:60px;font:800 52px Pop;line-height:1.3;opacity:0}
+#exp b{background:#ffd23f;padding:0 8px}
+#cta{position:absolute;inset:0;background:#1b1f24;color:#fff;clip-path:inset(100% 0 0 0);text-align:center}
+#cta .a{position:absolute;top:520px;left:60px;right:60px;font:900 130px Pop;line-height:1.02;letter-spacing:-2px}#cta .a span{color:#ff5a6e}
+#cta .u{position:absolute;top:1010px;left:100px;right:100px;background:#ff5a6e;color:#fff;font:900 76px Pop;padding:38px 0;border-radius:999px}
+#cta .s{position:absolute;top:1210px;left:0;right:0;font:800 44px Pop;color:#c9ced4}
+#fuente{position:absolute;bottom:30px;left:60px;right:60px;text-align:center;font:600 24px Pop;color:#5e6670}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head><body>
+<div id="esc">
+<div id="mar"></div><div id="olas"></div>
+<svg class="m" viewBox="0 0 1080 1920"><defs><filter id="sb"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2a3a44" flood-opacity=".35"/></filter></defs>
+<g id="cam"><g id="tierra" filter="url(#sb)"></g><g id="ext"></g><g id="top3"></g></g><g id="etq"></g><g id="pins"></g></svg>
+<div id="grano"></div>
+<div id="fc"></div><div id="claim"></div><svg id="ilu" viewBox="0 0 600 600"></svg><div id="sello"><span></span></div><div id="exp"></div>
+<div id="tit"></div>
+<div id="panel"><h3></h3><div id="filas"></div></div>
+<div id="fuente">Datos oficiales: SINAC · Ministerio de Sanidad 2026</div>
+</div>
+<div class="marca">Mi Agua <b>del Grifo</b></div>
+<div id="cta"><div class="a">¿Y en <span>tu</span><br>pueblo?</div><div class="u">miaguadelgrifo.es</div><div class="s">Busca tu ciudad · datos oficiales</div></div>
+<div id="flash"></div>
+<script src="comun.js"></script><script src="motor.js"></script><script>
+window.DUR = 14;
+const ns = 'http://www.w3.org/2000/svg'; const OX = 540, OY = 1000;
+let M, PROV = {}, EXT = [], TOPS = [], PIN = [], FIL = [], TIT = [], CAMI = [500, 430, 1.0], CAMF = [500, 430, 1.0], ACT = new Set(), X = {};
+const xy = c => M.cities[kMapa(c)];
+function caja(ids) { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; ids.forEach(id => { const b = PROV[id].el.getBBox(); x0 = Math.min(x0, b.x); y0 = Math.min(y0, b.y); x1 = Math.max(x1, b.x + b.width); y1 = Math.max(y1, b.y + b.height); }); return [x0, y0, x1, y1]; }
+function encuadre(ids, w, h) { const [x0, y0, x1, y1] = caja(ids); const s = Math.min(w / (x1 - x0), h / (y1 - y0), 12); return [(x0 + x1) / 2, (y0 + y1) / 2, s]; }
+function levantar(id, col) { // provincia en 3D: capas de extrusión + cara superior
+  const d = PROV[id].d; const capas = [];
+  for (let i = 0; i < 10; i++) { const e = document.createElementNS(ns, 'path'); e.setAttribute('d', d); e.setAttribute('fill', i === 9 ? '#5c0b17' : col[1]); $('ext').appendChild(e); capas.push(e); }
+  const top = document.createElementNS(ns, 'path'); top.setAttribute('d', d); top.setAttribute('fill', col[0]); top.setAttribute('stroke', '#7a1020'); top.setAttribute('stroke-linejoin', 'round'); $('top3').appendChild(top);
+  EXT.push({ capas, top }); ACT.add(id); }
+function chincheta(c, v, t0, etq, bx = 0, by = 0) { const [x, y] = xy(c); const g = document.createElementNS(ns, 'g'); const col = colorDureza(v);
+  g.innerHTML = `<ellipse class="som" rx="22" ry="8" fill="#2a3a44" opacity=".3"/><g class="pin"><path d="M0 0 C-10 -22 -34 -40 -34 -66 A34 34 0 1 1 34 -66 C34 -40 10 -22 0 0Z" fill="${col}" stroke="#1b1f24" stroke-width="5"/><circle cy="-66" r="13" fill="#fff"/>
+   <g class="bur"><line x1="0" y1="-112" x2="${-bx}" y2="${-100 - by}" stroke="#1b1f24" stroke-width="4"/><rect x="-80" y="-176" width="160" height="64" rx="32" fill="#1b1f24"/><text y="-131" text-anchor="middle" font-family="Anton" font-size="42" fill="#fff"></text></g></g>`;
+  $('pins').appendChild(g); PIN.push({ g, x, y, v, t0, etq, bx, by }); sfx(t0, 'pop'); sfx(t0 - .25, 'whoosh', .4); }
+function filas(rows, h3) { $('panel').querySelector('h3').textContent = h3; const mx = Math.max(45, ...rows.map(r => r[1]));
+  $('filas').innerHTML = rows.map(([n, v, sub]) => `<div class="fila"><div class="n">${n}${sub ? ` <small>${sub}</small>` : ''}</div><div class="pista"><i style="background:${colorDureza(v)}"></i></div><div class="v" style="color:${colorDureza(v)}">0</div></div>`).join('');
+  FIL = rows.map((r, i) => ({ v: r[1], mx, t0: r[2] === undefined ? 0 : 0, el: $('filas').children[i], hl: r[3] })); }
+(async () => {
+  M = await cargarMapa(); await cargarDatos();
+  M.prov.forEach(p => { if (p.id === '54') return; const e = document.createElementNS(ns, 'path'); e.setAttribute('d', p.d); e.setAttribute('fill', '#f4efe6'); e.setAttribute('stroke', '#c7b9a1'); e.setAttribute('stroke-linejoin', 'round'); $('tierra').appendChild(e); PROV[p.id] = { el: e, d: p.d, c: p.c, n: p.n }; });
+  grano($('grano'));
+  if (TIPO === 'ciudad') prepC(); else if (TIPO === 'top') prepT(); else prepM();
+  await document.fonts.ready; window.listo = true;
+})();
+const ROJO = ['#ff5a6e', '#a3162b'];
+function prepC() {
+  const c = D.city, v = D.num, pid = M.cprov[kMapa(c)], G = gancho(c, v);
+  levantar(pid, ROJO); CAMF = encuadre([pid], 700, 520); CAMF[1] += 40 / CAMF[2];
+  const misma = CIUDADES.filter(o => M.cprov[kMapa(o.city)] === pid && o.city !== c);
+  const t0s = [3.0, 4.2, 5.2, 6.2];
+  chincheta(c, v, t0s[0], c, 0, 0); misma.slice(0, 3).forEach((o, i) => { const [x0, y0] = xy(c), [x1, y1] = xy(o.city); const lado = x1 >= x0 ? 1 : -1; chincheta(o.city, valorDe(o.city), t0s[i + 1], o.city, lado * 150, y1 >= y0 ? 120 : -40); });
+  const rows = [[c, v, '', true]].concat(misma.slice(0, 3).map(o => [o.city, valorDe(o.city)]));
+  if (rows.length < 3) { const mx = CIUDADES[0], mn = CIUDADES[CIUDADES.length - 1]; if (mx.city !== c) rows.push([mx.city, mx.num, 'más cal de España']); if (mn.city !== c) rows.push([mn.city, mn.num, 'menos cal de España']); }
+  filas(rows.slice(0, 4), `DUREZA DEL AGUA · ${misma.length ? 'PROVINCIA DE ' + PROV[pid].n.toUpperCase() : c.toUpperCase() + ' VS ESPAÑA'}`);
+  FIL.forEach((f, i) => f.t0 = 3.4 + i * 1.0);
+  TIT = [[0, 2.6, `Si vives en <span class="x">${c}</span> <span class="m">mira esto 👇</span> <span class="m" style="background:${G.c};font-size:.8em">${G.t}</span>`, 92], [2.6, 5.6, `${c}: <span class="x">${fmt(v)} ºf</span> de cal`, 96],
+         [5.6, 8.6, `${G.t.charAt(0) + G.t.slice(1).toLowerCase()} <span class="x">${G.s.replace(/ [^ ]*$/, '')}</span>`, 84], [8.6, 11.6, D.sub, 64], [11.6, 99, '', 80]];
+  [[0, 'hit'], [.1, 'boom', .6], [1.4, 'riser', .7], [2.55, 'boom'], [5.6, 'whoosh'], [8.6, 'whoosh'], [11.6, 'whoosh'], [11.9, 'ding']].forEach(e => sfx(...e));
+}
+function prepT() {
+  const L = D.lista; const ids = [...new Set(L.map(([c]) => M.cprov[kMapa(c)]))];
+  ids.forEach(id => levantar(id, ROJO)); CAMF = encuadre(ids, 820, 560); CAMF[1] += 60 / CAMF[2];
+  L.slice().reverse().forEach(([c, v], j) => { const i = L.length - 1 - j; chincheta(c, v, 2.8 + j * 1.0, `#${i + 1}`, (i % 2 ? 1 : -1) * 150, (i % 3) * 40); });
+  filas(L.map(([c, v]) => [c, v]), D.etiqueta); FIL.forEach((f, i) => f.t0 = 2.9 + (L.length - 1 - i) * 1.0); $('panel').style.padding = '24px 40px 16px';
+  $('filas').querySelectorAll('.fila').forEach(f => f.style.height = '78px');
+  TIT = [[0, 2.6, D.titulo.replace(/<span>/g, '<span class="x">'), 84], [2.6, 8.6, D.titulo_corto, 96], [8.6, 11.6, '¿Está <span class="x">la tuya</span>? 👀', 96], [11.6, 99, '', 80]];
+  [[0, 'hit'], [.1, 'boom', .6], [1.4, 'riser', .7], [2.55, 'boom'], [8.6, 'whoosh'], [11.6, 'whoosh'], [11.9, 'ding']].forEach(e => sfx(...e));
+}
+function prepM() {
+  const [vt, vc] = VERED[D.respuesta]; X.cs = ciudadesMencionadas(M);
+  $('fc').innerHTML = '🔎 VERIFICAMOS'; $('claim').innerHTML = `<span class="q">“</span>${D.frase}<span class="q">”</span>`;
+  const sp = $('sello').querySelector('span'); sp.textContent = vt; sp.style.color = vc; sp.style.borderColor = vc;
+  $('exp').innerHTML = D.explica.replace(/(\d[\d.,]*\s?(?:ºf|%|mg\/L)?)/g, '<b>$1</b>') + (D.extra ? `<div style="font:700 42px Pop;color:#5e6670;margin-top:22px">${D.extra}</div>` : '');
+  if (X.cs.length) { const ids = [...new Set(X.cs.map(c => M.cprov[kMapa(c)]))]; ids.forEach(id => levantar(id, ROJO)); CAMF = encuadre(ids, 760, 420); CAMF[1] -= 120 / CAMF[2];
+    X.cs.forEach((c, i) => { const v = valorDe(c); chincheta(c, v != null ? v : 10, 3.4 + i * .5, c, 0, 0); }); }
+  else $('ilu').innerHTML = ILU[eligeIlu()];
+  TIT = [[0, 99, '', 80]];
+  [[0, 'hit'], [.1, 'riser', .5], [1.7, 'boom'], [1.7, 'hit'], [2.9, 'whoosh'], [11.6, 'whoosh'], [11.9, 'ding']].forEach(e => sfx(...e));
+}
+window.render = (t) => {
+  const mito = TIPO === 'mito';
+  // cámara
+  let k = easeIO((t - 1.4) / 1.2); if (mito) k = easeIO((t - 2.9) / 1.0);
+  const sI = mito ? 1.0 : 1.0; let cx = lerp(CAMI[0], CAMF[0], k), cy = lerp(CAMI[1], CAMF[1], k), s = Math.exp(lerp(Math.log(sI), Math.log(CAMF[2]), k));
+  if (!ACT.size) { cx = 500; cy = 430; s = 1; }
+  const [vx, vy] = vaiven(t, 2.5 / s); cx += vx; cy += vy; camara($('cam'), cx, cy, s, OX, OY);
+  Object.entries(PROV).forEach(([id, p]) => { p.el.setAttribute('stroke-width', 1.4 / s); p.el.setAttribute('fill-opacity', lerp(1, .55, k)); });
+  const alto = 24 * ease((t - (mito ? 3.4 : 2.3)) / .6);
+  EXT.forEach(e => { e.capas.forEach((c, i) => c.setAttribute('transform', `translate(0,${(alto * (i + 1) / e.capas.length) / s})`)); e.top.setAttribute('stroke-width', 3 / s);
+    e.top.setAttribute('fill', t < 1.4 && !mito ? `rgba(255,90,110,${.55 + .45 * Math.abs(Math.sin(t * 7))})` : '#ff5a6e'); });
+  $('ext').style.opacity = cl((t - (mito ? 3.3 : 2.2)) / .2);
+  const mapaVis = !mito || X.cs.length; ['tierra', 'top3'].forEach(id => $(id).style.opacity = mito ? (X.cs.length ? cl((t - 2.9) / .4) : 0) : 1);
+  // chinchetas
+  PIN.forEach(p => { const [x, y] = aPantalla(p.x, p.y, cx, cy, s, OX, OY); const kk = (t - p.t0) / .45;
+    const caida = t < p.t0 ? -1 : (kk < 1 ? -(1 - kk) * (1 - kk) * 500 : 0);
+    p.g.setAttribute('transform', `translate(${x},${y})`); p.g.style.opacity = t < p.t0 - .05 || t > 11.7 ? 0 : 1;
+    p.g.querySelector('.pin').setAttribute('transform', `translate(0,${caida < -.5 ? caida : 0})`); p.g.querySelector('.som').setAttribute('rx', 22 * cl(kk));
+    p.g.querySelector('text').textContent = p.etq.startsWith('#') ? `${p.etq} · ${fmt(p.v)}` : `${fmt(p.v * ease((t - p.t0 - .3) / .7))} ºf`;
+    p.g.querySelector('.bur').style.opacity = cl((t - p.t0 - .3) / .2); p.g.querySelector('.bur').setAttribute('transform', `translate(${p.bx},${p.by}) scale(${back((t - p.t0 - .3) / .35)})`); });
+  // panel
+  const kp = easeIO((t - (mito ? 99 : 3.1)) / .5) * (1 - easeIO((t - 11.6) / .4)); const ph = $('panel').offsetHeight; $('panel').style.top = (1920 - kp * (ph + 50)) + 'px';
+  FIL.forEach(f => { const e = ease((t - f.t0) / .7); f.el.style.opacity = cl((t - f.t0) / .2); f.el.style.transform = `translateX(${(1 - ease((t - f.t0) / .35)) * 80}px)`;
+    f.el.querySelector('i').style.width = (e * f.v / f.mx * 100) + '%'; f.el.querySelector('.v').textContent = fmt(f.v * e); f.el.style.background = f.hl && t > f.t0 ? 'rgba(255,90,110,.12)' : ''; });
+  // titulares
+  const T = TIT.find(x => t >= x[0] && t < x[1]) || TIT[TIT.length - 1]; const lt = t - T[0];
+  if ($('tit').dataset.f !== String(T[0])) { $('tit').dataset.f = T[0]; $('tit').style.fontSize = T[3] + 'px'; $('tit').innerHTML = T[2].split(/(<span[^>]*>.*?<\/span>)| /).filter(Boolean).map(w => `<span class="w">${w}</span>`).join(' '); }
+  [...$('tit').children].forEach((w, i) => { const kw = T[0] === 0 ? 1 : (lt - i * .05) / .2; w.style.opacity = cl(kw * 2); w.style.transform = `translateY(${(1 - ease(kw)) * 50}px)`; });
+  $('tit').style.transform = T[0] === 0 ? `scale(${1 + .06 * (1 - ease(t / .3))})` : '';
+  // mito (verificación)
+  ['fc', 'claim'].forEach(id => $(id).style.display = mito ? '' : 'none'); $('sello').style.display = mito ? '' : 'none'; $('exp').style.display = mito ? '' : 'none'; $('ilu').style.display = mito ? '' : 'none';
+  if (mito) {
+    $('fc').style.transform = `scale(${1 + .05 * (1 - ease(t / .3))})`;
+    const kc = easeIO((t - 2.9) / .45); $('claim').style.transform = `translateY(${-kc * 0}px) scale(${lerp(1, .62, kc)})`; $('claim').style.transformOrigin = '0 0'; $('claim').style.top = lerp(330, 300, kc) + 'px';
+    $('claim').style.opacity = t > 11.6 ? 0 : 1;
+    const ks = (t - 1.7) / .22; $('sello').style.opacity = t >= 1.7 && t < 11.6 ? 1 : 0;
+    $('sello').style.transform = `scale(${t < 1.7 ? 3 : lerp(2.6, 1, ease(ks)) * lerp(1, .55, kc)})`; $('sello').style.top = lerp(820, X.cs.length ? 470 : 560, kc) + 'px';
+    $('exp').style.top = (X.cs.length ? 1360 : 820) + 'px'; $('exp').style.opacity = cl((t - 3.3) / .3) * cl((11.6 - t) / .2); $('exp').style.transform = `translateY(${(1 - ease((t - 3.3) / .4)) * 60}px)`;
+    $('ilu').style.top = (t < 2.9 ? 1120 : 1300) + 'px'; $('ilu').style.opacity = t > 11.6 ? 0 : 1; animaIlu($('ilu'), t);
+  }
+  const golpe = Math.max(cl(1 - Math.abs(t - .12) / .3) * .7, cl(1 - Math.abs(t - (mito ? 1.7 : 2.55)) / .25));
+  $('esc').style.transform = `scale(${1 + .04 * golpe}) translate(${Math.sin(t * 93) * 16 * golpe}px,${Math.cos(t * 71) * 16 * golpe}px)`;
+  $('flash').style.opacity = Math.max(.45 * cl(1 - Math.abs(t - .12) / .07), .3 * cl(1 - Math.abs(t - (mito ? 1.7 : 2.55)) / .07));
+  const kc2 = easeIO((t - 11.6) / .5); $('cta').style.clipPath = `inset(${(1 - kc2) * 100}% 0 0 0)`;
+  document.querySelector('#cta .u').style.transform = `scale(${1 + .04 * Math.sin(t * 8)})`;
+  document.querySelector('.marca').style.color = t > 11.8 ? '#fff' : (mito && t < 99 ? '#1b1f24' : '#1b1f24');
+  $('grano').style.transform = `translate(${-((t * 731) % 50)}px,${-((t * 977) % 50)}px)`;
+};
+</script></body></html>

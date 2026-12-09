@@ -1,0 +1,197 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fuentes/anton-latin-400-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(fuentes/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Pop;font-weight:800;src:url(fuentes/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Pop;font-weight:900;src:url(fuentes/poppins-latin-900-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050f1b;color:#fff;font-family:Pop,'DejaVu Sans',sans-serif}
+#fondo{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 52%,#0f2b47 0%,#081a2d 45%,#040b14 100%)}
+#rejilla{position:absolute;inset:0;opacity:.13;background-image:linear-gradient(#2f6a99 1px,transparent 1px),linear-gradient(90deg,#2f6a99 1px,transparent 1px);background-size:60px 60px}
+svg.m{position:absolute;inset:0}
+#grano{position:absolute;inset:-50px;opacity:.07;mix-blend-mode:screen}
+#vin{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.7) 100%)}
+.marca{position:absolute;top:64px;left:64px;font:800 34px Pop}.marca b{color:#4cc3ef}
+#esc{position:absolute;inset:0;transform-origin:50% 50%}
+#h1{position:absolute;left:50px;right:50px;top:200px;text-align:center}
+#h1 .a{font:900 76px Pop;letter-spacing:4px}
+#h1 .b{font-family:Anton;color:#ffd23f;line-height:1;white-space:nowrap;overflow:hidden;text-transform:uppercase;text-shadow:0 10px 50px rgba(0,0,0,.7)}
+#h1 .c{display:inline-block;margin-top:18px;font-family:Anton;font-size:96px;padding:4px 36px;border-radius:20px;color:#fff}
+#h1 .d{font:800 50px Pop;margin-top:14px}
+#tit{position:absolute;left:60px;right:60px;top:210px;text-align:center;font-family:Anton;font-size:104px;line-height:1;text-transform:uppercase;text-shadow:0 8px 40px rgba(0,0,0,.6)}
+#tit em{font-style:normal;color:#ffd23f}#tit span{color:#ff4d5a}
+#quiz{position:absolute;left:90px;right:90px;bottom:330px;display:flex;flex-direction:column;gap:22px}
+#quiz .o{height:120px;border-radius:30px;background:rgba(10,30,50,.85);border:4px solid rgba(255,255,255,.35);font:900 52px Pop;display:flex;align-items:center;padding-left:34px;gap:26px}
+#quiz .o i{font-style:normal;width:74px;height:74px;border-radius:50%;background:#fff;color:#06121f;display:flex;align-items:center;justify-content:center}
+#quiz .tm{height:18px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}#quiz .tm div{height:100%;background:#ffd23f}
+.card{position:absolute;padding:24px 40px;border-radius:34px;background:rgba(6,18,31,.9);border:5px solid;box-shadow:0 20px 60px rgba(0,0,0,.5);white-space:nowrap;opacity:0}
+.card .c{font:800 46px Pop}.card .v{font-family:Anton;line-height:1}.card .k{font:900 34px Pop;padding:4px 18px;border-radius:999px;display:inline-block;color:#06121f}
+.card .g{font:600 34px Pop;margin-top:10px;opacity:.9}
+#big{left:90px;right:90px;bottom:300px;text-align:center}#big .v{font-size:240px}
+#rk{position:absolute;left:0;right:0;text-align:center;font-family:Anton;opacity:0}
+#verd{position:absolute;left:0;right:0;top:760px;text-align:center;opacity:0}
+#verd span{display:inline-block;font-family:Anton;font-size:200px;padding:0 60px;border-radius:40px;border:10px solid #fff;transform:rotate(-7deg)}
+#exp{position:absolute;left:70px;right:70px;top:1180px;text-align:center;font:800 62px Pop;line-height:1.25}
+#exp .w{display:inline-block;margin:0 .14em;opacity:0}
+#ex2{position:absolute;left:90px;right:90px;top:1500px;text-align:center;font:700 46px Pop;color:#9fd8f2;line-height:1.3;opacity:0}
+#cta{position:absolute;left:0;right:0;top:1920px;height:820px;background:linear-gradient(180deg,rgba(255,210,63,0),#ffd23f 22%);color:#06121f;text-align:center}
+#cta .a{position:absolute;top:220px;left:0;right:0;font-family:Anton;font-size:120px;line-height:1}
+#cta .u{position:absolute;top:400px;left:110px;right:110px;background:#06121f;color:#fff;font:900 72px Pop;padding:34px 0;border-radius:999px}
+#cta .s{position:absolute;top:570px;left:0;right:0;font:800 40px Pop}
+#fuente{position:absolute;bottom:70px;left:60px;right:60px;text-align:center;font:600 26px Pop;opacity:.6}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#alarma{position:absolute;inset:0;border:26px solid #ff2d3d;opacity:0}
+</style></head><body>
+<div id="esc">
+<div id="fondo"></div><div id="rejilla"></div>
+<svg class="m" viewBox="0 0 1080 1920"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="sombra"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".6"/></filter></defs>
+<g id="cam"><g id="base" filter="url(#sombra)"></g><g id="color"></g><g id="lineas"></g><path id="obj" fill="none" stroke="#ffd23f" stroke-linejoin="round" filter="url(#glow)"/><path id="marco" fill="none" stroke="#4cc3ef" stroke-opacity=".5" stroke-dasharray="6 8"/></g>
+<g id="pts"></g></svg>
+<div id="grano"></div><div id="vin"></div>
+<div id="h1"></div><div id="tit"></div>
+<div id="quiz"></div>
+<div class="card" id="big"></div><div class="card" id="k1"></div><div class="card" id="k2"></div><div class="card" id="k3"></div>
+<div id="rk"></div><div id="verd"><span></span></div><div id="exp"></div><div id="ex2"></div>
+<div id="fuente">Datos oficiales: SINAC · Ministerio de Sanidad 2026</div>
+</div>
+<div class="marca">Mi Agua <b>del Grifo</b></div>
+<div id="cta"><div class="a">¿Y TU CIUDAD?</div><div class="u">miaguadelgrifo.es</div><div class="s">Busca la tuya gratis 🔍 datos oficiales</div></div>
+<div id="alarma"></div><div id="flash"></div>
+<script src="comun.js"></script><script src="motor.js"></script><script>
+window.DUR = 14;
+const OX = 540, OY = 1000; let M, P = [], ORD = {}, PTS = [], CAM = [], KEYC = '';
+const ns = 'http://www.w3.org/2000/svg';
+const FULL = [500, 430, 1.06];
+function camEn(t) { for (let i = 1; i < CAM.length; i++) if (t <= CAM[i][0]) { const a = CAM[i - 1], b = CAM[i], k = easeIO((t - a[0]) / Math.max(.01, b[0] - a[0])); const s = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), k)); return [lerp(a[1], b[1], k), lerp(a[2], b[2], k), s]; } const z = CAM[CAM.length - 1]; return [z[1], z[2], z[3]]; }
+const xy = c => M.cities[kMapa(c)];
+function pin(c, v, etq) { const [x, y] = xy(c); const g = document.createElementNS(ns, 'g'); const col = colorDureza(v);
+  g.innerHTML = `<circle r="30" fill="${col}" opacity=".25" class="halo"/><circle r="11" fill="${col}" stroke="#fff" stroke-width="3.5" filter="url(#glow)"/>` + (etq ? `<g class="lb"><rect rx="16" height="50" fill="rgba(4,12,22,.9)" stroke="${col}" stroke-width="3"/><text font-family="Pop" font-weight="800" font-size="30" fill="#fff" y="35" x="16">${etq}</text></g>` : '');
+  $('pts').appendChild(g); const o = { g, x, y, t0: 99, v }; PTS.push(o); return o; }
+let SC = {};
+(async () => {
+  M = await cargarMapa(); await cargarDatos();
+  M.prov.forEach(p => { if (p.id === '54') return;
+    const mk = (g, at) => { const e = document.createElementNS(ns, 'path'); e.setAttribute('d', p.d); for (const k in at) e.setAttribute(k, at[k]); $(g).appendChild(e); return e; };
+    mk('base', { fill: '#0f2a42' }); const c = mk('color', { fill: VP[p.id] != null ? colorDureza(VP[p.id]) : '#14324d', 'fill-opacity': 0 });
+    const l = mk('lineas', { fill: 'none', stroke: '#6fc3f0', 'stroke-linejoin': 'round' }); const L = l.getTotalLength(); l.setAttribute('stroke-dasharray', L);
+    P.push({ id: p.id, c, l, L, x: p.c[0], d: p.d }); });
+  $('marco').setAttribute('d', M.marco);
+  P.filter(p => VP[p.id] != null).sort((a, b) => a.x - b.x).forEach((p, i) => ORD[p.id] = i);
+  grano($('grano'));
+  if (TIPO === 'ciudad') prepCiudad(); else if (TIPO === 'top') prepTop(); else prepMito();
+  await document.fonts.ready; ajustes(); window.listo = true;
+})();
+function ajustes() { document.querySelectorAll('.lb').forEach(lb => { const tx = lb.querySelector('text'); const w = tx.getComputedTextLength() + 32; lb.querySelector('rect').setAttribute('width', w); lb.setAttribute('transform', `translate(${-w / 2},${-84})`); }); const b = document.querySelector('#h1 .b'); if (b) encajar(b, 240, 90); encajar($('tit'), 104, 60, 360); }
+// ---------------- CIUDAD
+function prepCiudad() {
+  const c = D.city, v = D.num, [x, y] = xy(c), G = gancho(c, v), pr = M.cprov[kMapa(c)];
+  KEYC = c; SC.obj = M.prov.find(p => p.id === pr);
+  $('h1').innerHTML = `<div class="a">SI VIVES EN</div><div class="b">${D.tag || c.toUpperCase()}</div><div class="c" style="background:${G.c}">${G.t}</div><div class="d">${G.s}</div>`;
+  const ok = v < 15 ? 'A' : v < 30 ? 'B' : 'C';
+  $('quiz').innerHTML = [['A', 'Poca cal'], ['B', 'Normal'], ['C', 'Muchísima']].map(([k, n]) => `<div class="o" data-k="${k}"><i>${k}</i>${n}</div>`).join('') + '<div class="tm"><div></div></div>'; SC.ok = ok;
+  const s = 3.4;
+  CAM = [[0, x, y, 7], [1.1, ...FULL], [4.0, ...FULL], [4.5, x, y + 40 / s, s], [7.9, x, y + 40 / s, s * 1.08], [8.5, ...FULL], [14, 500, 430, 1.02]];
+  SC.pin = pin(c, v, `${c} ${fmt(v)}`); SC.pin.t0 = .9;
+  const max = CIUDADES[0], min = CIUDADES[CIUDADES.length - 1];
+  [max, min].filter(o => o.city !== c).forEach(o => { const p = pin(o.city, o.num, `${o.city} ${fmt(o.num)}`); p.t0 = 8.7; });
+  [[0, 'hit'], [0, 'whoosh'], [1.1, 'boom', .7], [1.5, 'whoosh', .6], [3.6, 'ding', .7], [4.0, 'whoosh'], [4.5, 'hit'], [5.6, 'pop'], [8.0, 'whoosh'], [8.7, 'pop'], [9.0, 'pop'], [9.3, 'hit', .6], [11.6, 'riser', .8], [12.0, 'boom'], [12.6, 'ding']].forEach(e => sfx(...e));
+  for (let i = 0; i < 10; i++) sfx(4.6 + i * .08, 'tick', .5);
+}
+// ---------------- TOP
+function prepTop() {
+  const L = D.lista; KEYC = '';
+  $('h1').innerHTML = `<div class="c" style="background:#e63946;font-size:70px">${D.etiqueta}</div><div style="font-family:Anton;font-size:120px;line-height:1.02;margin-top:30px;text-transform:uppercase" id="tt">${D.titulo.replace(/<span>/g, '<span style="color:#ffd23f">')}</div><div class="d">¿Está la tuya? 👀</div>`;
+  CAM = [[0, 500, 430, 3.2], [1.2, ...FULL], [1.7, ...FULL]];
+  SC.seq = [];
+  L.slice().reverse().forEach(([c, v], j) => { const i = L.length - 1 - j, t0 = 1.9 + j * 1.5, [x, y] = xy(c), s = 3.2;
+    CAM.push([t0 + .35, x, y + 30 / s, s], [t0 + 1.3, x, y + 30 / s, s * 1.06]);
+    const p = pin(c, v, `#${i + 1}`); p.t0 = t0 + .35; SC.seq.push({ c, v, i, t0 });
+    sfx(t0, 'whoosh', .8); sfx(t0 + .4, 'hit', .7); });
+  const XS = L.map(([c]) => xy(c)), x0 = Math.min(...XS.map(p => p[0])), x1 = Math.max(...XS.map(p => p[0])), y0 = Math.min(...XS.map(p => p[1])), y1 = Math.max(...XS.map(p => p[1]));
+  const sF = Math.min(2.6, 760 / Math.max(60, x1 - x0), 520 / Math.max(60, y1 - y0));
+  CAM.push([9.9, (x0 + x1) / 2, (y0 + y1) / 2 + 170 / sF, sF], [12, (x0 + x1) / 2, (y0 + y1) / 2 + 170 / sF, sF * 1.05], [12.6, ...FULL], [14, 500, 430, 1.02]);
+  $('k1').innerHTML = L.map(([c, v], i) => `<div style="display:flex;gap:26px;align-items:center;font:800 46px Pop;height:72px"><span style="font-family:Anton;font-size:56px;color:${colorDureza(v)};width:70px">#${i + 1}</span><span style="flex:1">${c}</span><span style="font-family:Anton;font-size:56px;color:${colorDureza(v)}">${fmt(v)} ºf</span></div>`).join('');
+  [[0, 'hit'], [0, 'whoosh'], [1.2, 'boom', .7], [9.6, 'whoosh'], [11.6, 'riser', .8], [12.0, 'boom'], [12.6, 'ding']].forEach(e => sfx(...e));
+}
+// ---------------- MITO
+function prepMito() {
+  KEYC = ''; const cs = ciudadesMencionadas(M); SC.cs = cs;
+  $('h1').innerHTML = `<div class="c" style="background:#ff2d3d;font-size:74px">🚨 ¿VERDAD O MENTIRA?</div><div style="font-family:Anton;font-size:124px;line-height:1.02;margin-top:40px;text-transform:uppercase" id="tt">“${D.frase}”</div>`;
+  $('quiz').innerHTML = [['A', 'Verdad'], ['B', 'Mito'], ['C', 'A medias']].map(([k, n]) => `<div class="o" data-k="${k}"><i>${k}</i>${n}</div>`).join('') + '<div class="tm"><div></div></div>'; SC.ok = D.respuesta;
+  const [vt, vc] = VERED[D.respuesta]; const sp = document.querySelector('#verd span'); sp.textContent = vt; sp.style.background = vc;
+  SC.chunks = trocear(D.explica, 3); $('exp').innerHTML = SC.chunks.map(w => `<span class="w">${w}</span>`).join(' ');
+  $('ex2').textContent = D.extra || '';
+  CAM = [[0, 500, 430, 1.5], [1.2, ...FULL], [5.2, ...FULL]];
+  if (cs.length === 1) { const [x, y] = xy(cs[0]); CAM.push([5.8, x, y + 60 / 2.6, 2.6], [8.6, x, y + 60 / 2.6, 2.8], [9.2, ...FULL]); }
+  CAM.push([14, 500, 430, 1.02]);
+  cs.forEach(c => { const v = valorDe(c); const p = pin(c, v, v != null ? `${c} ${fmt(v)} ºf` : c); p.t0 = 5.6; });
+  [[0, 'hit'], [0, 'riser', .5], [1.2, 'boom', .6], [3.6, 'ding', .6], [4.0, 'boom'], [4.0, 'hit'], [5.6, 'whoosh'], [8.6, 'whoosh', .6], [11.6, 'riser', .8], [12.0, 'boom'], [12.6, 'ding']].forEach(e => sfx(...e));
+}
+function card(el, html, x, y, t, t0, t1, col, org) {
+  const vis = t >= t0 && t < t1; el.style.opacity = vis ? cl((t - t0) / .12) * cl((t1 - t) / .15) : 0; if (!vis) return;
+  el.innerHTML = html; el.style.borderColor = col; if (x != null) { el.style.left = x + 'px'; el.style.top = y + 'px'; }
+  el.style.transform = `scale(${back((t - t0) / .35)})`; el.style.transformOrigin = org || '50% 50%';
+}
+window.render = (t) => {
+  const [cx0, cy0, s] = camEn(t); const [vx, vy] = vaiven(t, 4 / s); const cx = cx0 + vx, cy = cy0 + vy;
+  camara($('cam'), cx, cy, s, OX, OY);
+  $('rejilla').style.backgroundPosition = `${-cx * .3}px ${-cy * .3}px`;
+  const mito = TIPO === 'mito';
+  P.forEach(p => { p.l.setAttribute('stroke-dashoffset', p.L * (1 - ease(t / .7))); p.l.setAttribute('stroke-width', 1.6 / s);
+    const o = ORD[p.id]; p.c.setAttribute('fill-opacity', o != null ? ease((t - .15 - o * .035) / .3) * (mito ? .45 : .95) : 0); });
+  $('marco').setAttribute('stroke-width', 2 / s);
+  if (SC.obj) { $('obj').setAttribute('d', SC.obj.d); $('obj').setAttribute('stroke-width', (5 + 3 * Math.abs(Math.sin(t * 6))) / s); }
+  PTS.forEach(p => { const [sx, sy] = aPantalla(p.x, p.y, cx, cy, s, OX, OY); p.g.setAttribute('transform', `translate(${sx},${sy}) scale(${t < p.t0 ? 0 : back((t - p.t0) / .4)})`);
+    const h = p.g.querySelector('.halo'); h.setAttribute('r', 22 + 18 * ((t * 1.5) % 1)); h.setAttribute('opacity', .4 * (1 - (t * 1.5) % 1)); });
+  // golpe de cámara (zoom + temblor) en momentos fuertes
+  const golpe = Math.max(cl(1 - Math.abs(t - .14) / .3), cl(1 - Math.abs(t - 4.0) / .2) * (mito ? 1 : .5), cl(1 - Math.abs(t - 12) / .2) * .4);
+  $('esc').style.transform = `scale(${1 + .05 * golpe}) translate(${Math.sin(t * 97) * 16 * golpe}px,${Math.cos(t * 83) * 16 * golpe}px)`;
+  $('flash').style.opacity = Math.max(.5 * cl(1 - Math.abs(t - .14) / .08), .4 * cl(1 - Math.abs(t - 4.0) / .08), .3 * cl(1 - Math.abs(t - 12) / .08));
+  $('alarma').style.opacity = (mito && t < 1.6) ? .8 * Math.abs(Math.sin(t * 9)) : (TIPO === 'ciudad' && t < 1.4 ? .5 * Math.abs(Math.sin(t * 8)) : 0);
+  // gancho
+  const kh = t < 1.6 ? 1 : cl((1.9 - t) / .3); $('h1').style.opacity = kh;
+  [...$('h1').children].forEach((e, i) => { const k = (t - i * .05) / .2; e.style.opacity = (i < 3 ? 1 : cl(k * 3)) * kh; e.style.transform = `scale(${1 + .08 * (1 - ease(k))})`; });
+  if (TIPO === 'ciudad') rCiudad(t, cx, cy, s); else if (TIPO === 'top') rTop(t, cx, cy, s); else rMito(t, cx, cy, s);
+  // CTA
+  const kc = easeIO((t - 12.0) / .6); $('cta').style.top = (1920 - kc * 820) + 'px';
+  document.querySelector('#cta .u').style.transform = `scale(${1 + .04 * Math.sin(t * 8)})`;
+  $('fuente').style.opacity = t > 12 ? 0 : .6;
+  $('grano').style.transform = `translate(${-((t * 731) % 50)}px,${-((t * 977) % 50)}px)`;
+};
+function quiz(t, t0, t1, tr) { $('quiz').style.opacity = t >= t0 && t < t1 ? cl((t - t0) / .2) * cl((t1 - t) / .2) : 0;
+  [...document.querySelectorAll('#quiz .o')].forEach((o, i) => { const okk = o.dataset.k === SC.ok, k = (t - t0 - i * .1) / .3;
+    o.style.transform = t < tr ? `translateX(${(1 - ease(k)) * (i % 2 ? 900 : -900)}px)` : `scale(${okk ? 1 + .06 * back((t - tr) / .3) : .96})`;
+    o.style.background = t >= tr && okk ? colorDureza(TIPO === 'ciudad' ? D.num : 0) : ''; if (t >= tr && okk && TIPO !== 'ciudad') o.style.background = VERED[SC.ok][1];
+    o.style.opacity = t >= tr && !okk ? .35 : 1; });
+  document.querySelector('#quiz .tm div').style.width = (100 - cl((t - t0) / (tr - t0)) * 100) + '%'; }
+function tit(t, t0, t1, html) { if (t >= t0 && t < t1) { if ($('tit').dataset.h !== html) { $('tit').dataset.h = html; $('tit').innerHTML = html; encajar($('tit'), 104, 60, 360); } $('tit').style.opacity = cl((t - t0) / .12); $('tit').style.transform = `scale(${1 + .2 * (1 - ease((t - t0) / .3))})`; return true; } return false; }
+function rCiudad(t, cx, cy, s) {
+  const c = D.city, v = D.num;
+  const shown = tit(t, 1.6, 4.0, `¿Cuánta cal tiene<br><em>${c}</em>?`) || tit(t, 4.0, 8.0, `<em>${c}</em>`) || tit(t, 8.0, 12, `Puesto <em>${puesto(c)}</em> de ${NC()}<br><span style="font-size:.6em;color:#9fd8f2">${puesto(c) <= NC() / 2 ? 'en cal: de las más duras' : 'en cal: de las más blandas'}</span>`);
+  if (!shown) $('tit').style.opacity = 0;
+  quiz(t, 1.6, 4.0, 3.6);
+  const col = colorDureza(v), vv = v * ease((t - 4.5) / .9);
+  card($('big'), `<div class="c">${c.toUpperCase()}</div><div class="v" style="color:${col}">${fmt(vv)} ºf</div><span class="k" style="background:${col}">${clase(v)}</span><div class="g">1.000 litros = ${Math.round(v * 10)} g de cal 🧱</div>`, null, null, t, 4.4, 8.0, col);
+  PTS.forEach(p => { const lb = p.g.querySelector('.lb'); if (lb) lb.style.opacity = (t > 4 && t < 8.2) || t > 12 ? 0 : 1; });
+}
+function rTop(t, cx, cy, s) {
+  if (!(tit(t, 9.9, 12, D.titulo_corto.replace(/ [^ ]*$/, '') ))) $('tit').style.opacity = 0;
+  const cur = SC.seq.find(q => t >= q.t0 && t < q.t0 + 1.5);
+  if (cur) { const col = colorDureza(cur.v); $('rk').style.opacity = 1; $('rk').innerHTML = `<div style="font-size:300px;line-height:1;color:${col};text-shadow:0 10px 60px rgba(0,0,0,.6)">#${cur.i + 1}</div>`; $('rk').style.top = '180px'; $('rk').style.transform = `scale(${1 + .4 * (1 - back((t - cur.t0 - .3) / .3))})`;
+    card($('big'), `<div class="c">${cur.c.toUpperCase()}</div><div class="v" style="color:${col}">${fmt(cur.v * ease((t - cur.t0 - .4) / .6))} ºf</div><span class="k" style="background:${col}">${clase(cur.v)}</span>`, null, null, t, cur.t0 + .35, cur.t0 + 1.5, col);
+  } else { $('rk').style.opacity = 0; $('big').style.opacity = 0; }
+  PTS.forEach(p => { const lb = p.g.querySelector('.lb'); if (lb) lb.style.opacity = t > 2 && t < 12 ? 1 : 0; });
+  const k1 = $('k1'); const vis = t > 10.1 && t < 12; k1.style.opacity = vis ? cl((t - 10.1) / .2) : 0; k1.style.left = '90px'; k1.style.right = '90px'; k1.style.top = '1260px'; k1.style.borderColor = '#ffd23f'; k1.style.transform = `translateY(${(1 - ease((t - 10.1) / .35)) * 300}px)`;
+}
+function rMito(t, cx, cy, s) {
+  $('tit').style.opacity = 0;
+  quiz(t, 1.6, 4.0, 3.6);
+  const kv = (t - 4.0) / .3; $('verd').style.opacity = t >= 4.0 && t < 12 ? 1 : 0;
+  $('verd').style.top = (t < 4.6 ? 760 : lerp(760, 230, easeIO((t - 4.6) / .4))) + 'px';
+  $('verd').style.transform = `scale(${t < 4.0 ? 3 : lerp(2.4, 1, ease(kv)) * (t > 4.6 ? lerp(1, .55, easeIO((t - 4.6) / .4)) : 1)})`;
+  [...$('exp').children].forEach((w, i) => { const t0 = 5.0 + i * .5, k = (t - t0) / .25; w.style.opacity = cl(k * 2) * cl((12 - t) / .2); w.style.transform = `translateY(${(1 - ease(k)) * 40}px) scale(${t < t0 ? .6 : back(k)})`; });
+  $('exp').style.top = (SC.cs.length ? 1250 : 900) + 'px';
+  $('ex2').style.opacity = cl((t - 8.8) / .3) * cl((12 - t) / .2); $('ex2').style.top = (SC.cs.length ? 1560 : 1350) + 'px';
+}
+</script></body></html>

@@ -1,0 +1,165 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fuentes/anton-latin-400-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(fuentes/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Pop;font-weight:800;src:url(fuentes/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Pop;font-weight:900;src:url(fuentes/poppins-latin-900-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff4e0;color:#131b24;font-family:Pop,'DejaVu Sans',sans-serif}
+#esc{position:absolute;inset:0;transform-origin:50% 45%}
+#puntos{position:absolute;inset:0;opacity:.35;background-image:radial-gradient(#e8c98f 3px,transparent 3px);background-size:44px 44px}
+.blob{position:absolute;border-radius:50%;filter:blur(10px)}
+#b1{width:620px;height:620px;background:#bfe9fb;left:-180px;top:980px}#b2{width:520px;height:520px;background:#ffe08a;right:-160px;top:420px}#b3{width:380px;height:380px;background:#ffd0c4;left:620px;top:1500px}
+#top{position:absolute;top:44px;left:50px;right:50px;display:flex;gap:10px}#top div{flex:1;height:10px;border-radius:5px;background:rgba(19,27,36,.15);overflow:hidden}#top i{display:block;height:100%;background:#131b24;width:0}
+.marca{position:absolute;top:84px;left:56px;font:800 32px Pop}.marca b{color:#1592c4}
+#cap{position:absolute;left:70px;right:70px;top:230px;text-align:center;font-family:Anton;text-transform:uppercase;line-height:1.04}
+#cap .w{display:inline-block;margin:0 .1em;opacity:0}
+#cap .h{background:#ffd23f;padding:0 .14em;border-radius:.12em}#cap .r{color:#e63946}#cap .a{color:#1592c4}
+#ilu{position:absolute;left:240px;top:960px;width:600px;height:600px;transform-origin:50% 60%}
+#chip{position:absolute;left:0;right:0;top:820px;text-align:center;opacity:0}
+#chip span{display:inline-block;font-family:Anton;font-size:96px;color:#fff;padding:6px 44px;border-radius:30px;border:8px solid #131b24;box-shadow:10px 10px 0 #131b24;transform:rotate(-4deg)}
+#sello{position:absolute;left:0;right:0;top:800px;text-align:center;opacity:0}
+#sello span{display:inline-block;font-family:Anton;font-size:170px;color:#fff;border:12px solid #131b24;border-radius:40px;padding:0 50px;transform:rotate(-8deg);box-shadow:14px 14px 0 #131b24}
+#quiz{position:absolute;left:90px;right:90px;top:820px;display:flex;flex-direction:column;gap:30px;opacity:0}
+#quiz .o{height:150px;border-radius:40px;background:#fff;border:8px solid #131b24;box-shadow:10px 10px 0 #131b24;font:900 64px Pop;display:flex;align-items:center;padding-left:40px;gap:30px}
+#quiz .o i{font-style:normal;font-size:80px}
+#quiz .tm{height:22px;border-radius:11px;background:rgba(19,27,36,.15);overflow:hidden;border:4px solid #131b24}#quiz .tm div{height:100%;background:#ffd23f}
+#num{position:absolute;left:0;right:0;top:560px;text-align:center;font-family:Anton;font-size:330px;line-height:1;opacity:0;-webkit-text-stroke:10px #131b24;paint-order:stroke fill}
+#cls{position:absolute;left:0;right:0;top:930px;text-align:center;opacity:0}
+#cls span{display:inline-block;font-family:Anton;font-size:90px;color:#fff;padding:0 40px;border-radius:24px;border:8px solid #131b24;transform:rotate(3deg)}
+#gr{position:absolute;left:80px;right:80px;top:1080px;text-align:center;font:800 50px Pop;opacity:0}
+#mapa{position:absolute;left:120px;right:120px;top:1230px;height:600px;background:#fff;border:8px solid #131b24;border-radius:40px;box-shadow:12px 12px 0 #131b24;padding:20px;opacity:0}
+#mapa svg{width:100%;height:100%}
+#mapa .tag{position:absolute;top:-36px;left:30px;background:#131b24;color:#fff;font:900 40px Pop;padding:6px 26px;border-radius:999px}
+#barras{position:absolute;left:70px;right:70px;top:640px}
+.fila{display:flex;align-items:center;height:140px;gap:20px;opacity:0}
+.fila .p{font-family:Anton;font-size:80px;width:100px}.fila .n{width:300px;font:900 50px Pop;white-space:nowrap}
+.fila .b{height:90px;border-radius:20px;border:6px solid #131b24;display:flex;align-items:center;justify-content:flex-end;padding-right:18px;font-family:Anton;font-size:56px;color:#fff;-webkit-text-stroke:3px #131b24;paint-order:stroke fill}
+#cta{position:absolute;inset:0;background:#1592c4;clip-path:circle(0px at 540px 1100px);color:#fff;text-align:center}
+#cta .a{position:absolute;top:470px;left:60px;right:60px;font-family:Anton;font-size:150px;line-height:1.02;text-transform:uppercase}#cta .a span{color:#ffd23f}
+#cta .u{position:absolute;top:1050px;left:100px;right:100px;background:#fff;color:#131b24;font:900 76px Pop;padding:38px 0;border-radius:999px;box-shadow:12px 12px 0 #0b4f6c}
+#cta .s{position:absolute;top:1250px;left:0;right:0;font:800 44px Pop}#cta .f{position:absolute;top:880px;left:0;right:0;font-size:120px}
+#fuente{position:absolute;bottom:40px;left:60px;right:60px;text-align:center;font:600 26px Pop;opacity:.55}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head><body>
+<div id="esc">
+<div id="puntos"></div><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div>
+<svg id="ilu" viewBox="0 0 600 600"></svg>
+<div id="mapa"><div class="tag"></div></div>
+<div id="barras"></div>
+<div id="quiz"></div><div id="num"></div><div id="cls"><span></span></div><div id="gr"></div>
+<div id="chip"><span></span></div><div id="sello"><span></span></div>
+<div id="cap"></div>
+<div id="fuente">Datos oficiales: SINAC · Ministerio de Sanidad 2026</div>
+</div>
+<div id="top"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div>
+<div class="marca">Mi Agua <b>del Grifo</b></div>
+<div id="cta"><div class="a"></div><div class="f">👇</div><div class="u">miaguadelgrifo.es</div><div class="s">Datos oficiales de tu ciudad · gratis</div></div>
+<div id="flash"></div>
+<script src="comun.js"></script><script src="motor.js"></script><script>
+window.DUR = 14;
+let M, SEG = [], CORTES = [0, 1.6, 4.0, 7.6, 11.6], X = {};
+// segmentos de subtítulos: [t0, t1, top, tamaño, [[texto, t, estilo]]]
+const palabras = (txt, t0, paso, hl) => txt.split(' ').map((w, i, a) => [w, t0 + i * paso, hl && hl(w, i, a) || '']);
+(async () => {
+  M = await cargarMapa(); await cargarDatos();
+  if (TIPO === 'ciudad') prepC(); else if (TIPO === 'mito') prepM(); else prepT();
+  SEG.forEach(s => s[4].forEach(w => sfx(w[1], 'pop', .45)));
+  await document.fonts.ready; window.listo = true;
+})();
+function prepC() {
+  const c = D.city, v = D.num, G = gancho(c, v); X.G = G;
+  SEG = [[0, 1.6, 230, 0, [['Si vives', 0], ['en', .06], [c, .12, 'h']]],
+         [1.6, 4.0, 260, 120, palabras('¿Cuánta cal tiene tu agua?', 1.6, .1, (w, i, a) => i === a.length - 1 ? 'a' : '')],
+         [4.0, 7.6, 230, 110, [[c, 4.0, '']]],
+         [7.6, 11.6, 250, 92, palabras(D.sub.replace(/\.$/, ''), 7.6, Math.min(.2, 3.0 / D.sub.split(' ').length), w => /dura|blanda|cal|suave|poca/i.test(w) ? 'h' : '')]];
+  $('chip').querySelector('span').textContent = G.t; $('chip').querySelector('span').style.background = G.c;
+  $('ilu').innerHTML = ILU.grifo;
+  X.ok = v < 15 ? 'A' : v < 30 ? 'B' : 'C';
+  $('quiz').innerHTML = [['A', '💧', 'Poca cal'], ['B', '🙂', 'Normal'], ['C', '🧱', 'Muchísima']].map(([k, e, n]) => `<div class="o" data-k="${k}"><i>${e}</i>${n}</div>`).join('') + '<div class="tm"><div></div></div>';
+  $('cls').querySelector('span').textContent = clase(v); $('cls').querySelector('span').style.background = colorDureza(v);
+  $('num').style.color = colorDureza(v); $('gr').innerHTML = `1.000 litros de tu grifo = <b>${Math.round(v * 10)} g de cal</b> 🧱`;
+  $('mapa').insertAdjacentHTML('beforeend', miniMapa(M, [c], colorDureza(v))); $('mapa').querySelector('.tag').textContent = `📍 Puesto ${puesto(c)} de ${NC()} en cal`;
+  $('cta').querySelector('.a').innerHTML = '¿Y la de<br><span>tu</span> ciudad?';
+  [[0, 'hit'], [.5, 'boom', .7], [1.6, 'whoosh'], [3.6, 'ding', .7], [4.0, 'boom'], [5.6, 'whoosh'], [7.6, 'whoosh'], [11.2, 'riser', .7], [11.6, 'boom'], [12.3, 'pop']].forEach(e => sfx(...e));
+  for (let i = 0; i < 10; i++) sfx(4.1 + i * .08, 'tick', .5);
+}
+function prepM() {
+  const q = pregunta(D.frase).split(' '); const [vt, vc] = VERED[D.respuesta]; X.cs = ciudadesMencionadas(M);
+  SEG = [[0, 1.6, 230, 0, q.map((w, i) => [w, i * .07, i >= q.length - 2 ? 'h' : ''])],
+         [1.6, 2.9, 330, 90, [['La', 2.0], ['respuesta…', 2.1]]],
+         [2.9, 7.6, 230, 0, palabras(D.explica, 3.0, Math.min(.22, 3.0 / D.explica.split(' ').length), w => /\d|ºf|%|no|sí|mar|cal|sodio|calcio/i.test(w) ? 'h' : '')],
+         [7.6, 11.6, 230, 0, palabras(D.extra || '¿Lo sabías?', 7.6, Math.min(.22, 2.4 / (D.extra || 'a').split(' ').length), w => /\d|ºf|%/.test(w) ? 'a' : '')]];
+  CORTES = [0, 1.6, 2.9, 7.6, 11.6];
+  $('sello').querySelector('span').textContent = vt; $('sello').querySelector('span').style.background = vc;
+  $('ilu').innerHTML = ILU[eligeIlu()];
+  if (X.cs.length) { $('mapa').insertAdjacentHTML('beforeend', miniMapa(M, X.cs, '#e63946')); $('mapa').querySelector('.tag').textContent = '📍 ' + X.cs.map(c => valorDe(c) != null ? `${c} ${fmt(valorDe(c))} ºf` : c).join(' · '); }
+  $('cta').querySelector('.a').innerHTML = '¿Cuánta cal<br>tiene <span>tu</span> agua?';
+  [[0, 'hit'], [1.6, 'riser', .6], [2.4, 'boom'], [2.9, 'whoosh'], [7.6, 'whoosh'], [11.2, 'riser', .7], [11.6, 'boom'], [12.3, 'pop']].forEach(e => sfx(...e));
+}
+function prepT() {
+  const tt = D.titulo.replace(/<\/?span>/g, '|').split('|'); const w = [];
+  tt.forEach((frag, j) => frag.trim().split(' ').filter(Boolean).forEach(x => w.push([x, w.length * .07, j === 1 ? 'h' : ''])));
+  SEG = [[0, 1.8, 230, 0, w], [1.8, 11.6, 230, 100, [[D.etiqueta, 1.8, 'h']]]];
+  CORTES = [0, 1.8, 4.5, 8.0, 11.6];
+  $('barras').innerHTML = D.lista.map(([c, v], i) => `<div class="fila"><div class="p">#${i + 1}</div><div class="n">${c}</div><div class="b" style="background:${colorDureza(v)};width:0">${fmt(v)} ºf</div></div>`).join('');
+  $('mapa').insertAdjacentHTML('beforeend', miniMapa(M, D.lista.map(x => x[0]), '#e63946')); $('mapa').querySelector('.tag').textContent = '📍 ' + D.titulo_corto;
+  $('ilu').innerHTML = ILU.grifo;
+  D.lista.forEach((x, i) => { sfx(2.2 + (D.lista.length - 1 - i) * .9, 'hit', .55); });
+  $('cta').querySelector('.a').innerHTML = '¿Está<br><span>tu</span> ciudad?';
+  [[0, 'hit'], [.6, 'boom', .6], [1.8, 'whoosh'], [7.0, 'whoosh'], [11.2, 'riser', .7], [11.6, 'boom'], [12.3, 'pop']].forEach(e => sfx(...e));
+}
+let segHtml = -1;
+window.render = (t) => {
+  document.querySelectorAll('#top i').forEach((e, i) => { const a = CORTES[i], b = CORTES[i + 1] ?? DUR; e.style.width = (cl((t - a) / (b - a)) * 100) + '%'; });
+  const si = SEG.findIndex(s => t >= s[0] && t < s[1]); const S = SEG[si] || [11.6, 99, 0, 0, []];
+  const lt = t - S[0];
+  const golpe = Math.max(cl(1 - Math.abs(t - .12) / .3) * .8, cl(1 - Math.abs(t - (TIPO === 'mito' ? 2.4 : 4.0)) / .25), cl(1 - Math.abs(t - 11.6) / .2) * .5);
+  const zoom = [1, 1.06, 1.1, 1.04, 1.08][Math.max(0, si)] || 1;
+  $('esc').style.transform = `scale(${zoom + .04 * (1 - ease(lt / .25))}) translate(${Math.sin(t * 93) * 18 * golpe}px,${Math.cos(t * 71) * 18 * golpe}px) rotate(${Math.sin(t * 60) * 1.2 * golpe}deg)`;
+  $('flash').style.opacity = Math.max(.45 * cl(1 - Math.abs(t - .12) / .07), .35 * cl(1 - Math.abs(t - (TIPO === 'mito' ? 2.4 : 4.0)) / .07));
+  ['b1', 'b2', 'b3'].forEach((id, i) => $(id).style.transform = `translate(${Math.sin(t * .7 + i * 2) * 60}px,${Math.cos(t * .5 + i) * 50}px)`);
+  // subtítulos
+  if (segHtml !== si) { segHtml = si; $('cap').innerHTML = S[4].map(([w, , e]) => `<span class="w ${e}">${w}</span>`).join(' '); $('cap').style.top = S[2] + 'px';
+    if (S[3]) $('cap').style.fontSize = S[3] + 'px'; else { $('cap').style.fontSize = '190px'; let f = 190; while (f > 70 && ($('cap').scrollHeight > 560 || $('cap').scrollWidth > $('cap').clientWidth + 2)) { f -= 6; $('cap').style.fontSize = f + 'px'; } } }
+  [...$('cap').children].forEach((el, i) => { const tw = S[4][i][1]; const k = (t - tw) / .2; el.style.opacity = si === 0 ? 1 : cl(k * 3); const f0 = si === 0; el.style.transform = `scale(${f0 ? 1 + .1 * Math.max(0, Math.sin(Math.min(1, cl(k)) * Math.PI)) : t < tw ? .4 : back(k)}) rotate(${S[4][i][2] === 'h' ? -2 : 0}deg)`; });
+  $('cap').style.opacity = t < 11.6 ? 1 : 0;
+  if (TIPO === 'ciudad') rC(t); else if (TIPO === 'mito') rM(t); else rT(t);
+  animaIlu($('ilu'), t);
+  const kc = easeIO((t - 11.6) / .55); $('cta').style.clipPath = `circle(${kc * 1500}px at 540px 1100px)`;
+  document.querySelector('#cta .u').style.transform = `scale(${t > 12.3 ? 1 + .04 * Math.sin(t * 8) : back((t - 12.1) / .35)})`;
+  document.querySelector('#cta .f').style.transform = `translateY(${Math.abs(Math.sin(t * 6)) * 26}px)`;
+  document.querySelector('.marca').style.color = t > 11.9 ? '#fff' : '#131b24'; $('fuente').style.opacity = t > 11.6 ? 0 : .55;
+};
+function vis(el, t0, t1, t, f) { const v = t >= t0 && t < t1; el.style.opacity = v ? cl((t - t0) / .12) * cl((t1 - t) / .15) : 0; if (v && f) f((t - t0)); }
+function quiz(t, t0, t1, tr) { vis($('quiz'), t0, t1, t);
+  [...document.querySelectorAll('#quiz .o')].forEach((o, i) => { const okk = o.dataset.k === X.ok, k = (t - t0 - i * .12) / .3;
+    o.style.transform = t < tr ? `translateX(${(1 - ease(k)) * (i % 2 ? 1000 : -1000)}px) rotate(${(1 - ease(k)) * 8}deg)` : `scale(${okk ? 1 + .06 * back((t - tr) / .3) : .95})`;
+    o.style.background = t >= tr && okk ? colorDureza(D.num) : '#fff'; o.style.opacity = t >= tr && !okk ? .35 : 1; });
+  document.querySelector('#quiz .tm div').style.width = (100 - cl((t - t0) / (tr - t0)) * 100) + '%'; }
+function rC(t) {
+  vis($('chip'), .3, 1.6, t, lt => $('chip').style.transform = `scale(${lerp(2.2, 1, ease(lt / .25))})`);
+  quiz(t, 1.6, 4.0, 3.6);
+  vis($('num'), 4.0, 7.6, t, lt => { $('num').textContent = fmt(D.num * ease(lt / .9)) + ' ºf'; $('num').style.fontSize = (fmt(D.num).length > 2 ? 270 : 330) + 'px'; $('num').style.transform = `scale(${back(lt / .4)})`; });
+  vis($('cls'), 4.9, 7.6, t, lt => $('cls').style.transform = `scale(${back(lt / .35)})`);
+  vis($('gr'), 5.3, 7.6, t);
+  vis($('mapa'), 5.6, 11.6, t, lt => { $('mapa').style.transform = `translateY(${(1 - ease(lt / .4)) * 700}px) rotate(${(1 - ease(lt / .4)) * 6}deg)`; $('mapa').querySelectorAll('.mp').forEach(m => m.firstChild.setAttribute('r', 20 + 20 * ((t * 1.4) % 1))); });
+  $('mapa').style.top = t < 7.6 ? '1300px' : lerp(1300, 1080, easeIO((t - 7.6) / .4)) + 'px';
+  $('ilu').style.opacity = t < 1.6 ? 1 : 0; $('ilu').style.top = '1080px'; $('ilu').style.transform = `scale(${.9 + .03 * Math.sin(t * 8)}) rotate(${Math.sin(t * 30) * 2 * cl(1 - t / 1.6)}deg)`;
+}
+function rM(t) {
+  vis($('sello'), 2.4, 3.2, t, lt => $('sello').style.transform = `scale(${lerp(2.2, 1, ease(lt / .22))})`);
+  const conMapa = X.cs.length > 0;
+  $('ilu').style.opacity = conMapa && t > 2.9 && t < 11.6 ? 0 : 1;
+  const iS = t < 2.9 ? 1 : .8, iY = t < 2.9 ? 960 : 1180; $('ilu').style.top = iY + 'px';
+  $('ilu').style.transform = `scale(${iS + .02 * Math.sin(t * 40)}) rotate(${Math.sin(t * 31) * (t < 1.6 ? 3 : .6)}deg)`;
+  if (conMapa) vis($('mapa'), 3.4, 11.6, t, lt => { $('mapa').style.transform = `translateY(${(1 - ease(lt / .4)) * 700}px)`; $('mapa').querySelectorAll('.mp').forEach(m => m.firstChild.setAttribute('r', 20 + 20 * ((t * 1.4) % 1))); });
+}
+function rT(t) {
+  [...document.querySelectorAll('.fila')].forEach((f, i) => { const t0 = 2.2 + (D.lista.length - 1 - i) * .9; const k = ease((t - t0) / .45); f.style.opacity = t < 11.6 ? cl((t - t0) / .15) : 0;
+    f.querySelector('.b').style.width = (k * (D.lista[i][1] / Math.max(...D.lista.map(x => x[1]))) * 430 + 150) + 'px'; f.style.transform = `translateX(${(1 - k) * -200}px)`; });
+  $('barras').style.top = '560px';
+  vis($('mapa'), 7.0, 11.6, t, lt => { $('mapa').style.transform = `translateY(${(1 - ease(lt / .4)) * 700}px)`; });
+  $('mapa').style.top = '1290px'; $('mapa').style.height = '540px';
+  $('ilu').style.opacity = t < 1.8 ? 1 : 0; $('ilu').style.top = '1000px';
+}
+</script></body></html>

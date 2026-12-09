@@ -1,12 +1,19 @@
 #!/bin/bash
-# uso: bash _marketing/video/hacer-video.sh <ciudad>   (desde la raíz del repo)
-# genera _marketing/video/tiktok-<ciudad>.mp4 y portada-<ciudad>.jpg
+# uso: bash _marketing/video/hacer-video.sh <ciudad>   (desde la raíz del repo; clave de ciudades.json)
+# genera _marketing/video/tiktok-<ciudad>.mp4 y portada-<ciudad>.jpg con la edición de la semana
+# (rota cada lunes: mapa -> kinetic -> provincia; EDICION=clasica fuerza la plantilla antigua)
 set -e
 cd "$(dirname "$0")/../.."
-python3 -m http.server 8765 >/dev/null 2>&1 & S=$!
-sleep 1
-[ -f _marketing/video/musica.wav ] || python3 _marketing/video/musica.py
-ESCENA=${ESCENA:-escena3} DURACION=${DURACION:-13} node _marketing/video/render2.js "$1"
-kill $S
-ffmpeg -v error -y -ss 2.6 -i _marketing/video/tiktok-$1.mp4 -frames:v 1 -q:v 2 _marketing/video/portada-$1.jpg
+ED=$(python3 _marketing/video/estilos/edicion.py)
+echo "EDICION=$ED"
+if [ "$ED" = clasica ]; then
+  PORT=$((8800 + RANDOM % 900)); python3 -m http.server $PORT >/dev/null 2>&1 & S=$!; sleep 1
+  [ -f _marketing/video/musica.wav ] || python3 _marketing/video/musica.py
+  sed "s#localhost:8765#localhost:$PORT#" _marketing/video/render2.js > /tmp/render2-$PORT.js
+  ESCENA=escena3 DURACION=13 node /tmp/render2-$PORT.js "$1"; kill $S
+  ffmpeg -v error -y -ss 2.6 -i _marketing/video/tiktok-$1.mp4 -frames:v 1 -q:v 2 _marketing/video/portada-$1.jpg; echo OK; exit 0
+fi
+export ITEM=$(python3 -c "import json,sys;d=json.load(open('_marketing/video/ciudades.json'))[sys.argv[1]];d['clave']=sys.argv[1];d.setdefault('tipo','ciudad');print(json.dumps(d,ensure_ascii=False))" "$1")
+bash _marketing/video/estilos/hacer.sh ed-$ED _marketing/video/tiktok-$1.mp4 $ED
+ffmpeg -v error -y -ss 0.5 -i _marketing/video/tiktok-$1.mp4 -frames:v 1 -q:v 2 _marketing/video/portada-$1.jpg
 echo OK
