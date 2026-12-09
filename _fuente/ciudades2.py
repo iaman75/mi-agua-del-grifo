@@ -1,6 +1,7 @@
 CITIES=[
 dict(slug="sevilla",nombre="Sevilla",prov="Sevilla",
- desc="¿El agua de Sevilla es dura? No: es moderadamente blanda, unos 12 ºf según los datos oficiales de EMASESA (2026). De dónde viene y qué hacer en casa.",
+ titulo="Dureza del agua en Sevilla: 12 ºf y si se puede beber (2026)",
+ desc="¿Se puede beber el agua del grifo en Sevilla? Sí, y apenas tiene cal: unos 12 ºf según EMASESA y el SINAC (2026). De dónde viene y qué poner en el lavavajillas.",
  datos="EMASESA y SINAC",
  resumen=["El agua de Sevilla es <strong>moderadamente blanda</strong>: <strong>12,3 ºf</strong> de media en la red de Sevilla y su área metropolitana (agosto de 2026).","Viene de embalses de <strong>Sierra Morena</strong> (ríos Rivera de Huelva, Cala y Viar), sobre terrenos que aportan poca cal.","<strong>No necesitas descalcificador</strong>. En el lavavajillas, unos 7 ºdH."],
  gestor="EMASESA",
