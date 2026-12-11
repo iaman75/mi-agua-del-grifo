@@ -72,8 +72,8 @@
  {
   "url": "/dureza-agua-oviedo",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-08",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-08"
  },
  {
@@ -93,15 +93,15 @@
  {
   "url": "/dureza-agua-pamplona",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
   "url": "/dureza-agua-almeria",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
@@ -114,8 +114,8 @@
  {
   "url": "/dureza-agua-santander",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
@@ -135,23 +135,23 @@
  {
   "url": "/dureza-agua-albacete",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
   "url": "/",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-03",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-11",
+  "indexacion_pedida": "2026-12-11"
  },
  {
   "url": "/calculadora-dureza-agua",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-03",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-11",
+  "indexacion_pedida": "2026-12-11"
  },
  {
   "url": "/dureza-agua-por-ciudad",
@@ -170,16 +170,16 @@
  {
   "url": "/dureza-agua-madrid",
   "nueva": false,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
   "url": "/dureza-agua-barcelona",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-03",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-11",
+  "indexacion_pedida": "2026-12-11"
  },
  {
   "url": "/dureza-agua-alicante",
@@ -198,8 +198,8 @@
  {
   "url": "/dureza-agua-malaga",
   "nueva": false,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
@@ -212,8 +212,8 @@
  {
   "url": "/dureza-agua-murcia",
   "nueva": false,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
@@ -262,8 +262,8 @@
   "url": "/como-saber-la-dureza-del-agua-de-mi-casa",
   "nueva": false,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-09",
-  "indexacion_pedida": "2026-12-09"
+  "ultima_inspeccion": "2026-12-11",
+  "indexacion_pedida": "2026-12-11"
  },
  {
   "url": "/como-quitar-la-cal-de-grifos-y-mamparas",
@@ -290,14 +290,14 @@
   "url": "/agua-del-grifo-para-bebes",
   "nueva": false,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-10",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-11",
+  "indexacion_pedida": "2026-12-11"
  },
  {
   "url": "/sabor-a-cloro-agua-del-grifo",
   "nueva": false,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-09",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-11",
   "indexacion_pedida": "2026-12-09"
  },
  {
@@ -311,8 +311,8 @@
   "url": "/agua-del-grifo-o-embotellada",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-09",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-11",
+  "indexacion_pedida": "2026-12-11"
  },
  {
   "url": "/cal-en-el-termo-y-la-caldera",
