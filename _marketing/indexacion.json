@@ -9,8 +9,8 @@
  {
   "url": "/dureza-agua-las-palmas-de-gran-canaria",
   "nueva": true,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-11",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-12",
   "indexacion_pedida": "2026-12-11"
  },
  {
@@ -23,8 +23,8 @@
  {
   "url": "/dureza-agua-valladolid",
   "nueva": true,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-11",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-12",
   "indexacion_pedida": "2026-12-11"
  },
  {
@@ -157,14 +157,14 @@
   "url": "/dureza-agua-por-ciudad",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-03",
+  "ultima_inspeccion": "2026-12-12",
   "indexacion_pedida": ""
  },
  {
   "url": "/dureza-agua-valencia",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-03",
+  "ultima_inspeccion": "2026-12-12",
   "indexacion_pedida": ""
  },
  {
@@ -262,14 +262,14 @@
   "url": "/como-saber-la-dureza-del-agua-de-mi-casa",
   "nueva": false,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-11",
-  "indexacion_pedida": "2026-12-11"
+  "ultima_inspeccion": "2026-12-12",
+  "indexacion_pedida": "2026-12-12"
  },
  {
   "url": "/como-quitar-la-cal-de-grifos-y-mamparas",
   "nueva": false,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-11",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-12",
   "indexacion_pedida": "2026-12-11"
  },
  {
@@ -289,8 +289,8 @@
  {
   "url": "/agua-del-grifo-para-bebes",
   "nueva": false,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-11",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-12",
   "indexacion_pedida": "2026-12-11"
  },
  {
