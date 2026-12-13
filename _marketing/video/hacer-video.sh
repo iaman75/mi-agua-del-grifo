@@ -1,10 +1,10 @@
 #!/bin/bash
 # uso: bash _marketing/video/hacer-video.sh <ciudad>   (desde la raíz del repo; clave de ciudades.json)
-# genera _marketing/video/tiktok-<ciudad>.mp4 y portada-<ciudad>.jpg con la edición de la semana
-# (rota cada lunes: mapa -> kinetic -> provincia; EDICION=clasica fuerza la plantilla antigua)
+# genera _marketing/video/tiktok-<ciudad>.mp4 y portada-<ciudad>.jpg con la edición que toca (se intercalan en cada vídeo)
+# (se intercalan en cada vídeo: mapa -> kinetic -> provincia; EDICION=clasica fuerza la plantilla antigua)
 set -e
 cd "$(dirname "$0")/../.."
-ED=$(python3 _marketing/video/estilos/edicion.py)
+ED=$(python3 _marketing/video/estilos/edicion.py "$1")
 echo "EDICION=$ED"
 if [ "$ED" = clasica ]; then
   PORT=$((8800 + RANDOM % 900)); python3 -m http.server $PORT >/dev/null 2>&1 & S=$!; sleep 1

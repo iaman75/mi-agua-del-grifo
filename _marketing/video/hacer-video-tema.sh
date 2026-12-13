@@ -1,9 +1,9 @@
 #!/bin/bash
 # uso: bash _marketing/video/hacer-video-tema.sh <clave>   (desde la raíz del repo; clave de temas.json)
-# genera _marketing/video/tiktok-<clave>.mp4 y portada-<clave>.jpg (mitos y rankings) con la edición de la semana
+# genera _marketing/video/tiktok-<clave>.mp4 y portada-<clave>.jpg (mitos y rankings) con la edición que toca (se intercalan en cada vídeo)
 set -e
 cd "$(dirname "$0")/../.."
-ED=$(python3 _marketing/video/estilos/edicion.py)
+ED=$(python3 _marketing/video/estilos/edicion.py "$1")
 echo "EDICION=$ED"
 if [ "$ED" = clasica ]; then
   PORT=$((8800 + RANDOM % 900)); python3 -m http.server $PORT >/dev/null 2>&1 & S=$!; sleep 1
