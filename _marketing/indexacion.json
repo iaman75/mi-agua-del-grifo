@@ -1,5 +1,26 @@
 [
  {
+  "url": "/metodologia",
+  "nueva": true,
+  "estado": "",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/dureza-lavavajillas-por-ciudad",
+  "nueva": true,
+  "estado": "",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
+  "url": "/ranking-dureza-agua-espana",
+  "nueva": true,
+  "estado": "",
+  "ultima_inspeccion": "",
+  "indexacion_pedida": ""
+ },
+ {
   "url": "/dureza-agua-palma-de-mallorca",
   "nueva": true,
   "estado": "indexada",

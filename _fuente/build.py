@@ -56,7 +56,7 @@ def pagina(meta, cuerpo):
 </main>
 <footer class="pie"><div class="contenedor">
 <div><strong>{SITIO}</strong><br>Información clara sobre el agua que sale de tu grifo en España.<br>© {datetime.date.today().year} {SITIO}</div>
-<nav aria-label="Legal"><a href="sobre-nosotros.html">Sobre nosotros</a><a href="contacto.html">Contacto</a><a href="aviso-legal.html">Aviso legal</a><a href="politica-privacidad.html">Privacidad</a><a href="politica-cookies.html">Cookies</a><a href="#" onclick="googlefc.callbackQueue.push(googlefc.showRevocationMessage);return false;">Configurar privacidad</a></nav>
+<nav aria-label="Legal"><a href="sobre-nosotros.html">Sobre nosotros</a><a href="contacto.html">Contacto</a><a href="metodologia.html">Metodología</a><a href="aviso-legal.html">Aviso legal</a><a href="politica-privacidad.html">Privacidad</a><a href="politica-cookies.html">Cookies</a><a href="#" onclick="googlefc.callbackQueue.push(googlefc.showRevocationMessage);return false;">Configurar privacidad</a></nav>
 </div></footer>
 <script>
 document.querySelectorAll('.tabla-scroll table').forEach(function(t){{var h=[].map.call(t.querySelectorAll('thead th'),function(x){{return x.textContent}});t.querySelectorAll('tbody tr').forEach(function(r){{[].forEach.call(r.children,function(td,i){{if(h[i])td.setAttribute('data-l',h[i])}})}})}});
@@ -95,7 +95,8 @@ ciudades = []
 for f in sorted(SRC.glob("c-*.html")):
     m = dict(re.findall(r"<!--(\w+):\s*(.*?)-->", f.read_text(encoding="utf-8").split("\n\n",1)[0]))
     if m["path"].startswith("dureza-agua-") and m["path"] != "dureza-agua-por-ciudad.html":
-        nombre = re.search(r"Dureza del agua en (.+?)(?: por | y |:)", m["title"]).group(1)
+        t = re.search(r"Dureza del agua en (.+?)(?: por | y |:)", m["title"])
+        nombre = t.group(1) if t else re.search(r"›\s*([^<›]+?)\s*</div>", f.read_text(encoding="utf-8")).group(1)
         ciudades.append((m["path"], nombre))
 ciudades.sort(key=lambda c: unicodedata.normalize("NFD", c[1]).encode("ascii", "ignore").lower())
 
