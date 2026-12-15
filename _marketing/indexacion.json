@@ -2,23 +2,23 @@
  {
   "url": "/metodologia",
   "nueva": true,
-  "estado": "",
-  "ultima_inspeccion": "",
-  "indexacion_pedida": ""
+  "estado": "Sin indexar (nueva)",
+  "ultima_inspeccion": "2026-12-15",
+  "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/dureza-lavavajillas-por-ciudad",
   "nueva": true,
-  "estado": "",
-  "ultima_inspeccion": "",
-  "indexacion_pedida": ""
+  "estado": "Sin indexar (nueva)",
+  "ultima_inspeccion": "2026-12-15",
+  "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/ranking-dureza-agua-espana",
   "nueva": true,
-  "estado": "",
-  "ultima_inspeccion": "",
-  "indexacion_pedida": ""
+  "estado": "Sin indexar (nueva)",
+  "ultima_inspeccion": "2026-12-15",
+  "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/dureza-agua-palma-de-mallorca",
@@ -164,8 +164,8 @@
   "url": "/",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-11",
-  "indexacion_pedida": "2026-12-11"
+  "ultima_inspeccion": "2026-12-15",
+  "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/calculadora-dureza-agua",
@@ -248,8 +248,8 @@
   "url": "/dureza-agua-benidorm",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-14",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-15",
+  "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/dureza-agua-alcoy",
