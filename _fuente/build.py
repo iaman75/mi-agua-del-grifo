@@ -2,6 +2,10 @@
 import re, sys, json, pathlib, datetime, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import bloques_ciudad as bc
+from datos_municipios import REGION_CIUDAD, MUNIS
+from regiones_texto import REGIONES
+REG_NOMBRE = {r["slug"]: r["nombre"] for r in REGIONES}
+REG_DE = dict(REGION_CIUDAD); REG_DE.update({m["slug"]: m["reg"] for m in MUNIS})
 
 SRC = pathlib.Path(sys.argv[1])
 OUT = pathlib.Path(sys.argv[2])
@@ -117,9 +121,17 @@ for f in sorted(SRC.glob("*.html")):
     if any(meta["path"] == p for p, _ in ciudades):
         r = meta["path"]
         cuerpo = re.sub(r'<aside class="relacionados"><h2>Otras ciudades</h2>.*?</aside>\s*', "", cuerpo, flags=re.S)
+        reg = REG_DE.get(r[len("dureza-agua-"):-5])
+        if reg:
+            cuerpo = re.sub(r'(<div class="migas">.*?)( › [^<›]+</div>)',
+                            lambda m: m.group(1) + f' › <a href="dureza-agua-{reg}.html">{REG_NOMBRE[reg]}</a>' + m.group(2),
+                            cuerpo, count=1, flags=re.S)
         cuerpo = re.sub(r'(<div class="resumen">.*?</div>)', lambda m: m.group(1) + "\n" + bc.ficha(r), cuerpo, count=1, flags=re.S)
         faq_html, faq_schema = bc.preguntas(r)
         extra = bc.comparativa(r) + faq_html
+        if reg:
+            extra += (f'<p class="zona" style="margin:22px 0"><strong>¿Y el resto de {REG_NOMBRE[reg]}?</strong> '
+                      f'Compara con otros municipios de la comunidad en <a href="dureza-agua-{reg}.html">la dureza del agua en {REG_NOMBRE[reg]}, municipio a municipio</a>.</p>')
         if '<div class="fuentes">' in cuerpo:
             cuerpo = cuerpo.replace('<div class="fuentes">', extra + '<div class="fuentes">', 1)
         else:
