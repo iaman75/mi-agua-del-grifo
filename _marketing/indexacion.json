@@ -2,22 +2,22 @@
  {
   "url": "/metodologia",
   "nueva": true,
-  "estado": "Sin indexar (nueva)",
-  "ultima_inspeccion": "2026-12-15",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-16",
   "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/dureza-lavavajillas-por-ciudad",
   "nueva": true,
-  "estado": "Sin indexar (nueva)",
-  "ultima_inspeccion": "2026-12-15",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-16",
   "indexacion_pedida": "2026-12-15"
  },
  {
   "url": "/ranking-dureza-agua-espana",
   "nueva": true,
-  "estado": "Sin indexar (nueva)",
-  "ultima_inspeccion": "2026-12-15",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-16",
   "indexacion_pedida": "2026-12-15"
  },
  {
@@ -283,8 +283,8 @@
   "url": "/como-saber-la-dureza-del-agua-de-mi-casa",
   "nueva": false,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-14",
-  "indexacion_pedida": "2026-12-14"
+  "ultima_inspeccion": "2026-12-16",
+  "indexacion_pedida": "2026-12-16"
  },
  {
   "url": "/como-quitar-la-cal-de-grifos-y-mamparas",
@@ -353,7 +353,7 @@
   "url": "/sobre-nosotros",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-09",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-16",
+  "indexacion_pedida": "2026-12-16"
  }
 ]
