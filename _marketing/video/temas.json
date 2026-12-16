@@ -291,6 +291,16 @@
   "pin_video_publicado": "2026-12-15",
   "tiktok_comentado": "2026-12-16"
  },
+ "duelo-valencia-castellon": {
+  "tipo": "duelo",
+  "city": "Valencia",
+  "rival": "Castellón",
+  "slug": "dureza-agua-valencia",
+  "caption": "¿Quién tiene más cal: Valencia o Castellón? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #valencia #castellon #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Valencia o Castellón? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #valencia #castellon #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Valencia o Castellón: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Valencia: 42 ºf. Castellón: 52,8 ºf. Castellón tiene un 26 % más de cal que Valencia, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-jabon": {
   "tipo": "mito",
   "frase": "Con agua dura gastas más jabón",
@@ -303,6 +313,28 @@
   "pin_titulo": "¿Con agua dura se gasta más jabón? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «Con agua dura gastas más jabón». El calcio y el magnesio reaccionan con el jabón y hacen menos espuma. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
  },
+ "mito-termo-60": {
+  "tipo": "mito",
+  "frase": "Para que no salga cal, baja el termo de 60 ºC",
+  "respuesta": "B",
+  "explica": "A menos de unos 60 ºC puede crecer la legionela: no bajes la temperatura para ahorrar cal.",
+  "extra": "Mejor revisa el ánodo de magnesio del termo cada uno o dos años.",
+  "slug": "cal-en-el-termo-y-la-caldera",
+  "caption": "¿Verdad o mito? 🤔 «Para que no salga cal, baja el termo de 60 ºC» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «Para que no salga cal, baja el termo de 60 ºC»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿Bajar el termo de 60 ºC evita la cal? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «Para que no salga cal, baja el termo de 60 ºC». A menos de unos 60 ºC puede crecer la legionela: no bajes la temperatura para ahorrar cal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-madrid-barcelona": {
+  "tipo": "duelo",
+  "city": "Madrid",
+  "rival": "Barcelona",
+  "slug": "dureza-agua-madrid",
+  "caption": "¿Quién tiene más cal: Madrid o Barcelona? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #madrid #barcelona #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Madrid o Barcelona? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #madrid #barcelona #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Madrid o Barcelona: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Madrid: 4,7 ºf. Barcelona: 26,7 ºf. Barcelona tiene ×5,7 más cal que Madrid, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-valencia-mar": {
   "tipo": "mito",
   "frase": "El agua de Valencia es dura por el mar",
@@ -314,6 +346,28 @@
   "caption_reel": "¿Verdad o mito? 🤔 «El agua de Valencia es dura por el mar»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿El agua de Valencia es dura por el mar? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «El agua de Valencia es dura por el mar». Es dura por los ríos Turia y Júcar, que pasan por terrenos calizos. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "mito-calentador-10": {
+  "tipo": "mito",
+  "frase": "Un milímetro de cal hace perder un 10 % al calentador",
+  "respuesta": "A",
+  "explica": "Según la OCU, un calentador pierde alrededor de un 10 % de eficiencia por cada milímetro de cal.",
+  "extra": "Por eso el termo y la caldera son los aparatos que más sufren la cal.",
+  "slug": "cal-en-el-termo-y-la-caldera",
+  "caption": "¿Verdad o mito? 🤔 «Un milímetro de cal hace perder un 10 % al calentador» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «Un milímetro de cal hace perder un 10 % al calentador»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿La cal hace perder eficiencia al calentador? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «Un milímetro de cal hace perder un 10 % al calentador». Según la OCU, un calentador pierde alrededor de un 10 % de eficiencia por cada milímetro de cal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-sevilla-malaga": {
+  "tipo": "duelo",
+  "city": "Sevilla",
+  "rival": "Málaga",
+  "slug": "dureza-agua-sevilla",
+  "caption": "¿Quién tiene más cal: Sevilla o Málaga? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #sevilla #malaga #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Sevilla o Málaga? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #sevilla #malaga #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Sevilla o Málaga: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Sevilla: 12,3 ºf. Málaga: 10 ºf. Sevilla tiene un 23 % más de cal que Málaga, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
  },
  "top-comunitat-valenciana": {
   "tipo": "top",
@@ -350,6 +404,28 @@
   "pin_titulo": "Dureza del agua en la Comunitat Valenciana: ranking de ciudades (datos 2026)",
   "pin_desc": "Castellón (52,8 ºf), Valencia (42), Elche (34,4), Benidorm (20,8) y Alicante (16,6): la dureza del agua en la Comunitat Valenciana según el SINAC. Mira la de tu ciudad en miaguadelgrifo.es."
  },
+ "mito-zaragoza": {
+  "tipo": "mito",
+  "frase": "El agua de Zaragoza sigue siendo muy dura",
+  "respuesta": "B",
+  "explica": "Ya no: hoy tiene entre 15,2 y 20,8 ºf, medianamente dura.",
+  "extra": "El cambio se debe a que la mayor parte del agua llega ahora del embalse de Yesa, en el Pirineo.",
+  "slug": "dureza-agua-zaragoza",
+  "caption": "¿Verdad o mito? 🤔 «El agua de Zaragoza sigue siendo muy dura» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «El agua de Zaragoza sigue siendo muy dura»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿El agua de Zaragoza sigue siendo muy dura? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «El agua de Zaragoza sigue siendo muy dura». Ya no: hoy tiene entre 15,2 y 20,8 ºf, medianamente dura. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-alicante-elche": {
+  "tipo": "duelo",
+  "city": "Alicante",
+  "rival": "Elche",
+  "slug": "dureza-agua-alicante",
+  "caption": "¿Quién tiene más cal: Alicante o Elche? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #alicante #elche #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Alicante o Elche? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #alicante #elche #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Alicante o Elche: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Alicante: 16,6 ºf. Elche: 34,4 ºf. Elche tiene ×2,1 más cal que Alicante, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-las-palmas": {
   "tipo": "mito",
   "frase": "El agua del grifo de Las Palmas sale del mar",
@@ -362,6 +438,28 @@
   "pin_titulo": "¿El agua de Las Palmas sale del mar? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «El agua del grifo de Las Palmas sale del mar». Casi toda es agua de mar desalada por ósmosis inversa. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
  },
+ "mito-malaga": {
+  "tipo": "mito",
+  "frase": "Málaga tiene agua blanda gracias a la ósmosis",
+  "respuesta": "A",
+  "explica": "EMASA trata parte del agua con ósmosis inversa en la potabilizadora de El Atabal.",
+  "extra": "Así mantiene la dureza por debajo de unos 11 ºf: 10,1 ºf en la red principal.",
+  "slug": "dureza-agua-malaga",
+  "caption": "¿Verdad o mito? 🤔 «Málaga tiene agua blanda gracias a la ósmosis» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «Málaga tiene agua blanda gracias a la ósmosis»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿Por qué el agua de Málaga es blanda? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «Málaga tiene agua blanda gracias a la ósmosis». EMASA trata parte del agua con ósmosis inversa en la potabilizadora de El Atabal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-bilbao-sansebastian": {
+  "tipo": "duelo",
+  "city": "Bilbao",
+  "rival": "San Sebastián",
+  "slug": "dureza-agua-bilbao",
+  "caption": "¿Quién tiene más cal: Bilbao o San Sebastián? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #bilbao #sansebastian #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Bilbao o San Sebastián? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #bilbao #sansebastian #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Bilbao o San Sebastián: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Bilbao: 8,8 ºf. San Sebastián: 5,5 ºf. Bilbao tiene un 60 % más de cal que San Sebastián, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-osmosis": {
   "tipo": "mito",
   "frase": "La ósmosis inversa quita la cal",
@@ -373,6 +471,28 @@
   "caption_reel": "¿Verdad o mito? 🤔 «La ósmosis inversa quita la cal»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿La ósmosis inversa quita la cal? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «La ósmosis inversa quita la cal». Elimina casi todas las sales disueltas, también el calcio y el magnesio. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "mito-castellon": {
+  "tipo": "mito",
+  "frase": "Castellón tiene el agua con más cal de las grandes ciudades",
+  "respuesta": "A",
+  "explica": "De las 31 ciudades que analizamos, Castellón de la Plana es la primera: 52,8 ºf.",
+  "extra": "Viene de pozos del acuífero de La Plana y de sierras calizas.",
+  "slug": "dureza-agua-castellon",
+  "caption": "¿Verdad o mito? 🤔 «Castellón tiene el agua con más cal de las grandes ciudades» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «Castellón tiene el agua con más cal de las grandes ciudades»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿Castellón tiene el agua más dura de España? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «Castellón tiene el agua con más cal de las grandes ciudades». De las 31 ciudades que analizamos, Castellón de la Plana es la primera: 52,8 ºf. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-vigo-acoruna": {
+  "tipo": "duelo",
+  "city": "Vigo",
+  "rival": "A Coruña",
+  "slug": "dureza-agua-vigo",
+  "caption": "¿Quién tiene más cal: Vigo o A Coruña? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #vigo #acoruna #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Vigo o A Coruña? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #vigo #acoruna #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Vigo o A Coruña: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Vigo: 1,5 ºf. A Coruña: 3,3 ºf. A Coruña tiene ×2,2 más cal que Vigo, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
  },
  "top-andalucia": {
   "tipo": "top",
@@ -409,6 +529,28 @@
   "pin_titulo": "Dureza del agua en Andalucía: Córdoba, Málaga, Granada, Sevilla y Almería (2026)",
   "pin_desc": "Córdoba (6,1 ºf), Málaga, Granada, Sevilla y Almería (14,3 ºf): la dureza del agua del grifo en Andalucía según el SINAC. Mira la de tu ciudad en miaguadelgrifo.es."
  },
+ "mito-biberon": {
+  "tipo": "mito",
+  "frase": "El agua del biberón no debe pasar de 50 mg/L de nitratos",
+  "respuesta": "A",
+  "explica": "Es el límite legal en España, el mismo que en la UE y que el valor guía de la OMS.",
+  "extra": "Los bebés con leche de fórmula son el grupo de más riesgo; los problemas aparecen sobre todo en pozos particulares.",
+  "slug": "nitratos-agua-del-grifo",
+  "caption": "¿Verdad o mito? 🤔 «El agua del biberón no debe pasar de 50 mg/L de nitratos» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «El agua del biberón no debe pasar de 50 mg/L de nitratos»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿Cuántos nitratos puede tener el agua del biberón? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «El agua del biberón no debe pasar de 50 mg/L de nitratos». Es el límite legal en España, el mismo que en la UE y que el valor guía de la OMS. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-zaragoza-pamplona": {
+  "tipo": "duelo",
+  "city": "Zaragoza",
+  "rival": "Pamplona",
+  "slug": "dureza-agua-zaragoza",
+  "caption": "¿Quién tiene más cal: Zaragoza o Pamplona? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #zaragoza #pamplona #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Zaragoza o Pamplona? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #zaragoza #pamplona #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Zaragoza o Pamplona: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Zaragoza: 15,2 ºf. Pamplona: 12,7 ºf. Zaragoza tiene un 20 % más de cal que Pamplona, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-nitratos": {
   "tipo": "mito",
   "frase": "Los nitratos del agua del grifo no tienen límite",
@@ -420,6 +562,28 @@
   "caption_reel": "¿Verdad o mito? 🤔 «Los nitratos del agua del grifo no tienen límite»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿Los nitratos del agua del grifo no tienen límite? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «Los nitratos del agua del grifo no tienen límite». La ley fija un máximo de 50 mg/L de nitratos en el agua del grifo. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "mito-osmosis-casa": {
+  "tipo": "mito",
+  "frase": "Una ósmosis inversa sirve para toda la casa",
+  "respuesta": "B",
+  "explica": "Es un equipo para beber y cocinar, no para toda la casa.",
+  "extra": "Además desecha parte del agua y necesita cambiar filtros y membrana.",
+  "slug": "osmosis-inversa-merece-la-pena",
+  "caption": "¿Verdad o mito? 🤔 «Una ósmosis inversa sirve para toda la casa» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «Una ósmosis inversa sirve para toda la casa»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿La ósmosis inversa sirve para toda la casa? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «Una ósmosis inversa sirve para toda la casa». Es un equipo para beber y cocinar, no para toda la casa. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-palma-laspalmas": {
+  "tipo": "duelo",
+  "city": "Palma",
+  "rival": "Las Palmas",
+  "slug": "dureza-agua-palma-de-mallorca",
+  "caption": "¿Quién tiene más cal: Palma o Las Palmas? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #palma #laspalmas #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Palma o Las Palmas? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #palma #laspalmas #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Palma o Las Palmas: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Palma: 26 ºf. Las Palmas: 5,3 ºf. Palma tiene ×4,9 más cal que Las Palmas, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
  },
  "mito-citrico": {
   "tipo": "mito",
@@ -433,6 +597,28 @@
   "pin_titulo": "¿El ácido cítrico quita la cal mejor que el vinagre? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «El ácido cítrico quita la cal mejor que el vinagre». Es igual o más eficaz, no huele y sale más barato por dosis. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
  },
+ "mito-embotellada-precio": {
+  "tipo": "mito",
+  "frase": "El agua embotellada cuesta hasta 3.000 veces más que la del grifo",
+  "respuesta": "A",
+  "explica": "La del grifo cuesta del orden de 0,2 céntimos el litro; la embotellada, entre unas 60 y más de 3.000 veces más.",
+  "extra": "Y las dos son seguras: la del grifo se analiza por ley.",
+  "slug": "agua-del-grifo-o-embotellada",
+  "caption": "¿Verdad o mito? 🤔 «El agua embotellada cuesta hasta 3.000 veces más que la del grifo» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «El agua embotellada cuesta hasta 3.000 veces más que la del grifo»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿El agua embotellada cuesta 3.000 veces más? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «El agua embotellada cuesta hasta 3.000 veces más que la del grifo». La del grifo cuesta del orden de 0,2 céntimos el litro; la embotellada, entre unas 60 y más de 3.000 veces más. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-benidorm-alcoy": {
+  "tipo": "duelo",
+  "city": "Benidorm",
+  "rival": "Alcoy",
+  "slug": "dureza-agua-benidorm",
+  "caption": "¿Quién tiene más cal: Benidorm o Alcoy? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #benidorm #alcoy #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Benidorm o Alcoy? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #benidorm #alcoy #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Benidorm o Alcoy: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Benidorm: 20,8 ºf. Alcoy: 33 ºf. Alcoy tiene un 59 % más de cal que Benidorm, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-barcelona": {
   "tipo": "mito",
   "frase": "El agua de Barcelona es la más dura de España",
@@ -444,6 +630,28 @@
   "caption_reel": "¿Verdad o mito? 🤔 «El agua de Barcelona es la más dura de España»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿El agua de Barcelona es la más dura de España? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «El agua de Barcelona es la más dura de España». Castellón (52,8 ºf) y Valencia (42 ºf) tienen más cal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "mito-dura-potable": {
+  "tipo": "mito",
+  "frase": "Si el agua es dura, no es potable",
+  "respuesta": "B",
+  "explica": "La normativa no fija ningún límite de dureza por motivos de salud.",
+  "extra": "Un agua puede ser potable y muy dura a la vez: su pega es la cal en casa, no la salud.",
+  "slug": "es-malo-beber-agua-dura",
+  "caption": "¿Verdad o mito? 🤔 «Si el agua es dura, no es potable» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "caption_reel": "¿Verdad o mito? 🤔 «Si el agua es dura, no es potable»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
+  "pin_titulo": "¿El agua dura es potable? Verdad o mito",
+  "pin_desc": "¿Verdad o mito? «Si el agua es dura, no es potable». La normativa no fija ningún límite de dureza por motivos de salud. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-lhospitalet-barcelona": {
+  "tipo": "duelo",
+  "city": "L'Hospitalet",
+  "rival": "Barcelona",
+  "slug": "dureza-agua-hospitalet-de-llobregat",
+  "caption": "¿Quién tiene más cal: L'Hospitalet o Barcelona? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #lhospitalet #barcelona #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: L'Hospitalet o Barcelona? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #lhospitalet #barcelona #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "L'Hospitalet o Barcelona: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "L'Hospitalet: 40 ºf. Barcelona: 26,7 ºf. L'Hospitalet tiene un 50 % más de cal que Barcelona, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
  },
  "mito-saber-gratis": {
   "tipo": "mito",
@@ -457,6 +665,51 @@
   "pin_titulo": "¿Se puede saber gratis la dureza del agua de casa? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «Puedes saber gratis la cal del agua de tu casa». El Ministerio de Sanidad publica los análisis oficiales de cada red. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
  },
+ "top-norte": {
+  "tipo": "top",
+  "etiqueta": "NORTE",
+  "titulo": "¿Dónde tiene el agua <span>MENOS CAL</span> el norte?",
+  "titulo_corto": "Menos cal 💧",
+  "lista": [
+   [
+    "Vigo",
+    1.5
+   ],
+   [
+    "A Coruña",
+    3.3
+   ],
+   [
+    "San Sebastián",
+    5.5
+   ],
+   [
+    "Bilbao",
+    8.8
+   ],
+   [
+    "Gijón",
+    12
+   ]
+  ],
+  "color": "#1f8a5b",
+  "fuente": "Red principal · Datos oficiales SINAC 2026",
+  "slug": "ranking-dureza-agua-espana",
+  "caption": "¿Dónde tiene el agua MENOS CAL el norte? 😱 ¿Está la tuya? 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #ranking #españa #aguadelgrifo #cal #trucosdecasa #hogar",
+  "caption_reel": "¿Dónde tiene el agua MENOS CAL el norte? 😱 ¿Está la tuya? 👀\n\n🔎 Mira tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #ranking #españa #aguadelgrifo #cal #trucosdecasa #hogar",
+  "pin_titulo": "Dureza del agua en el norte: Vigo, A Coruña, San Sebastián, Bilbao y Gijón (2026)",
+  "pin_desc": "Vigo (1,5 ºf), A Coruña, San Sebastián, Bilbao y Gijón (12 ºf): la dureza del agua del grifo según el SINAC (2026). Mira el ranking completo de 31 ciudades en miaguadelgrifo.es."
+ },
+ "duelo-cordoba-granada": {
+  "tipo": "duelo",
+  "city": "Córdoba",
+  "rival": "Granada",
+  "slug": "dureza-agua-cordoba",
+  "caption": "¿Quién tiene más cal: Córdoba o Granada? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #cordoba #granada #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Córdoba o Granada? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #cordoba #granada #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Córdoba o Granada: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Córdoba: 6,1 ºf. Granada: 12 ºf. Granada tiene ×2 más cal que Córdoba, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-lavavajillas": {
   "tipo": "mito",
   "frase": "Hay que decirle al lavavajillas la dureza del agua",
@@ -469,6 +722,51 @@
   "pin_titulo": "¿Hay que ajustar la dureza en el lavavajillas? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «Hay que decirle al lavavajillas la dureza del agua». Si lo dejas mal ajustado, gastas sal de más o salen manchas blancas. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
  },
+ "top-interior": {
+  "tipo": "top",
+  "etiqueta": "INTERIOR",
+  "titulo": "¿Dónde sale <span>MÁS CAL</span> en el interior?",
+  "titulo_corto": "Más cal 😱",
+  "lista": [
+   [
+    "Albacete",
+    27.8
+   ],
+   [
+    "Zaragoza",
+    15.2
+   ],
+   [
+    "Valladolid",
+    10
+   ],
+   [
+    "Madrid",
+    4.7
+   ],
+   [
+    "Burgos",
+    4.6
+   ]
+  ],
+  "color": "#b7791f",
+  "fuente": "Red principal · Datos oficiales SINAC 2026",
+  "slug": "ranking-dureza-agua-espana",
+  "caption": "¿Dónde sale MÁS CAL en el interior? 😱 ¿Está la tuya? 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #ranking #españa #aguadelgrifo #cal #trucosdecasa #hogar",
+  "caption_reel": "¿Dónde sale MÁS CAL en el interior? 😱 ¿Está la tuya? 👀\n\n🔎 Mira tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #ranking #españa #aguadelgrifo #cal #trucosdecasa #hogar",
+  "pin_titulo": "Dureza del agua en el interior: Albacete, Zaragoza, Valladolid, Madrid y Burgos (2026)",
+  "pin_desc": "Albacete (27,8 ºf), Zaragoza, Valladolid, Madrid y Burgos (4,6 ºf): la dureza del agua del grifo según el SINAC (2026). Mira el ranking completo de 31 ciudades en miaguadelgrifo.es."
+ },
+ "duelo-santander-bilbao": {
+  "tipo": "duelo",
+  "city": "Santander",
+  "rival": "Bilbao",
+  "slug": "dureza-agua-santander",
+  "caption": "¿Quién tiene más cal: Santander o Bilbao? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #santander #bilbao #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Santander o Bilbao? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #santander #bilbao #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Santander o Bilbao: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Santander: 20,4 ºf. Bilbao: 8,8 ºf. Santander tiene ×2,3 más cal que Bilbao, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
  "mito-vigo": {
   "tipo": "mito",
   "frase": "En Vigo el agua casi no tiene cal",
@@ -480,5 +778,35 @@
   "caption_reel": "¿Verdad o mito? 🤔 «En Vigo el agua casi no tiene cal»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿En Vigo el agua casi no tiene cal? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «En Vigo el agua casi no tiene cal». Solo 1,5 ºf: de las aguas más blandas de España. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+ },
+ "duelo-almeria-murcia": {
+  "tipo": "duelo",
+  "city": "Almería",
+  "rival": "Murcia",
+  "slug": "dureza-agua-almeria",
+  "caption": "¿Quién tiene más cal: Almería o Murcia? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #almeria #murcia #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Almería o Murcia? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #almeria #murcia #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Almería o Murcia: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Almería: 14,3 ºf. Murcia: 27,8 ºf. Murcia tiene un 94 % más de cal que Almería, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
+ "duelo-valladolid-madrid": {
+  "tipo": "duelo",
+  "city": "Valladolid",
+  "rival": "Madrid",
+  "slug": "dureza-agua-valladolid",
+  "caption": "¿Quién tiene más cal: Valladolid o Madrid? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #valladolid #madrid #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Valladolid o Madrid? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #valladolid #madrid #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Valladolid o Madrid: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Valladolid: 10 ºf. Madrid: 4,7 ºf. Valladolid tiene ×2,1 más cal que Madrid, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+ },
+ "duelo-santacruz-laspalmas": {
+  "tipo": "duelo",
+  "city": "Santa Cruz",
+  "rival": "Las Palmas",
+  "slug": "dureza-agua-santa-cruz-de-tenerife",
+  "caption": "¿Quién tiene más cal: Santa Cruz o Las Palmas? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #santacruz #laspalmas #españa #aguadelgrifo #cal #hogar",
+  "caption_reel": "¿Quién tiene más cal: Santa Cruz o Las Palmas? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #santacruz #laspalmas #españa #aguadelgrifo #cal #hogar",
+  "pin_titulo": "Santa Cruz o Las Palmas: ¿quién tiene más cal en el agua? (datos 2026)",
+  "pin_desc": "Santa Cruz: 14,1 ºf. Las Palmas: 5,3 ºf. Santa Cruz tiene ×2,7 más cal que Las Palmas, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
  }
 }

@@ -4,6 +4,8 @@
 set -e
 cd "$(dirname "$0")/../.."
 ED=$(python3 _marketing/video/estilos/edicion.py "$1")
+# los duelos de la cola de temas (tipo "duelo", con "city" y "rival") siempre van con la edición duelo
+if python3 -c "import json,sys;sys.exit(0 if json.load(open('_marketing/video/temas.json'))[sys.argv[1]].get('tipo')=='duelo' else 1)" "$1"; then ED=duelo; fi
 echo "EDICION=$ED"
 if [ "$ED" = clasica ]; then
   PORT=$((8800 + RANDOM % 900)); python3 -m http.server $PORT >/dev/null 2>&1 & S=$!; sleep 1
