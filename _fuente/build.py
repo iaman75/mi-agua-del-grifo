@@ -1,5 +1,7 @@
 """Monta la web estática a partir de fragmentos en contenido/."""
 import re, sys, json, pathlib, datetime, unicodedata
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import bloques_ciudad as bc
 
 SRC = pathlib.Path(sys.argv[1])
 OUT = pathlib.Path(sys.argv[2])
@@ -111,9 +113,20 @@ for f in sorted(SRC.glob("*.html")):
     meta = dict(re.findall(r"<!--(\w+):\s*(.*?)-->", txt.split("\n\n",1)[0]))
     cuerpo = re.sub(r"^(<!--\w+:.*?-->\s*)+", "", txt, flags=re.S)
     cuerpo = re.sub(r"<!--INC:(\w+)-->", lambda m: (SRC/"inc"/(m.group(1)+".html")).read_text(encoding="utf-8"), cuerpo)
-    if any(meta["path"] == p for p, _ in ciudades):
-        cuerpo = cuerpo.rstrip("\n") + "\n" + bloque_ciudades(meta["path"])
     schemas = []
+    if any(meta["path"] == p for p, _ in ciudades):
+        r = meta["path"]
+        cuerpo = re.sub(r'<aside class="relacionados"><h2>Otras ciudades</h2>.*?</aside>\s*', "", cuerpo, flags=re.S)
+        cuerpo = re.sub(r'(<div class="resumen">.*?</div>)', lambda m: m.group(1) + "\n" + bc.ficha(r), cuerpo, count=1, flags=re.S)
+        faq_html, faq_schema = bc.preguntas(r)
+        extra = bc.comparativa(r) + faq_html
+        if '<div class="fuentes">' in cuerpo:
+            cuerpo = cuerpo.replace('<div class="fuentes">', extra + '<div class="fuentes">', 1)
+        else:
+            cuerpo = cuerpo.replace("</article>", extra + "</article>", 1)
+        if faq_schema:
+            schemas.append(faq_schema)
+        cuerpo = cuerpo.rstrip("\n") + "\n" + bc.relacionados(r, ciudades)
     if meta.get("tipo") == "articulo":
         schemas.append({"@context": "https://schema.org", "@type": "Article",
             "headline": meta["title"].split(" | ")[0], "description": meta["desc"],

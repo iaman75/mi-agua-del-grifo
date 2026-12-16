@@ -193,3 +193,37 @@ th{background:var(--fondo2);color:var(--azul-osc)}
   .gc-zonas span:nth-child(2)::after{content:"Media";font-size:.62rem}
   .gc-pista b{font-size:.8rem}
 }
+
+/* Páginas de ciudad: ficha rápida, escala, comparativa, preguntas y enlaces */
+.ficha{border:1px solid var(--borde);border-radius:var(--radio);padding:18px;margin:0 0 28px;background:#fff}
+.ficha-datos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.dato{background:var(--fondo2);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.dato-et{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--suave);font-weight:600}
+.dato-num{font-size:1.6rem;line-height:1.15;color:var(--azul-osc)}
+.dato-num small{font-size:.8rem;font-weight:600;color:var(--suave)}
+.dato-txt{font-size:1.05rem;line-height:1.3;color:var(--azul-osc);margin:4px 0 2px}
+.dato > span:last-child{font-size:.82rem;color:var(--suave);line-height:1.35}
+.t-c1{color:#1d7f9e}.t-c2{color:#205f85}.t-c3{color:#9a6418}.t-c4{color:#a33a2c}
+.regla{margin-top:22px;padding:0 4px}
+.regla-barra{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#2aa5c9 0%,#2b84b5 30%,#c2852b 62%,#b84c3c 100%);margin-top:30px}
+.regla-punto,.regla-med{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.regla-punto::before{content:"";display:block;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--azul-osc);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.regla-punto b{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);background:var(--azul-osc);color:#fff;font-size:.78rem;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.regla-med::before{content:"";display:block;width:2px;height:22px;background:var(--texto);opacity:.55}
+.regla-med i{position:absolute;top:24px;left:50%;transform:translateX(-50%);font-style:normal;font-size:.74rem;color:var(--suave);white-space:nowrap}
+.regla-et{display:flex;justify-content:space-between;font-size:.74rem;color:var(--suave);margin-top:28px}
+.comparativa .barra.actual span strong{color:var(--azul-osc)}
+.comparativa .barra.actual .pista{outline:2px solid var(--azul-osc);outline-offset:2px}
+.faq details{border:1px solid var(--borde);border-radius:10px;padding:0 16px;margin:10px 0;background:#fff}
+.faq summary{cursor:pointer;font-weight:600;color:var(--azul-osc);padding:14px 0;list-style-position:outside}
+.faq details p{margin:0 0 14px}
+.faq details[open]{background:var(--fondo2)}
+.rejilla.mini{grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:10px}
+.rejilla.mini .tarjeta{padding:14px}
+.rejilla.mini h3{font-size:1rem}
+.rejilla.mini p{margin:4px 0 0;font-weight:700;color:var(--azul)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-block;padding:6px 12px;border:1px solid var(--borde);border-radius:999px;font-size:.88rem;text-decoration:none;color:var(--azul-osc);background:#fff}
+.chips a:hover{border-color:var(--azul);background:var(--azul-claro)}
+@media (max-width:720px){.ficha-datos,.rejilla.mini{grid-template-columns:repeat(2,1fr)}.dato-num{font-size:1.35rem}}
+.regla-punto.der b{left:auto;right:-8px;transform:none}.regla-punto.izq b{left:-8px;transform:none}
