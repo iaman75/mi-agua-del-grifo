@@ -101,8 +101,8 @@
   "url": "/dureza-agua-cartagena",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-08",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-16",
+  "indexacion_pedida": "2026-12-16"
  },
  {
   "url": "/dureza-agua-santa-cruz-de-tenerife",
@@ -199,8 +199,8 @@
   "url": "/dureza-agua-barcelona",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-11",
-  "indexacion_pedida": "2026-12-11"
+  "ultima_inspeccion": "2026-12-16",
+  "indexacion_pedida": "2026-12-16"
  },
  {
   "url": "/dureza-agua-alicante",
