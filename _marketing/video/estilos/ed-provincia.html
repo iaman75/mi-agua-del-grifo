@@ -27,6 +27,8 @@ svg.m{position:absolute;inset:0}
 #ilu{position:absolute;left:290px;top:1120px;width:500px;height:500px}
 #exp{position:absolute;left:60px;right:60px;font:800 52px Pop;line-height:1.3;opacity:0}
 #exp b{background:#ffd23f;padding:0 8px}
+#exp .pw{display:inline;transition:none}
+#com{position:absolute;left:0;right:0;top:1190px;text-align:center;font:900 54px Pop;color:#1b1f24;opacity:0}#com b{background:#1b1f24;color:#ffd23f;padding:2px 18px;border-radius:14px}
 #cta{position:absolute;inset:0;background:#1b1f24;color:#fff;clip-path:inset(100% 0 0 0);text-align:center}
 #cta .a{position:absolute;top:520px;left:60px;right:60px;font:900 130px Pop;line-height:1.02;letter-spacing:-2px}#cta .a span{color:#ff5a6e}
 #cta .u{position:absolute;top:1010px;left:100px;right:100px;background:#ff5a6e;color:#fff;font:900 76px Pop;padding:38px 0;border-radius:999px}
@@ -39,7 +41,7 @@ svg.m{position:absolute;inset:0}
 <svg class="m" viewBox="0 0 1080 1920"><defs><filter id="sb"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2a3a44" flood-opacity=".35"/></filter></defs>
 <g id="cam"><g id="tierra" filter="url(#sb)"></g><g id="ext"></g><g id="top3"></g></g><g id="etq"></g><g id="pins"></g></svg>
 <div id="grano"></div>
-<div id="fc"></div><div id="claim"></div><svg id="ilu" viewBox="0 0 600 600"></svg><div id="sello"><span></span></div><div id="exp"></div>
+<div id="fc"></div><div id="claim"></div><svg id="ilu" viewBox="0 0 600 600"></svg><div id="sello"><span></span></div><div id="exp"></div><div id="com">💬 ¿Lo sabías? <b>Comenta</b> 👇</div>
 <div id="tit"></div>
 <div id="panel"><h3></h3><div id="filas"></div></div>
 <div id="fuente">Datos oficiales: SINAC · Ministerio de Sanidad 2026</div>
@@ -101,7 +103,9 @@ function prepM() {
   const [vt, vc] = VERED[D.respuesta]; X.cs = ciudadesMencionadas(M);
   $('fc').innerHTML = '🔎 VERIFICAMOS'; $('claim').innerHTML = `<span class="q">“</span>${D.frase}<span class="q">”</span>`;
   const sp = $('sello').querySelector('span'); sp.textContent = vt; sp.style.color = vc; sp.style.borderColor = vc;
-  $('exp').innerHTML = D.explica.replace(/(\d[\d.,]*\s?(?:ºf|%|mg\/L)?)/g, '<b>$1</b>') + (D.extra ? `<div style="font:700 42px Pop;color:#5e6670;margin-top:22px">${D.extra}</div>` : '');
+  $('exp').innerHTML = D.explica.split(/\s+/).map(w => `<span class="pw">${/\d/.test(w) ? `<b>${w}</b>` : w}</span>`).join(' ') + (D.extra ? `<div id="expx" style="font:700 42px Pop;color:#5e6670;margin-top:22px">${D.extra}</div>` : '');
+  X.nw = $('exp').querySelectorAll('.pw').length; X.paso = Math.min(.42, 5.4 / Math.max(1, X.nw));
+  for (let i = 0; i < X.nw; i += 4) sfx(3.4 + i * X.paso, 'tick', .25);
   if (X.cs.length) { const ids = [...new Set(X.cs.map(c => M.cprov[kMapa(c)]))]; ids.forEach(id => levantar(id, ROJO)); CAMF = encuadre(ids, 760, 420); CAMF[1] -= 120 / CAMF[2];
     X.cs.forEach((c, i) => { const v = valorDe(c); chincheta(c, v != null ? v : 10, 3.4 + i * .5, c, 0, 0); }); }
   else $('ilu').innerHTML = ILU[eligeIlu()];
@@ -147,6 +151,11 @@ window.render = (t) => {
     $('sello').style.transform = `scale(${t < 1.7 ? 3 : lerp(2.6, 1, ease(ks)) * lerp(1, .55, kc)})`; $('sello').style.top = lerp(820, X.cs.length ? 470 : 560, kc) + 'px';
     $('exp').style.top = (X.cs.length ? 1360 : 820) + 'px'; $('exp').style.opacity = cl((t - 3.3) / .3) * cl((11.6 - t) / .2); $('exp').style.transform = `translateY(${(1 - ease((t - 3.3) / .4)) * 60}px)`;
     $('ilu').style.top = (t < 2.9 ? 1120 : 1300) + 'px'; $('ilu').style.opacity = t > 11.6 ? 0 : 1; animaIlu($('ilu'), t);
+    $('exp').querySelectorAll('.pw').forEach((w, i) => { const t0 = 3.4 + i * X.paso, k = ease((t - t0) / .22), act = t >= t0 && t < t0 + X.paso * 3;
+      w.style.opacity = .18 + .82 * k; w.style.color = act ? '#d7263d' : ''; });
+    $('com').style.opacity = cl((t - 9.4) / .3) * cl((11.6 - t) / .2); $('com').style.transform = `scale(${1 + .05 * Math.sin(t * 9)})`;
+    const ex = document.getElementById('expx'); if (ex) ex.style.opacity = ease((t - (3.6 + X.nw * X.paso)) / .4);
+    $('ilu').style.transform = `translateY(${Math.sin(t * 2.2) * 14}px) rotate(${Math.sin(t * 1.6) * 4}deg) scale(${1 + .05 * Math.sin(t * 3.1)})`;
   }
   const golpe = Math.max(cl(1 - Math.abs(t - .12) / .3) * .7, cl(1 - Math.abs(t - (mito ? 1.7 : 2.55)) / .25));
   $('esc').style.transform = `scale(${1 + .04 * golpe}) translate(${Math.sin(t * 93) * 16 * golpe}px,${Math.cos(t * 71) * 16 * golpe}px)`;

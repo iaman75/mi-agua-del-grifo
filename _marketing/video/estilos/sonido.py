@@ -41,11 +41,12 @@ def riser():
 FX = dict(hit=hit, boom=boom, whoosh=whoosh, pop=pop, tick=tick, ding=ding, riser=riser)
 
 # --- base musical (bpm según estilo)
-bpm = {'mapa': 100, 'kinetic': 124, 'provincia': 96}.get(estilo, 110)
+bpm = {'mapa': 100, 'kinetic': 124, 'provincia': 96, 'duelo': 132}.get(estilo, 110)
 beat = 60 / bpm
 acordes = {'mapa': [[110, 130.8, 164.8], [87.3, 110, 130.8], [130.8, 164.8, 196], [98, 123.5, 146.8]],   # Am F C G
            'kinetic': [[146.8, 174.6, 220], [116.5, 146.8, 174.6], [130.8, 164.8, 196], [110, 138.6, 164.8]],
-           'provincia': [[130.8, 164.8, 196], [110, 130.8, 164.8], [87.3, 110, 130.8], [98, 123.5, 146.8]]}[estilo]
+           'provincia': [[130.8, 164.8, 196], [110, 130.8, 164.8], [87.3, 110, 130.8], [98, 123.5, 146.8]],
+           'duelo': [[82.4, 98, 123.5], [82.4, 98, 123.5], [65.4, 82.4, 98], [73.4, 92.5, 110]]}.get(estilo, [[110, 130.8, 164.8], [87.3, 110, 130.8], [130.8, 164.8, 196], [98, 123.5, 146.8]])   # duelo: Em Em C D
 musica = np.zeros(n)
 def addm(t0, sig, g=1.0):
     i = int(t0 * sr)
@@ -71,6 +72,10 @@ for c in range(int(dur / compas) + 1):
     bajo = ch[0] / 2
     for k in range(4):
         y = x_(beat * .9); addm(s + k * beat, np.sin(2 * np.pi * bajo * y) * env(len(y), .01, 3) * .22)
+    if estilo == 'duelo':  # golpes de cuerda en contratiempo, tipo tráiler
+        for k in (0, 1.5, 3):
+            y = x_(beat * .35); f = ch[0] * 2
+            addm(s + k * beat, (np.sign(np.sin(2 * np.pi * f * y)) * .5 + np.sin(2 * np.pi * f * 1.5 * y) * .5) * env(len(y), .002, 14) * .07)
     if estilo == 'kinetic':  # arpegio
         for k in range(8):
             y = x_(beat * .45); f = ch[k % 3] * 2
