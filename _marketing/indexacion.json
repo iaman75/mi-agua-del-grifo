@@ -429,15 +429,15 @@
  {
   "url": "/dureza-agua-castilla-y-leon",
   "nueva": true,
-  "estado": "pendiente",
-  "ultima_inspeccion": null,
-  "indexacion_pedida": null
+  "estado": "Google no reconoce esta URL",
+  "ultima_inspeccion": "2026-12-18",
+  "indexacion_pedida": "2026-12-18"
  },
  {
   "url": "/dureza-agua-terrassa",
   "nueva": true,
-  "estado": "pendiente",
-  "ultima_inspeccion": null,
+  "estado": "Google no reconoce esta URL",
+  "ultima_inspeccion": "2026-12-18",
   "indexacion_pedida": null
  },
  {
