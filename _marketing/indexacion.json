@@ -380,79 +380,79 @@
  {
   "url": "/dureza-agua-reus",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
-  "indexacion_pedida": "2026-12-17"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-andalucia",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-24",
   "indexacion_pedida": "2026-12-17"
  },
  {
   "url": "/dureza-agua-tarragona",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
-  "indexacion_pedida": "2026-12-17"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-comunidad-de-madrid",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-24",
   "indexacion_pedida": "2026-12-17"
  },
  {
   "url": "/dureza-agua-jaen",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
-  "indexacion_pedida": "2026-12-17"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-galicia",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-24",
   "indexacion_pedida": "2026-12-17"
  },
  {
   "url": "/dureza-agua-sabadell",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-17",
-  "indexacion_pedida": "2026-12-17"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-castilla-y-leon",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-18",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-24",
   "indexacion_pedida": "2026-12-18"
  },
  {
   "url": "/dureza-agua-terrassa",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-19",
-  "indexacion_pedida": "2026-12-19"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-pais-vasco",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-19",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-24",
   "indexacion_pedida": "2026-12-19"
  },
  {
   "url": "/dureza-agua-badalona",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-19",
-  "indexacion_pedida": "2026-12-19"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-region-de-murcia",
@@ -576,29 +576,29 @@
  {
   "url": "/dureza-agua-badajoz",
   "nueva": true,
-  "estado": "pendiente",
-  "ultima_inspeccion": null,
-  "indexacion_pedida": null
+  "estado": "Google no reconoce esta URL",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-la-rioja",
   "nueva": true,
-  "estado": "pendiente",
-  "ultima_inspeccion": null,
-  "indexacion_pedida": null
+  "estado": "Google no reconoce esta URL",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-mostoles",
   "nueva": true,
-  "estado": "pendiente",
-  "ultima_inspeccion": null,
-  "indexacion_pedida": null
+  "estado": "Google no reconoce esta URL",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  },
  {
   "url": "/dureza-agua-alcala-de-henares",
   "nueva": true,
-  "estado": "pendiente",
-  "ultima_inspeccion": null,
-  "indexacion_pedida": null
+  "estado": "Google no reconoce esta URL",
+  "ultima_inspeccion": "2026-12-24",
+  "indexacion_pedida": "2026-12-24"
  }
 ]
