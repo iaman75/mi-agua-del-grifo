@@ -482,7 +482,9 @@
   "pin_desc": "De 6 ºf en Salamanca a 22 ºf en La Salud: agua desalada y de galerías. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-22",
   "fb_video_publicado": "2026-12-22",
-  "edicion": "provincia"
+  "edicion": "provincia",
+  "tiktok_comentado": "2026-12-24",
+  "fb_comentado": "2026-12-24"
  },
  "valladolid": {
   "city": "Valladolid",
@@ -500,7 +502,9 @@
   "pin_desc": "10 ºf en toda la ciudad. No te hace falta descalcificador. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-22",
   "fb_video_publicado": "2026-12-22",
-  "edicion": "provincia"
+  "edicion": "provincia",
+  "tiktok_comentado": "2026-12-24",
+  "fb_comentado": "2026-12-24"
  },
  "pamplona": {
   "city": "Pamplona",
@@ -515,7 +519,12 @@
   "caption": "¿Cuánta cal tiene el agua de Pamplona? 🤔 Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira la de tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #pamplona #españa #aguadelgrifo #trucosdecasa #sabiasque #hogar",
   "caption_reel": "¿Cuánta cal tiene el agua de Pamplona? 🤔 Responde A, B o C antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #pamplona #españa #aguadelgrifo #trucosdecasa #limpieza #hogar",
   "pin_titulo": "Dureza del agua en Pamplona: 12,7 ºf (blanda) · datos 2026",
-  "pin_desc": "12,7 ºf en toda la ciudad: agua de Eugui y Arteta. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es."
+  "pin_desc": "12,7 ºf en toda la ciudad: agua de Eugui y Arteta. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
+  "tiktok_publicado": "2026-12-24",
+  "fb_video_publicado": "2026-12-24",
+  "pin_video_publicado": "2026-12-24",
+  "edicion": "duelo",
+  "rival": "San Sebastián"
  },
  "gijon": {
   "city": "Gijón",

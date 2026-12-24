@@ -354,7 +354,9 @@
   "tiktok_publicado": "2026-12-22",
   "fb_video_publicado": "2026-12-22",
   "pin_video_publicado": "2026-12-22",
-  "edicion": "duelo"
+  "edicion": "duelo",
+  "tiktok_comentado": "2026-12-24",
+  "fb_comentado": "2026-12-24"
  },
  "mito-valencia-mar": {
   "tipo": "mito",
@@ -370,7 +372,9 @@
   "tiktok_publicado": "2026-12-23",
   "fb_video_publicado": "2026-12-23",
   "pin_video_publicado": "2026-12-22",
-  "edicion": "provincia"
+  "edicion": "provincia",
+  "tiktok_comentado": "2026-12-24",
+  "fb_comentado": "2026-12-24"
  },
  "mito-calentador-10": {
   "tipo": "mito",
@@ -382,7 +386,9 @@
   "caption": "¿Verdad o mito? 🤔 «Un milímetro de cal hace perder un 10 % al calentador» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "caption_reel": "¿Verdad o mito? 🤔 «Un milímetro de cal hace perder un 10 % al calentador»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿La cal hace perder eficiencia al calentador? Verdad o mito",
-  "pin_desc": "¿Verdad o mito? «Un milímetro de cal hace perder un 10 % al calentador». Según la OCU, un calentador pierde alrededor de un 10 % de eficiencia por cada milímetro de cal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+  "pin_desc": "¿Verdad o mito? «Un milímetro de cal hace perder un 10 % al calentador». Según la OCU, un calentador pierde alrededor de un 10 % de eficiencia por cada milímetro de cal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
+  "fb_video_publicado": "2026-12-24",
+  "edicion": "mapa"
  },
  "duelo-sevilla-malaga": {
   "tipo": "duelo",
@@ -392,7 +398,9 @@
   "caption": "¿Quién tiene más cal: Sevilla o Málaga? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #sevilla #malaga #españa #aguadelgrifo #cal #hogar",
   "caption_reel": "¿Quién tiene más cal: Sevilla o Málaga? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #sevilla #malaga #españa #aguadelgrifo #cal #hogar",
   "pin_titulo": "Sevilla o Málaga: ¿quién tiene más cal en el agua? (datos 2026)",
-  "pin_desc": "Sevilla: 12,3 ºf. Málaga: 10 ºf. Sevilla tiene un 23 % más de cal que Málaga, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+  "pin_desc": "Sevilla: 12,3 ºf. Málaga: 10 ºf. Sevilla tiene un 23 % más de cal que Málaga, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es.",
+  "fb_video_publicado": "2026-12-24",
+  "edicion": "duelo"
  },
  "top-comunitat-valenciana": {
   "tipo": "top",
