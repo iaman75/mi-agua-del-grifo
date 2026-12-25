@@ -340,7 +340,8 @@
   "fb_video_publicado": "2026-12-19",
   "fb_comentado": "2026-12-19",
   "pin_video_publicado": "2026-12-19",
-  "edicion": "mapa"
+  "edicion": "mapa",
+  "tiktok_comentado": "2026-12-25"
  },
  "duelo-madrid-barcelona": {
   "tipo": "duelo",
@@ -388,7 +389,10 @@
   "pin_titulo": "¿La cal hace perder eficiencia al calentador? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «Un milímetro de cal hace perder un 10 % al calentador». Según la OCU, un calentador pierde alrededor de un 10 % de eficiencia por cada milímetro de cal. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-24",
-  "edicion": "mapa"
+  "edicion": "mapa",
+  "tiktok_publicado": "2026-12-25",
+  "fb_comentado": "2026-12-25",
+  "pin_video_publicado": "2026-12-25"
  },
  "duelo-sevilla-malaga": {
   "tipo": "duelo",
@@ -400,7 +404,8 @@
   "pin_titulo": "Sevilla o Málaga: ¿quién tiene más cal en el agua? (datos 2026)",
   "pin_desc": "Sevilla: 12,3 ºf. Málaga: 10 ºf. Sevilla tiene un 23 % más de cal que Málaga, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-24",
-  "edicion": "duelo"
+  "edicion": "duelo",
+  "fb_comentado": "2026-12-25"
  },
  "top-comunitat-valenciana": {
   "tipo": "top",
@@ -435,7 +440,9 @@
   "caption": "¿Dónde sale más cal en la Comunitat Valenciana? 😱 ¿Está la tuya? 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #ranking #españa #aguadelgrifo #cal #trucosdecasa #hogar",
   "caption_reel": "¿Dónde sale más cal en la Comunitat Valenciana? 😱 ¿Está la tuya? 👀\n\n🔎 Mira tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #ranking #españa #aguadelgrifo #cal #trucosdecasa #hogar",
   "pin_titulo": "Dureza del agua en la Comunitat Valenciana: ranking de ciudades (datos 2026)",
-  "pin_desc": "Castellón (52,8 ºf), Valencia (42), Elche (34,4), Benidorm (20,8) y Alicante (16,6): la dureza del agua en la Comunitat Valenciana según el SINAC. Mira la de tu ciudad en miaguadelgrifo.es."
+  "pin_desc": "Castellón (52,8 ºf), Valencia (42), Elche (34,4), Benidorm (20,8) y Alicante (16,6): la dureza del agua en la Comunitat Valenciana según el SINAC. Mira la de tu ciudad en miaguadelgrifo.es.",
+  "fb_video_publicado": "2026-12-25",
+  "edicion": "mapa"
  },
  "mito-zaragoza": {
   "tipo": "mito",
@@ -447,7 +454,9 @@
   "caption": "¿Verdad o mito? 🤔 «El agua de Zaragoza sigue siendo muy dura» Responde A, B o C antes del final 👀 🔎 Busca «miaguadelgrifo» en Google para saber más 💧 Comenta qué opinas 👇 #fyp #parati #viral #foryou #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "caption_reel": "¿Verdad o mito? 🤔 «El agua de Zaragoza sigue siendo muy dura»\nResponde A, B o C antes del final 👀\n\n🔎 Toda la explicación en miaguadelgrifo.es (enlace en la bio 👆)\n💬 ¿Lo sabías? Comenta 👇\n\n#reels #viral #parati #explore #sabiasque #mitos #españa #aguadelgrifo #trucosdecasa #hogar",
   "pin_titulo": "¿El agua de Zaragoza sigue siendo muy dura? Verdad o mito",
-  "pin_desc": "¿Verdad o mito? «El agua de Zaragoza sigue siendo muy dura». Ya no: hoy tiene entre 15,2 y 20,8 ºf, medianamente dura. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es."
+  "pin_desc": "¿Verdad o mito? «El agua de Zaragoza sigue siendo muy dura». Ya no: hoy tiene entre 15,2 y 20,8 ºf, medianamente dura. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
+  "fb_video_publicado": "2026-12-25",
+  "edicion": "mapa"
  },
  "duelo-alicante-elche": {
   "tipo": "duelo",
