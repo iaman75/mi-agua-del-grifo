@@ -381,8 +381,8 @@
   "url": "/dureza-agua-reus",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-24",
-  "indexacion_pedida": "2026-12-24"
+  "ultima_inspeccion": "2026-12-26",
+  "indexacion_pedida": "2026-12-26"
  },
  {
   "url": "/dureza-agua-andalucia",
@@ -394,8 +394,8 @@
  {
   "url": "/dureza-agua-tarragona",
   "nueva": true,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-24",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-26",
   "indexacion_pedida": "2026-12-24"
  },
  {
@@ -409,8 +409,8 @@
   "url": "/dureza-agua-jaen",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-24",
-  "indexacion_pedida": "2026-12-24"
+  "ultima_inspeccion": "2026-12-26",
+  "indexacion_pedida": "2026-12-26"
  },
  {
   "url": "/dureza-agua-galicia",
@@ -422,8 +422,8 @@
  {
   "url": "/dureza-agua-sabadell",
   "nueva": true,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-24",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-26",
   "indexacion_pedida": "2026-12-24"
  },
  {
@@ -437,8 +437,8 @@
   "url": "/dureza-agua-terrassa",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-24",
-  "indexacion_pedida": "2026-12-24"
+  "ultima_inspeccion": "2026-12-26",
+  "indexacion_pedida": "2026-12-26"
  },
  {
   "url": "/dureza-agua-pais-vasco",
@@ -548,29 +548,29 @@
  {
   "url": "/dureza-agua-girona",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-23",
-  "indexacion_pedida": "2026-12-23"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-26",
+  "indexacion_pedida": "2026-12-26"
  },
  {
   "url": "/dureza-agua-cantabria",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-23",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-26",
   "indexacion_pedida": "2026-12-23"
  },
  {
   "url": "/dureza-agua-huelva",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-23",
-  "indexacion_pedida": "2026-12-23"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-26",
+  "indexacion_pedida": "2026-12-26"
  },
  {
   "url": "/dureza-agua-navarra",
   "nueva": true,
-  "estado": "Google no reconoce esta URL",
-  "ultima_inspeccion": "2026-12-23",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-26",
   "indexacion_pedida": "2026-12-23"
  },
  {

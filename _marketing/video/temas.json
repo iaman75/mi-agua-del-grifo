@@ -112,7 +112,9 @@
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
   "pin_video_publicado": "2026-12-08",
-  "tiktok_comentado": "2026-12-08"
+  "tiktok_comentado": "2026-12-08",
+  "fb_video_publicado": "2026-12-26",
+  "edicion": "provincia"
  },
  "mito-embotellada": {
   "tipo": "mito",
@@ -128,7 +130,9 @@
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
   "pin_video_publicado": "2026-12-08",
-  "tiktok_comentado": "2026-12-09"
+  "tiktok_comentado": "2026-12-09",
+  "fb_video_publicado": "2026-12-26",
+  "edicion": "provincia"
  },
  "mito-vinagre": {
   "tipo": "mito",
@@ -392,7 +396,8 @@
   "edicion": "mapa",
   "tiktok_publicado": "2026-12-25",
   "fb_comentado": "2026-12-25",
-  "pin_video_publicado": "2026-12-25"
+  "pin_video_publicado": "2026-12-25",
+  "tiktok_comentado": "2026-12-26"
  },
  "duelo-sevilla-malaga": {
   "tipo": "duelo",
@@ -405,7 +410,9 @@
   "pin_desc": "Sevilla: 12,3 ºf. Málaga: 10 ºf. Sevilla tiene un 23 % más de cal que Málaga, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-24",
   "edicion": "duelo",
-  "fb_comentado": "2026-12-25"
+  "fb_comentado": "2026-12-25",
+  "tiktok_publicado": "2026-12-26",
+  "pin_video_publicado": "2026-12-26"
  },
  "top-comunitat-valenciana": {
   "tipo": "top",
@@ -442,7 +449,8 @@
   "pin_titulo": "Dureza del agua en la Comunitat Valenciana: ranking de ciudades (datos 2026)",
   "pin_desc": "Castellón (52,8 ºf), Valencia (42), Elche (34,4), Benidorm (20,8) y Alicante (16,6): la dureza del agua en la Comunitat Valenciana según el SINAC. Mira la de tu ciudad en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-25",
-  "edicion": "mapa"
+  "edicion": "mapa",
+  "fb_comentado": "2026-12-26"
  },
  "mito-zaragoza": {
   "tipo": "mito",
@@ -456,7 +464,8 @@
   "pin_titulo": "¿El agua de Zaragoza sigue siendo muy dura? Verdad o mito",
   "pin_desc": "¿Verdad o mito? «El agua de Zaragoza sigue siendo muy dura». Ya no: hoy tiene entre 15,2 y 20,8 ºf, medianamente dura. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-25",
-  "edicion": "mapa"
+  "edicion": "mapa",
+  "fb_comentado": "2026-12-26"
  },
  "duelo-alicante-elche": {
   "tipo": "duelo",
