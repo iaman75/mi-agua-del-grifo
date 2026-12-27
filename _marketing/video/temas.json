@@ -114,7 +114,8 @@
   "pin_video_publicado": "2026-12-08",
   "tiktok_comentado": "2026-12-08",
   "fb_video_publicado": "2026-12-26",
-  "edicion": "provincia"
+  "edicion": "provincia",
+  "fb_comentado": "2026-12-27"
  },
  "mito-embotellada": {
   "tipo": "mito",
@@ -132,7 +133,8 @@
   "pin_video_publicado": "2026-12-08",
   "tiktok_comentado": "2026-12-09",
   "fb_video_publicado": "2026-12-26",
-  "edicion": "provincia"
+  "edicion": "provincia",
+  "fb_comentado": "2026-12-27"
  },
  "mito-vinagre": {
   "tipo": "mito",
@@ -199,7 +201,8 @@
   "tiktok_publicado": "2026-12-10",
   "edicion": "mapa",
   "pin_video_publicado": "2026-12-10",
-  "tiktok_comentado": "2026-12-11"
+  "tiktok_comentado": "2026-12-11",
+  "fb_video_publicado": "2026-12-27"
  },
  "mito-descalcificador": {
   "tipo": "mito",
@@ -412,7 +415,8 @@
   "edicion": "duelo",
   "fb_comentado": "2026-12-25",
   "tiktok_publicado": "2026-12-26",
-  "pin_video_publicado": "2026-12-26"
+  "pin_video_publicado": "2026-12-26",
+  "tiktok_comentado": "2026-12-27"
  },
  "top-comunitat-valenciana": {
   "tipo": "top",
@@ -450,7 +454,8 @@
   "pin_desc": "Castellón (52,8 ºf), Valencia (42), Elche (34,4), Benidorm (20,8) y Alicante (16,6): la dureza del agua en la Comunitat Valenciana según el SINAC. Mira la de tu ciudad en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-25",
   "edicion": "mapa",
-  "fb_comentado": "2026-12-26"
+  "fb_comentado": "2026-12-26",
+  "tiktok_publicado": "2026-12-27"
  },
  "mito-zaragoza": {
   "tipo": "mito",
