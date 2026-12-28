@@ -101,17 +101,72 @@ def remuestrea(x, de, a):
     return np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x)
 
 
+def grabacion(clave):
+    """Audio grabado por Ismael en _marketing/video/voces/<clave>.* (mp3, m4a, ogg, wav, opus...)."""
+    carpeta = os.path.join(BASE, '..', 'voces')
+    if not clave or not os.path.isdir(carpeta): return None
+    for f in sorted(os.listdir(carpeta)):
+        if os.path.splitext(f)[0].lower() == clave.lower():
+            return os.path.join(carpeta, f)
+    return None
+
+
+def trozos(x, sr, n):
+    """Corta la grabación en n partes por los n-1 silencios más largos y quita el silencio de los bordes."""
+    v = int(0.03 * sr); e = np.sqrt(np.convolve(x ** 2, np.ones(v) / v, mode='same'))
+    umbral = max(np.percentile(e, 95) * 0.08, 1e-4); voz_ = e > umbral
+    idx = np.flatnonzero(voz_)
+    if not len(idx): return []
+    x = x[idx[0]:idx[-1] + 1]; voz_ = voz_[idx[0]:idx[-1] + 1]
+    huecos, i = [], 0
+    while i < len(voz_):
+        if not voz_[i]:
+            j = i
+            while j < len(voz_) and not voz_[j]: j += 1
+            if (j - i) / sr >= 0.25: huecos.append((j - i, i, j))
+            i = j
+        else: i += 1
+    cortes = sorted(sorted(huecos, reverse=True)[:n - 1], key=lambda h: h[1])
+    partes, ini = [], 0
+    for _, a, b in cortes: partes.append(x[ini:a]); ini = b
+    partes.append(x[ini:])
+    return partes
+
+
 try:
     d = json.loads(os.environ.get('ITEM') or '{}')
     tramos = [(i, f, limpia(t)) for i, f, t in guion(d) if limpia(t)]
-    k = kokoro()
     m, sr = lee_wav(musica)
+    propia = grabacion(d.get('clave'))
+    k = None if propia else kokoro()
 except Exception as e:  # noqa: BLE001
     falla(type(e).__name__ + ': ' + str(e)[:120])
 
 voz = np.zeros(len(m))
 activo = np.zeros(len(m))
 textos = []
+if propia:
+    tmpw = salida + '.voz.wav'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', propia, '-ac', '1', '-ar', str(sr), '-af',
+                    'highpass=f=80,afftdn=nf=-25,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,loudnorm=I=-16:TP=-1.5',
+                    tmpw], check=True)
+    g_, _ = lee_wav(tmpw); os.remove(tmpw)
+    partes = trozos(g_, sr, len(tramos))
+    if len(partes) != len(tramos) or any(len(p) < 0.3 * sr for p in partes):
+        partes = [g_]; tramos = [(0.15, dur - 0.2, 'grabación completa')]
+    for (ini, fin, txt), s in zip(tramos, partes):
+        largo = len(s) / sr; hueco = max(0.8, fin - ini)
+        if largo > hueco * 1.02:   # si no cabe, se acelera un poco sin cambiar el tono (hasta 1,25x)
+            r = min(1.25, largo / hueco)
+            tmpi, tmpo = salida + '.i.wav', salida + '.o.wav'
+            import soundfile as sf_; sf_.write(tmpi, s, sr)
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmpi, '-af', f'atempo={r:.3f}', tmpo], check=True)
+            s, _ = lee_wav(tmpo); os.remove(tmpi); os.remove(tmpo)
+        i = int(ini * sr); j = min(len(voz), i + len(s))
+        voz[i:j] += s[:j - i]; activo[i:j] = 1
+        textos.append(f'{ini:.1f}s grabación {largo:.1f}s')
+    VOZ = 'grabacion:' + os.path.basename(propia)
+    tramos = []
 for ini, fin, txt in tramos:
     hueco = max(0.8, fin - ini)
     vel = 1.08
