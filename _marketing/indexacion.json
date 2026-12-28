@@ -367,8 +367,8 @@
   "url": "/dureza-agua-torrent",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
-  "indexacion_pedida": "2026-12-25"
+  "ultima_inspeccion": "2026-12-28",
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/dureza-agua-comunitat-valenciana",
@@ -381,7 +381,7 @@
   "url": "/dureza-agua-reus",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-26",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-26"
  },
  {
@@ -409,7 +409,7 @@
   "url": "/dureza-agua-jaen",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-26",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-26"
  },
  {
@@ -437,7 +437,7 @@
   "url": "/dureza-agua-terrassa",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-26",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-26"
  },
  {
@@ -451,7 +451,7 @@
   "url": "/dureza-agua-badalona",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-27"
  },
  {
@@ -478,8 +478,8 @@
  {
   "url": "/dureza-agua-vitoria-gasteiz",
   "nueva": true,
-  "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "estado": "indexada",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-25"
  },
  {
@@ -493,8 +493,8 @@
   "url": "/dureza-agua-salamanca",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
-  "indexacion_pedida": "2026-12-25"
+  "ultima_inspeccion": "2026-12-28",
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/dureza-agua-castilla-la-mancha",
@@ -507,8 +507,8 @@
   "url": "/dureza-agua-leon",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
-  "indexacion_pedida": "2026-12-25"
+  "ultima_inspeccion": "2026-12-28",
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/dureza-agua-aragon",
@@ -521,7 +521,7 @@
   "url": "/dureza-agua-logrono",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-25"
  },
  {
@@ -535,7 +535,7 @@
   "url": "/dureza-agua-lleida",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-25"
  },
  {
@@ -549,7 +549,7 @@
   "url": "/dureza-agua-girona",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-26",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-26"
  },
  {
@@ -563,7 +563,7 @@
   "url": "/dureza-agua-huelva",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-26",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-26"
  },
  {
@@ -577,7 +577,7 @@
   "url": "/dureza-agua-badajoz",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-27"
  },
  {
@@ -591,14 +591,14 @@
   "url": "/dureza-agua-mostoles",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-27"
  },
  {
   "url": "/dureza-agua-alcala-de-henares",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-27",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": "2026-12-27"
  }
 ]
