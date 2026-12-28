@@ -255,8 +255,8 @@
   "url": "/dureza-agua-alcoy",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-09",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-28",
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/que-es-la-dureza-del-agua",
@@ -325,8 +325,8 @@
   "url": "/jarras-filtrantes-funcionan",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-09",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-28",
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/agua-del-grifo-o-embotellada",
@@ -339,7 +339,7 @@
   "url": "/cal-en-el-termo-y-la-caldera",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-09",
+  "ultima_inspeccion": "2026-12-28",
   "indexacion_pedida": ""
  },
  {
@@ -480,7 +480,7 @@
   "nueva": true,
   "estado": "indexada",
   "ultima_inspeccion": "2026-12-28",
-  "indexacion_pedida": "2026-12-25"
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/dureza-agua-illes-balears",
@@ -522,7 +522,7 @@
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
   "ultima_inspeccion": "2026-12-28",
-  "indexacion_pedida": "2026-12-25"
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/dureza-agua-asturias",
@@ -536,7 +536,7 @@
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
   "ultima_inspeccion": "2026-12-28",
-  "indexacion_pedida": "2026-12-25"
+  "indexacion_pedida": "2026-12-28"
  },
  {
   "url": "/dureza-agua-extremadura",
