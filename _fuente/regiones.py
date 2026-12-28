@@ -8,6 +8,7 @@ from datos_ciudades import CIUDADES
 from datos_municipios import MUNIS, REGION_CIUDAD, FECHA_TXT, FECHA_ISO
 from regiones_texto import REGIONES
 from bloques_ciudad import num, tipo, descalc
+from mapa import tramo
 
 OUT = pathlib.Path(__file__).resolve().parent / "contenido"
 PAGINAS = {p.read_text(encoding="utf-8").split("-->")[0].replace("<!--path: ", "").strip()
@@ -43,7 +44,7 @@ def enlace(f):
 def grafico(filas):
     lin = []
     for f in filas:
-        t, c = tipo(f["v"])
+        c = f"b{tramo(f['v'])}"
         x = min(f["v"], ESC) / ESC * 100
         lin.append(f'<li><span class="lp-nom">{enlace(f)}</span><span class="lp-pista">'
                    f'<i class="lp-linea {c}" style="width:{x:.1f}%"></i><b class="lp-punto {c}" style="left:{x:.1f}%"></b></span>'
@@ -56,7 +57,7 @@ def grafico(filas):
 def tarjetas(filas):
     out = []
     for f in filas:
-        t, c = tipo(f["v"])
+        t, c = tipo(f["v"])[0], f"b{tramo(f['v'])}"
         tag = "a" if f["ruta"] else "div"
         href = f' href="{f["ruta"]}"' if f["ruta"] else ""
         mas = '<span class="mt-mas">Ver la página →</span>' if f["ruta"] else f'<span class="mt-red">{f["red"]}</span>'
@@ -68,7 +69,7 @@ def tarjetas(filas):
 def tabla(filas):
     rows = []
     for f in filas:
-        t, c = tipo(f["v"])
+        t, c = tipo(f["v"])[0], f"b{tramo(f['v'])}"
         fecha = f["fecha"] or "ver página"
         nota = " *" if f["calc"] else ""
         rows.append(f'<tr><td>{enlace(f)}</td><td>{f["red"]}</td><td><strong>{f["txt"]} ºf</strong>{nota}</td>'
@@ -109,14 +110,15 @@ def pagina(r):
 <!--desc: {desc}-->
 <!--tipo: articulo-->
 <!--fecha: {FECHA_ISO}-->
+<!--mod: 2026-12-28-->
 
 <article class="articulo region">
 <div class="migas"><a href="index.html">Inicio</a> › <a href="dureza-agua-por-ciudad.html">Dureza por ciudad</a> › {r['nombre']}</div>
 <h1>Dureza del agua en {r['nombre']}, municipio a municipio</h1>
 <p class="meta">Actualizado el {FECHA_TXT} · Por Ismael · Datos: SINAC, Ministerio de Sanidad</p>
 <div class="reg-datos">
-<div><span>Más dura</span><strong class="t-{tipo(dura['v'])[1]}">{num(dura['v'])} ºf</strong><em>{dura['nombre']}</em></div>
-<div><span>Más blanda</span><strong class="t-{tipo(blanda['v'])[1]}">{num(blanda['v'])} ºf</strong><em>{blanda['nombre']}</em></div>
+<div><span>Más dura</span><strong class="t-b{tramo(dura['v'])}">{num(dura['v'])} ºf</strong><em>{dura['nombre']}</em></div>
+<div><span>Más blanda</span><strong class="t-b{tramo(blanda['v'])}">{num(blanda['v'])} ºf</strong><em>{blanda['nombre']}</em></div>
 <div><span>Municipios</span><strong>{n}</strong><em>{duras} con agua dura</em></div>
 </div>
 <p class="entradilla">{r['intro']}</p>

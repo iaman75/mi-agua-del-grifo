@@ -84,17 +84,19 @@
 (function(){
 function $(i){return document.getElementById(i)}
 function n(x,d){return Number(x).toLocaleString("es-ES",{maximumFractionDigits:d===undefined?1:d})}
+function tramo(f){return f<6?1:f<12?2:f<20?3:f<30?4:f<=40?5:6}
 function clase(f){
- if(f<12)return["Blanda","#2aa5c9","Apenas deja cal. Es la mejor para electrodomésticos."];
- if(f<30)return["Medianamente dura","#2b84b5","Deja algo de cal. Basta con usar abrillantador y sal en el lavavajillas."];
- if(f<=40)return["Dura","#c2852b","Notarás cal en grifos, mampara y hervidor. Un descalcificador empieza a compensar."];
- return["Muy dura","#b84c3c","Mucha cal: acorta la vida del termo y los electrodomésticos. Un descalcificador suele merecer la pena."];
+ var b="b"+tramo(f);
+ if(f<12)return["Blanda",b,"Apenas deja cal. Es la mejor para electrodomésticos."];
+ if(f<30)return["Medianamente dura",b,"Deja algo de cal. Basta con usar abrillantador y sal en el lavavajillas."];
+ if(f<=40)return["Dura",b,"Notarás cal en grifos, mampara y hervidor. Un descalcificador empieza a compensar."];
+ return["Muy dura",b,"Mucha cal: acorta la vida del termo y los electrodomésticos. Un descalcificador suele merecer la pena."];
 }
 function conv(){
  var v=parseFloat($("valor").value),u=parseFloat($("unidad").value);
  if(isNaN(v)||v<0){$("res1").innerHTML="Introduce un valor válido.";return}
  var mg=v*u,f=mg/10,c=clase(f);
- $("res1").innerHTML='<div class="grande">'+n(f)+' ºf</div><span class="chip" style="background:'+c[1]+'">'+c[0]+'</span><p style="margin:10px 0 0">'+c[2]+'</p>'+
+ $("res1").innerHTML='<div class="grande">'+n(f)+' ºf</div><span class="chip '+c[1]+'">'+c[0]+'</span><p style="margin:10px 0 0">'+c[2]+'</p>'+
  '<div class="medidor" aria-hidden="true"><div class="marca"><b style="left:'+Math.min(f,60)/60*100+'%"></b></div><div class="zonas"><i class="c1" style="width:20%"></i><i class="c2" style="width:30%"></i><i class="c3" style="width:16.67%"></i><i class="c4" style="width:33.33%"></i></div><div class="escala-n"><span style="left:0">0</span><span style="left:20%">12</span><span style="left:50%">30</span><span style="left:66.7%">40</span><span style="right:0">60 ºf</span></div></div>'+
  '<div class="conv"><div><b>'+n(mg,0)+'</b><span>mg/L CaCO₃ (ppm)</span></div><div><b>'+n(mg/17.848)+'</b><span>ºdH (alemanes)</span></div><div><b>'+n(mg/14.254)+'</b><span>ºe (ingleses)</span></div><div><b>'+n(mg/100.09,2)+'</b><span>mmol/L</span></div></div>';
 }
