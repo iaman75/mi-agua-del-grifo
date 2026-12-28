@@ -12,7 +12,7 @@ SRC = pathlib.Path(sys.argv[1])
 OUT = pathlib.Path(sys.argv[2])
 SITIO = "Mi Agua del Grifo"
 AQUI = pathlib.Path(__file__).resolve().parent
-VERSION = hashlib.md5((AQUI / "css" / "estilo.css").read_bytes() + (AQUI / "js" / "mapa.js").read_bytes()).hexdigest()[:8]
+VERSION = hashlib.md5((AQUI / "css" / "estilo.css").read_bytes() + (AQUI / "js" / "mapa.js").read_bytes() + (AQUI / "js" / "anima.js").read_bytes()).hexdigest()[:8]
 DOMINIO = "https://miaguadelgrifo.es"
 
 LOGO = '''<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z" fill="#2aa5c9"/><path d="M11.5 21a4.5 4.5 0 0 0 4.5 4.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'''
@@ -55,6 +55,7 @@ def pagina(meta, cuerpo):
 <script>window.googlefc=window.googlefc||{{}};window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];</script>
 {extra_head}
 {'<script src="js/mapa.js?v=' + VERSION + '" defer></script>' if ('mapa-es' in cuerpo or 'ordenable' in cuerpo) else ''}
+<script src="js/anima.js?v={VERSION}" defer></script>
 </head>
 <body>
 <header class="cabecera"><div class="contenedor">
