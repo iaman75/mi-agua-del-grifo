@@ -114,6 +114,22 @@ def comparativa(ruta):
 '''
 
 
+# Preguntas propias de algunas ciudades, que se añaden a las generales.
+FAQ_EXTRA = {
+    "dureza-agua-barcelona.html": [
+        ("¿Se puede beber el agua del grifo en Barcelona?",
+         "Sí. Es potable y cumple el Real Decreto 3/2023. Aigües de Barcelona hizo 5.392 análisis en su red en 2024. "
+         "Si vives en un edificio anterior a 1980, conviene comprobar que no tenga tuberías de plomo."),
+        ("¿Por qué sabe mal el agua de Barcelona?",
+         "Por las sales del río Llobregat (sodio y cloruros, aunque por debajo del límite legal) y por el cloro que se añade para desinfectarla. "
+         "No es un problema sanitario."),
+        ("¿Cómo quito el sabor del agua del grifo en Barcelona?",
+         "Deja el agua un par de horas en una jarra tapada en la nevera, o usa un filtro de carbón activado para el cloro. "
+         "Para quitar también las sales hace falta un equipo de ósmosis inversa."),
+    ],
+}
+
+
 def preguntas(ruta):
     c = DATOS.get(ruta)
     if not c:
@@ -136,7 +152,7 @@ def preguntas(ruta):
          f"Unos {dh(c)} ºdH (grados alemanes), la unidad que piden la mayoría de lavavajillas. "
          "Busca en el manual qué nivel corresponde a ese valor y mantén lleno el depósito de sal."),
         (f"¿Hace falta un descalcificador en {nom}?", f"{descalc(v)}. {extra}"),
-    ]
+    ] + FAQ_EXTRA.get(ruta, [])
     html = (f'<section class="faq"><h2>Preguntas frecuentes sobre el agua de {nom}</h2>'
             + "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in qa)
             + "</section>\n")
