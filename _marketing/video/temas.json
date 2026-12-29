@@ -202,7 +202,8 @@
   "edicion": "mapa",
   "pin_video_publicado": "2026-12-10",
   "tiktok_comentado": "2026-12-11",
-  "fb_video_publicado": "2026-12-27"
+  "fb_video_publicado": "2026-12-27",
+  "fb_comentado": "2026-12-28"
  },
  "mito-descalcificador": {
   "tipo": "mito",
@@ -455,7 +456,8 @@
   "fb_video_publicado": "2026-12-25",
   "edicion": "mapa",
   "fb_comentado": "2026-12-26",
-  "tiktok_publicado": "2026-12-27"
+  "tiktok_publicado": "2026-12-27",
+  "tiktok_comentado": "2026-12-28"
  },
  "mito-zaragoza": {
   "tipo": "mito",
@@ -470,7 +472,9 @@
   "pin_desc": "¿Verdad o mito? «El agua de Zaragoza sigue siendo muy dura». Ya no: hoy tiene entre 15,2 y 20,8 ºf, medianamente dura. Lee la explicación completa, con fuentes oficiales, en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-25",
   "edicion": "mapa",
-  "fb_comentado": "2026-12-26"
+  "fb_comentado": "2026-12-26",
+  "tiktok_publicado": "2026-12-28",
+  "tiktok_comentado": "2026-12-29"
  },
  "duelo-alicante-elche": {
   "tipo": "duelo",
@@ -480,7 +484,10 @@
   "caption": "¿Quién tiene más cal: Alicante o Elche? 🤔 Responde A o B antes del final 👀 🔎 Busca «miaguadelgrifo» en Google y mira tu ciudad con datos oficiales 💧 Comenta tu ciudad 👇 #fyp #parati #viral #foryou #alicante #elche #españa #aguadelgrifo #cal #hogar",
   "caption_reel": "¿Quién tiene más cal: Alicante o Elche? 🤔 Responde A o B antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #alicante #elche #españa #aguadelgrifo #cal #hogar",
   "pin_titulo": "Alicante o Elche: ¿quién tiene más cal en el agua? (datos 2026)",
-  "pin_desc": "Alicante: 16,6 ºf. Elche: 34,4 ºf. Elche tiene ×2,1 más cal que Alicante, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es."
+  "pin_desc": "Alicante: 16,6 ºf. Elche: 34,4 ºf. Elche tiene ×2,1 más cal que Alicante, según los análisis oficiales del SINAC (2026). Mira la dureza de tu ciudad en miaguadelgrifo.es.",
+  "tiktok_publicado": "2026-12-29",
+  "fb_video_publicado": "2026-12-29",
+  "edicion": "duelo"
  },
  "mito-las-palmas": {
   "tipo": "mito",

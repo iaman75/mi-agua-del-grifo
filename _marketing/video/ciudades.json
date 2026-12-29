@@ -15,7 +15,8 @@
   "pin_titulo": "Dureza del agua en Valencia: 42 ºf (muy dura) · datos 2026",
   "pin_desc": "Es de las aguas más duras de España. Por eso los grifos, el termo y el lavavajillas sufren. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-27",
-  "edicion": "mapa"
+  "edicion": "mapa",
+  "fb_comentado": "2026-12-28"
  },
  "sevilla": {
   "city": "Sevilla",
@@ -31,7 +32,11 @@
   "tiktok_publicado": "2026-12-03",
   "caption_reel": "¿Cuánta cal tiene el agua de Sevilla? 🤔 Responde A, B o C antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #sevilla #españa #aguadelgrifo #trucosdecasa #limpieza #hogar",
   "pin_titulo": "Dureza del agua en Sevilla: 12 ºf (blanda) · datos 2026",
-  "pin_desc": "Buenas noticias: deja poca cal. Te contamos de dónde viene y si te hace falta descalcificador. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es."
+  "pin_desc": "Buenas noticias: deja poca cal. Te contamos de dónde viene y si te hace falta descalcificador. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
+  "fb_video_publicado": "2026-12-28",
+  "edicion": "duelo",
+  "rival": "Córdoba",
+  "fb_comentado": "2026-12-28"
  },
  "barcelona": {
   "city": "Barcelona",
@@ -47,7 +52,11 @@
   "tiktok_publicado": "2026-12-04",
   "caption_reel": "¿Cuánta cal tiene el agua de Barcelona? 🤔 Responde A, B o C antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #barcelona #españa #aguadelgrifo #trucosdecasa #limpieza #hogar",
   "pin_titulo": "Dureza del agua en Barcelona: hasta 43 ºf según la zona · datos 2026",
-  "pin_desc": "Entre 20 y 43 ºf según el barrio. Mira el tuyo y qué poner en el lavavajillas. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es."
+  "pin_desc": "Entre 20 y 43 ºf según el barrio. Mira el tuyo y qué poner en el lavavajillas. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
+  "fb_video_publicado": "2026-12-28",
+  "edicion": "duelo",
+  "rival": "L'Hospitalet",
+  "fb_comentado": "2026-12-29"
  },
  "madrid": {
   "city": "Madrid",
@@ -64,7 +73,11 @@
   "caption_reel": "¿Cuánta cal tiene el agua de Madrid? 🤔 Responde A, B o C antes del final 👀\n\n🔎 Mira la de tu ciudad gratis en miaguadelgrifo.es (enlace en la bio 👆)\n💬 Comenta tu ciudad 👇\n\n#reels #viral #parati #explore #madrid #españa #aguadelgrifo #trucosdecasa #limpieza #hogar",
   "pin_titulo": "Dureza del agua en Madrid: 4,7 ºf (muy blanda) · datos 2026",
   "pin_desc": "Entre 0 y 5 ºf según el distrito. Por eso aquí no te hace falta descalcificador. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
-  "tiktok_comentado": "2026-12-10"
+  "tiktok_comentado": "2026-12-10",
+  "fb_video_publicado": "2026-12-28",
+  "edicion": "duelo",
+  "rival": "Valladolid",
+  "fb_comentado": "2026-12-29"
  },
  "alicante": {
   "city": "Alicante",
@@ -136,7 +149,10 @@
   "pin_titulo": "Dureza del agua en Murcia: 27,8 ºf (casi dura) · datos 2026",
   "pin_desc": "27,8 ºf en el casco urbano y hasta 40 ºf en algunas pedanías. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-07",
-  "tiktok_comentado": "2026-12-09"
+  "tiktok_comentado": "2026-12-09",
+  "fb_video_publicado": "2026-12-29",
+  "edicion": "duelo",
+  "rival": "Cartagena"
  },
  "elche": {
   "city": "Elche",
@@ -194,7 +210,10 @@
   "pin_desc": "Entre 24 y 33 ºf según la red. Cómo ajustar el lavavajillas y el descalcificador. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
-  "tiktok_comentado": "2026-12-08"
+  "tiktok_comentado": "2026-12-08",
+  "fb_video_publicado": "2026-12-29",
+  "edicion": "duelo",
+  "rival": "Benidorm"
  },
  "castellon": {
   "city": "Castellón",
@@ -587,6 +606,8 @@
   "pin_desc": "Entre 5 y 6 ºf en todos los barrios: agua del embalse de Añarbe. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-27",
   "fb_video_publicado": "2026-12-27",
-  "edicion": "mapa"
+  "edicion": "mapa",
+  "tiktok_comentado": "2026-12-28",
+  "fb_comentado": "2026-12-28"
  }
 }

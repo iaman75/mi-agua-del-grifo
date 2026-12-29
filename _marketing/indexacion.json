@@ -66,8 +66,9 @@
   "url": "/dureza-agua-gijon",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-10",
-  "indexacion_pedida": "2026-12-07"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-hospitalet-de-llobregat",
@@ -87,8 +88,9 @@
   "url": "/dureza-agua-granada",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-10",
-  "indexacion_pedida": "2026-12-07"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-oviedo",
@@ -101,8 +103,9 @@
   "url": "/dureza-agua-cartagena",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-16",
-  "indexacion_pedida": "2026-12-16"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-santa-cruz-de-tenerife",
@@ -129,8 +132,9 @@
   "url": "/dureza-agua-san-sebastian",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-27",
-  "indexacion_pedida": "2026-12-27"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-santander",
@@ -149,9 +153,10 @@
  {
   "url": "/dureza-agua-burgos",
   "nueva": true,
-  "estado": "indexada",
-  "ultima_inspeccion": "2026-12-27",
-  "indexacion_pedida": "2026-12-27"
+  "estado": "Rastreada: actualmente sin indexar",
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-albacete",
@@ -164,8 +169,9 @@
   "url": "/",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-15",
-  "indexacion_pedida": "2026-12-15"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/calculadora-dureza-agua",
@@ -178,8 +184,9 @@
   "url": "/dureza-agua-por-ciudad",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-12",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-valencia",
@@ -199,8 +206,9 @@
   "url": "/dureza-agua-barcelona",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-16",
-  "indexacion_pedida": "2026-12-16"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-alicante",
@@ -213,8 +221,9 @@
   "url": "/dureza-agua-sevilla",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-13",
-  "indexacion_pedida": ""
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-malaga",
@@ -248,8 +257,9 @@
   "url": "/dureza-agua-benidorm",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-15",
-  "indexacion_pedida": "2026-12-15"
+  "ultima_inspeccion": "2026-12-29",
+  "indexacion_pedida": "2026-12-29",
+  "rediseno_pedido": "2026-12-29"
  },
  {
   "url": "/dureza-agua-alcoy",
