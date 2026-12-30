@@ -152,7 +152,8 @@
   "tiktok_comentado": "2026-12-09",
   "fb_video_publicado": "2026-12-29",
   "edicion": "duelo",
-  "rival": "Cartagena"
+  "rival": "Cartagena",
+  "fb_comentado": "2026-12-30"
  },
  "elche": {
   "city": "Elche",
@@ -213,7 +214,8 @@
   "tiktok_comentado": "2026-12-08",
   "fb_video_publicado": "2026-12-29",
   "edicion": "duelo",
-  "rival": "Benidorm"
+  "rival": "Benidorm",
+  "fb_comentado": "2026-12-30"
  },
  "castellon": {
   "city": "Castellón",
@@ -250,7 +252,10 @@
   "pin_desc": "Solo 1,5 ºf: agua del embalse de Eiras, sobre granito. Casi sin cal. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-06",
   "pin_video_publicado": "2026-12-06",
-  "tiktok_comentado": "2026-12-09"
+  "tiktok_comentado": "2026-12-09",
+  "fb_video_publicado": "2026-12-30",
+  "edicion": "duelo",
+  "rival": "A Coruña"
  },
  "palma": {
   "city": "Palma",
@@ -268,7 +273,10 @@
   "pin_desc": "Entre 25 y 31 ºf según la zona. Mezcla de pozos, embalses y agua desalada. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "tiktok_publicado": "2026-12-08",
   "reel_publicado": "2026-12-08",
-  "tiktok_comentado": "2026-12-08"
+  "tiktok_comentado": "2026-12-08",
+  "fb_video_publicado": "2026-12-30",
+  "edicion": "duelo",
+  "rival": "L'Hospitalet"
  },
  "bilbao": {
   "city": "Bilbao",
