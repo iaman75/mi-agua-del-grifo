@@ -40,7 +40,11 @@
  {
   "clave": "vigo",
   "cola": "ciudades",
-  "texto": "¿Cuánta cal tiene el agua del grifo de Vigo? 💧\n\n1,5 ºf, muy blanda. Datos oficiales, qué poner en el lavavajillas y si te compensa un descalcificador 👇\nhttps://miaguadelgrifo.es/dureza-agua-vigo\n\n#Vigo #AguaDelGrifo"
+  "texto": "¿Cuánta cal tiene el agua del grifo de Vigo? 💧\n\n1,5 ºf, muy blanda. Datos oficiales, qué poner en el lavavajillas y si te compensa un descalcificador 👇\nhttps://miaguadelgrifo.es/dureza-agua-vigo\n\n#Vigo #AguaDelGrifo",
+  "x_publicado": "2026-12-31",
+  "x_url": "https://x.com/miaguadelgrifo/status/2138682567855648804",
+  "edicion": "duelo",
+  "rival": "A Coruña"
  },
  {
   "clave": "malaga",
@@ -88,7 +92,11 @@
  {
   "clave": "palma",
   "cola": "ciudades",
-  "texto": "¿Cuánta cal tiene el agua del grifo de Palma? 💧\n\n26 ºf, casi dura. Datos oficiales, qué poner en el lavavajillas y si te compensa un descalcificador 👇\nhttps://miaguadelgrifo.es/dureza-agua-palma-de-mallorca\n\n#Palma #AguaDelGrifo"
+  "texto": "¿Cuánta cal tiene el agua del grifo de Palma? 💧\n\n26 ºf, casi dura. Datos oficiales, qué poner en el lavavajillas y si te compensa un descalcificador 👇\nhttps://miaguadelgrifo.es/dureza-agua-palma-de-mallorca\n\n#Palma #AguaDelGrifo",
+  "x_publicado": "2026-12-31",
+  "x_url": "https://x.com/miaguadelgrifo/status/2138683049982210434",
+  "edicion": "duelo",
+  "rival": "L'Hospitalet"
  },
  {
   "clave": "mito-rinon",
@@ -292,17 +300,27 @@
  {
   "clave": "mito-las-palmas",
   "cola": "temas",
-  "texto": "¿Verdad o mito? 🤔 «El agua del grifo de Las Palmas sale del mar»\n\nCasi toda es agua de mar desalada por ósmosis inversa.\n\nLa explicación completa, con fuentes oficiales 👇\nhttps://miaguadelgrifo.es/dureza-agua-las-palmas-de-gran-canaria\n\n#AguaDelGrifo #SabíasQue"
+  "texto": "¿Verdad o mito? 🤔 «El agua del grifo de Las Palmas sale del mar»\n\nCasi toda es agua de mar desalada por ósmosis inversa.\n\nLa explicación completa, con fuentes oficiales 👇\nhttps://miaguadelgrifo.es/dureza-agua-las-palmas-de-gran-canaria\n\n#AguaDelGrifo #SabíasQue",
+  "x_publicado": "2026-12-31",
+  "x_url": "https://x.com/miaguadelgrifo/status/2138683232296046934",
+  "edicion": "provincia"
  },
  {
   "clave": "mito-malaga",
   "cola": "temas",
-  "texto": "¿Verdad o mito? 🤔 «Málaga tiene agua blanda gracias a la ósmosis»\n\nEMASA trata parte del agua con ósmosis inversa en la potabilizadora de El Atabal.\n\nLa explicación completa, con fuentes oficiales 👇\nhttps://miaguadelgrifo.es/dureza-agua-malaga\n\n#AguaDelGrifo #SabíasQue"
+  "texto": "¿Verdad o mito? 🤔 «Málaga tiene agua blanda gracias a la ósmosis»\n\nEMASA trata parte del agua con ósmosis inversa en la potabilizadora de El Atabal.\n\nLa explicación completa, con fuentes oficiales 👇\nhttps://miaguadelgrifo.es/dureza-agua-malaga\n\n#AguaDelGrifo #SabíasQue",
+  "x_publicado": "2026-12-31",
+  "x_url": "https://x.com/miaguadelgrifo/status/2138683610773250341",
+  "edicion": "mapa"
  },
  {
   "clave": "duelo-bilbao-sansebastian",
   "cola": "temas",
-  "texto": "¿Quién tiene más cal en el agua: Bilbao o San Sebastián? 🥊💧\n\nResponde antes de ver el vídeo 👀 Los datos oficiales de tu ciudad 👇\nhttps://miaguadelgrifo.es/dureza-agua-bilbao\n\n#Bilbao #SanSebastian #AguaDelGrifo"
+  "texto": "¿Quién tiene más cal en el agua: Bilbao o San Sebastián? 🥊💧\n\nResponde antes de ver el vídeo 👀 Los datos oficiales de tu ciudad 👇\nhttps://miaguadelgrifo.es/dureza-agua-bilbao\n\n#Bilbao #SanSebastian #AguaDelGrifo",
+  "x_publicado": "2026-12-31",
+  "x_url": "https://x.com/miaguadelgrifo/status/2138683414236860611",
+  "edicion": "duelo",
+  "rival": "San Sebastián"
  },
  {
   "clave": "mito-osmosis",
