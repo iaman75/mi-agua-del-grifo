@@ -80,8 +80,9 @@
   "url": "/dureza-agua-hospitalet-de-llobregat",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-10",
-  "indexacion_pedida": "2026-12-07"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-a-coruna",
@@ -103,8 +104,9 @@
   "url": "/dureza-agua-oviedo",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-11",
-  "indexacion_pedida": "2026-12-08"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-cartagena",
@@ -118,8 +120,9 @@
   "url": "/dureza-agua-santa-cruz-de-tenerife",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-16",
-  "indexacion_pedida": "2026-12-16"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-pamplona",
@@ -244,8 +247,9 @@
   "url": "/dureza-agua-malaga",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-11",
-  "indexacion_pedida": "2026-12-09"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-zaragoza",
@@ -259,8 +263,9 @@
   "url": "/dureza-agua-murcia",
   "nueva": false,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-11",
-  "indexacion_pedida": "2026-12-09"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-elche",
@@ -395,8 +400,9 @@
   "url": "/dureza-agua-torrent",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-30",
-  "indexacion_pedida": "2026-12-28"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-comunitat-valenciana",
@@ -409,8 +415,9 @@
   "url": "/dureza-agua-reus",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-30",
-  "indexacion_pedida": "2026-12-26"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-andalucia",
@@ -423,8 +430,9 @@
   "url": "/dureza-agua-tarragona",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-26",
-  "indexacion_pedida": "2026-12-24"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-comunidad-de-madrid",
@@ -437,8 +445,9 @@
   "url": "/dureza-agua-jaen",
   "nueva": true,
   "estado": "Rastreada: actualmente sin indexar",
-  "ultima_inspeccion": "2026-12-28",
-  "indexacion_pedida": "2026-12-26"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-galicia",
@@ -507,8 +516,9 @@
   "url": "/dureza-agua-vitoria-gasteiz",
   "nueva": true,
   "estado": "indexada",
-  "ultima_inspeccion": "2026-12-28",
-  "indexacion_pedida": "2026-12-28"
+  "ultima_inspeccion": "2027-01-01",
+  "indexacion_pedida": "2027-01-01",
+  "rediseno_pedido": "2027-01-01"
  },
  {
   "url": "/dureza-agua-illes-balears",

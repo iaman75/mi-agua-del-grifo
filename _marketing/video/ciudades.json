@@ -16,7 +16,8 @@
   "pin_desc": "Es de las aguas más duras de España. Por eso los grifos, el termo y el lavavajillas sufren. Mira los datos oficiales de tu ciudad, qué poner en el lavavajillas y si te compensa un descalcificador en miaguadelgrifo.es.",
   "fb_video_publicado": "2026-12-27",
   "edicion": "mapa",
-  "fb_comentado": "2026-12-28"
+  "fb_comentado": "2026-12-28",
+  "tiktok_comentado": "2027-01-01"
  },
  "sevilla": {
   "city": "Sevilla",
@@ -36,7 +37,8 @@
   "fb_video_publicado": "2026-12-28",
   "edicion": "duelo",
   "rival": "Córdoba",
-  "fb_comentado": "2026-12-28"
+  "fb_comentado": "2026-12-28",
+  "tiktok_comentado": "2027-01-01"
  },
  "barcelona": {
   "city": "Barcelona",
@@ -56,7 +58,8 @@
   "fb_video_publicado": "2026-12-28",
   "edicion": "duelo",
   "rival": "L'Hospitalet",
-  "fb_comentado": "2026-12-29"
+  "fb_comentado": "2026-12-29",
+  "tiktok_comentado": "2027-01-01"
  },
  "madrid": {
   "city": "Madrid",
@@ -97,7 +100,8 @@
   "tiktok_comentado": "2026-12-08",
   "fb_video_publicado": "2026-12-31",
   "edicion": "duelo",
-  "rival": "Elche"
+  "rival": "Elche",
+  "fb_comentado": "2027-01-01"
  },
  "malaga": {
   "city": "Málaga",
